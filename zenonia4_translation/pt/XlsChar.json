@@ -1,0 +1,572 @@
+[
+ {
+  "en": "Hero",
+  "max": 22,
+  "tr": "Herói"
+ },
+ {
+  "en": "Slime",
+  "max": 22,
+  "tr": "Gosma"
+ },
+ {
+  "en": "Angry Slime",
+  "max": 22,
+  "tr": "Gosma furiosa"
+ },
+ {
+  "en": "Rage Spirit",
+  "max": 22,
+  "tr": "Espírito da ira"
+ },
+ {
+  "en": "Fallen Spirit",
+  "max": 22,
+  "tr": "Espírito caído"
+ },
+ {
+  "en": "Huge Maggot",
+  "max": 22,
+  "tr": "Larva enorme"
+ },
+ {
+  "en": "Infected Maggot",
+  "max": 22,
+  "tr": "Larva infectada"
+ },
+ {
+  "en": "Reaper",
+  "max": 22,
+  "tr": "Ceifador"
+ },
+ {
+  "en": "Death Reaper",
+  "max": 22,
+  "tr": "Ceifador mortal"
+ },
+ {
+  "en": "Spirit Ray",
+  "max": 22,
+  "tr": "Raia espiritual"
+ },
+ {
+  "en": "HellRay",
+  "max": 22,
+  "tr": "Raia infernal"
+ },
+ {
+  "en": "Death Demon",
+  "max": 22,
+  "tr": "Demônio mortal"
+ },
+ {
+  "en": "Despair Demon",
+  "max": 22,
+  "tr": "Demônio do desespero"
+ },
+ {
+  "en": "Corrupted Wisp",
+  "max": 22,
+  "tr": "Fogo-fátuo corrupto"
+ },
+ {
+  "en": "Darkened Wisp",
+  "max": 22,
+  "tr": "Fogo-fátuo sombrio"
+ },
+ {
+  "en": "Lycan",
+  "max": 22,
+  "tr": "Licantropo"
+ },
+ {
+  "en": "Dark Lycan",
+  "max": 22,
+  "tr": "Licantropo sombrio"
+ },
+ {
+  "en": "Hunter",
+  "max": 22,
+  "tr": "Caçador"
+ },
+ {
+  "en": "Elite Hunter",
+  "max": 22,
+  "tr": "Caçador de elite"
+ },
+ {
+  "en": "Troll Warrior",
+  "max": 22,
+  "tr": "Guerreiro troll"
+ },
+ {
+  "en": "Elite Troll Warrior",
+  "max": 22,
+  "tr": "Guerreiro troll elite"
+ },
+ {
+  "en": "Dragon Turtle",
+  "max": 22,
+  "tr": "Tartaruga-dragão"
+ },
+ {
+  "en": "Troll Priest",
+  "max": 22,
+  "tr": "Sacerdote troll"
+ },
+ {
+  "en": "Elder Troll Priest",
+  "max": 22,
+  "tr": "Sacerdote troll ancião"
+ },
+ {
+  "en": "Troll Shaman",
+  "max": 22,
+  "tr": "Xamã troll"
+ },
+ {
+  "en": "Frozen Knight",
+  "max": 22,
+  "tr": "Cavaleiro congelado"
+ },
+ {
+  "en": "Elite Frozen Knight",
+  "max": 22,
+  "tr": "Cav. congelado elite"
+ },
+ {
+  "en": "Troll Archer",
+  "max": 22,
+  "tr": "Arqueiro troll"
+ },
+ {
+  "en": "Elite Troll Archer",
+  "max": 22,
+  "tr": "Arqueiro troll elite"
+ },
+ {
+  "en": "Sasquatch",
+  "max": 22,
+  "tr": "Sasquatch"
+ },
+ {
+  "en": "Giant Sasquatch",
+  "max": 22,
+  "tr": "Sasquatch gigante"
+ },
+ {
+  "en": "Ice Elemental",
+  "max": 22,
+  "tr": "Elemental de gelo"
+ },
+ {
+  "en": "Frozen Elemental",
+  "max": 22,
+  "tr": "Elemental congelado"
+ },
+ {
+  "en": "Cyclops",
+  "max": 22,
+  "tr": "Ciclope"
+ },
+ {
+  "en": "Ice Golem",
+  "max": 22,
+  "tr": "Golem de gelo"
+ },
+ {
+  "en": "Stone Golem",
+  "max": 22,
+  "tr": "Golem de pedra"
+ },
+ {
+  "en": "Lizard Soldier",
+  "max": 22,
+  "tr": "Soldado lagarto"
+ },
+ {
+  "en": "Lizard Warrior",
+  "max": 22,
+  "tr": "Guerreiro lagarto"
+ },
+ {
+  "en": "Red Flame",
+  "max": 22,
+  "tr": "Chama vermelha"
+ },
+ {
+  "en": "Evil Flame",
+  "max": 22,
+  "tr": "Chama maligna"
+ },
+ {
+  "en": "Salamander",
+  "max": 22,
+  "tr": "Salamandra"
+ },
+ {
+  "en": "Raging Salamander",
+  "max": 22,
+  "tr": "Salamandra furiosa"
+ },
+ {
+  "en": "Bone Soldier",
+  "max": 22,
+  "tr": "Soldado de ossos"
+ },
+ {
+  "en": "Elite Bone Soldier",
+  "max": 22,
+  "tr": "Soldado ossos elite"
+ },
+ {
+  "en": "Satyr",
+  "max": 22,
+  "tr": "Sátiro"
+ },
+ {
+  "en": "Satyr Champion",
+  "max": 22,
+  "tr": "Sátiro campeão"
+ },
+ {
+  "en": "Troll Chemist",
+  "max": 22,
+  "tr": "Químico troll"
+ },
+ {
+  "en": "Troll Pyro",
+  "max": 22,
+  "tr": "Piromante troll"
+ },
+ {
+  "en": "Stone Gargoyle",
+  "max": 22,
+  "tr": "Gárgula de pedra"
+ },
+ {
+  "en": "White Gargoyle",
+  "max": 22,
+  "tr": "Gárgula branca"
+ },
+ {
+  "en": "Dragon Warlock",
+  "max": 22,
+  "tr": "Bruxo dragão"
+ },
+ {
+  "en": "Worm",
+  "max": 22,
+  "tr": "Verme"
+ },
+ {
+  "en": "Giant Worm",
+  "max": 22,
+  "tr": "Verme gigante"
+ },
+ {
+  "en": "Rhinotaur",
+  "max": 22,
+  "tr": "Rinotauro"
+ },
+ {
+  "en": "Magic Tower",
+  "max": 22,
+  "tr": "Torre mágica"
+ },
+ {
+  "en": "Fortified Tower",
+  "max": 22,
+  "tr": "Torre fortificada"
+ },
+ {
+  "en": "Necromancer",
+  "max": 22,
+  "tr": "Necromante"
+ },
+ {
+  "en": "King Necromancer",
+  "max": 22,
+  "tr": "Rei necromante"
+ },
+ {
+  "en": "Guard",
+  "max": 22,
+  "tr": "Guarda"
+ },
+ {
+  "en": "Brutal Guard",
+  "max": 22,
+  "tr": "Guarda brutal"
+ },
+ {
+  "en": "Chimera Ogre",
+  "max": 22,
+  "tr": "Ogro quimera"
+ },
+ {
+  "en": "Mutant Ogre",
+  "max": 22,
+  "tr": "Ogro mutante"
+ },
+ {
+  "en": "Dark Knight",
+  "max": 22,
+  "tr": "Cavaleiro sombrio"
+ },
+ {
+  "en": "Death Knight",
+  "max": 22,
+  "tr": "Cavaleiro da morte"
+ },
+ {
+  "en": "Dark Wizard",
+  "max": 22,
+  "tr": "Mago sombrio"
+ },
+ {
+  "en": "Demon Wizard",
+  "max": 22,
+  "tr": "Mago demoníaco"
+ },
+ {
+  "en": "Night Patrol",
+  "max": 22,
+  "tr": "Patrulha noturna"
+ },
+ {
+  "en": "Chaos Patrol",
+  "max": 22,
+  "tr": "Patrulha do caos"
+ },
+ {
+  "en": "Ogre Sorcerer",
+  "max": 22,
+  "tr": "Feiticeiro ogro"
+ },
+ {
+  "en": "Blood Sorcerer",
+  "max": 22,
+  "tr": "Feiticeiro de sangue"
+ },
+ {
+  "en": "Avatar",
+  "max": 22,
+  "tr": "Avatar"
+ },
+ {
+  "en": "Spirit Bear",
+  "max": 22,
+  "tr": "Urso espiritual"
+ },
+ {
+  "en": "Hell Fireball",
+  "max": 22,
+  "tr": "Bola de fogo infernal"
+ },
+ {
+  "en": "Evil Aura",
+  "max": 22,
+  "tr": "Aura maligna"
+ },
+ {
+  "en": "Eye of Darkness",
+  "max": 22,
+  "tr": "Olho da escuridão"
+ },
+ {
+  "en": "Demented Soul",
+  "max": 22,
+  "tr": "Alma demente"
+ },
+ {
+  "en": "Dark Zombie",
+  "max": 22,
+  "tr": "Zumbi sombrio"
+ },
+ {
+  "en": "Stone Crystal",
+  "max": 22,
+  "tr": "Cristal de pedra"
+ },
+ {
+  "en": "Assassin",
+  "max": 22,
+  "tr": "Assassino"
+ },
+ {
+  "en": "Demon Soldier",
+  "max": 22,
+  "tr": "Soldado demônio"
+ },
+ {
+  "en": "Ruira",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Momo",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Eastern Crystal",
+  "max": 22,
+  "tr": "Cristal oriental"
+ },
+ {
+  "en": "Western Crystal",
+  "max": 22,
+  "tr": "Cristal ocidental"
+ },
+ {
+  "en": "Demonic Seal",
+  "max": 22,
+  "tr": "Selo demoníaco"
+ },
+ {
+  "en": "Chael",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Ramus",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Aria Castle North Gate",
+  "max": 22,
+  "tr": "Portão norte de Aria"
+ },
+ {
+  "en": "Object",
+  "max": 22,
+  "tr": "Objeto"
+ },
+ {
+  "en": "Azimet",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Baki",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Elruba",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Draca",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Keltura",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Necro",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Yanus",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Darkeye",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Frodo",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Leonard",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Morpice",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Proneus",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Leviathan",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Stoneface",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Shaturu",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Shaturu' Leg",
+  "max": 22,
+  "tr": "Perna de Shaturu"
+ },
+ {
+  "en": "Serpent Totem I",
+  "max": 22,
+  "tr": "Totem serpente I"
+ },
+ {
+  "en": "Serpent Totem II",
+  "max": 22,
+  "tr": "Totem serpente II"
+ },
+ {
+  "en": "Serpent Totem III",
+  "max": 22,
+  "tr": "Totem serpente III"
+ },
+ {
+  "en": "Cure Totem",
+  "max": 22,
+  "tr": "Totem de cura"
+ },
+ {
+  "en": "TK-X1",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "TK-X2",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "TK-X3",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "en": "Activate Electric",
+  "max": 22,
+  "tr": "Ativar elétrico"
+ },
+ {
+  "en": "HP Recovery",
+  "max": 22,
+  "tr": "Recuperar HP"
+ }
+]

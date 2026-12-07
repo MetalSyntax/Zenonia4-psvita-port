@@ -1,0 +1,6342 @@
+[
+ {
+  "en": "[0xE1975F]Tel.1588-4263",
+  "max": 23,
+  "addrs": [
+   "178214"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "FPS:%02d",
+  "max": 8,
+  "addrs": [
+   "17866b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "SCH-",
+  "max": 4,
+  "addrs": [
+   "17877f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c000000OK",
+  "max": 12,
+  "addrs": [
+   "1787a5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FFFFMy Mobile. %s",
+  "max": 21,
+  "addrs": [
+   "178a3f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Sheathe Stone",
+  "max": 13,
+  "addrs": [
+   "178aca"
+  ],
+  "tr": "P. de engaste"
+ },
+ {
+  "en": "Combine",
+  "max": 7,
+  "addrs": [
+   "178ad8",
+   "186410"
+  ],
+  "tr": "Combin."
+ },
+ {
+  "en": "Strengthen",
+  "max": 10,
+  "addrs": [
+   "178ae0",
+   "18641d"
+  ],
+  "tr": "Reforçar"
+ },
+ {
+  "en": "Pierre de Fourreau",
+  "max": 18,
+  "addrs": [
+   "178b07"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Associer",
+  "max": 8,
+  "addrs": [
+   "178b1a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Renforcer",
+  "max": 9,
+  "addrs": [
+   "178b23"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Sockelstein",
+  "max": 11,
+  "addrs": [
+   "178b2d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Kombinieren",
+  "max": 11,
+  "addrs": [
+   "178b39",
+   "186707"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln",
+  "max": 8,
+  "addrs": [
+   "178b45",
+   "186715"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!L!cFF00FF[%s: !c00FF00%d ZEN!cFF00FF Consumed]",
+  "max": 47,
+  "addrs": [
+   "178bba"
+  ],
+  "tr": "!L!cFF00FF[%s: !c00FF00%d ZEN!cFF00FF gastos]"
+ },
+ {
+  "en": "Additional stat boost",
+  "max": 21,
+  "addrs": [
+   "178bea"
+  ],
+  "tr": "Bônus de atributos"
+ },
+ {
+  "en": "Booste davantage les stats",
+  "max": 26,
+  "addrs": [
+   "178c73"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!L!cFF00FF[%s: !c00FF00%d ZEN!cFF00FF verbraucht]",
+  "max": 49,
+  "addrs": [
+   "178c8e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNot enough Zen.",
+  "max": 25,
+  "addrs": [
+   "178d33"
+  ],
+  "tr": "!C!cFFFFFFFalta Zen."
+ },
+ {
+  "en": "!C!cFFFFFFPas assez de Zen.",
+  "max": 27,
+  "addrs": [
+   "178d76"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNicht genug Zen",
+  "max": 25,
+  "addrs": [
+   "178d92"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attack",
+  "max": 6,
+  "addrs": [
+   "178dce"
+  ],
+  "tr": "Ataque"
+ },
+ {
+  "en": "Defense",
+  "max": 7,
+  "addrs": [
+   "178dd5"
+  ],
+  "tr": "Defesa"
+ },
+ {
+  "en": "Hit",
+  "max": 3,
+  "addrs": [
+   "178ddd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Evasion",
+  "max": 7,
+  "addrs": [
+   "178de1"
+  ],
+  "tr": "Esquiva"
+ },
+ {
+  "en": "Crit",
+  "max": 4,
+  "addrs": [
+   "178de9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Crit Dmg",
+  "max": 8,
+  "addrs": [
+   "178dee"
+  ],
+  "tr": "Dano Crt"
+ },
+ {
+  "en": "Crit Evasion",
+  "max": 12,
+  "addrs": [
+   "178df7"
+  ],
+  "tr": "Esquiva Crt"
+ },
+ {
+  "en": "Max HP",
+  "max": 6,
+  "addrs": [
+   "178e04"
+  ],
+  "tr": "HP máx"
+ },
+ {
+  "en": "Max SP",
+  "max": 6,
+  "addrs": [
+   "178e0b"
+  ],
+  "tr": "SP máx"
+ },
+ {
+  "en": "Attaque",
+  "max": 7,
+  "addrs": [
+   "178e8b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Frapper",
+  "max": 7,
+  "addrs": [
+   "178e9c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Evasion crit.",
+  "max": 13,
+  "addrs": [
+   "178eb0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PV max",
+  "max": 6,
+  "addrs": [
+   "178ebe"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PA max",
+  "max": 6,
+  "addrs": [
+   "178ec5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attacke",
+  "max": 7,
+  "addrs": [
+   "178ecc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Verteidigung",
+  "max": 12,
+  "addrs": [
+   "178ed4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Treffer",
+  "max": 7,
+  "addrs": [
+   "178ee1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ausweichen",
+  "max": 10,
+  "addrs": [
+   "178ee9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Krit",
+  "max": 4,
+  "addrs": [
+   "178ef4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Krit Schaden",
+  "max": 12,
+  "addrs": [
+   "178ef9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Krit Ausweichen",
+  "max": 15,
+  "addrs": [
+   "178f06"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Maximale HP",
+  "max": 11,
+  "addrs": [
+   "178f16"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Maximale SP",
+  "max": 11,
+  "addrs": [
+   "178f22"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Identify",
+  "max": 8,
+  "addrs": [
+   "178f85"
+  ],
+  "tr": "Identif."
+ },
+ {
+  "en": "Blacksmith",
+  "max": 10,
+  "addrs": [
+   "178f8e"
+  ],
+  "tr": "Ferreiro"
+ },
+ {
+  "en": "Identifier objet",
+  "max": 16,
+  "addrs": [
+   "178faa"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Identifiziere Gegenstand",
+  "max": 24,
+  "addrs": [
+   "178fc4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Schmied",
+  "max": 7,
+  "addrs": [
+   "178fdd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CSelect Magic Dust.",
+  "max": 20,
+  "addrs": [
+   "178fff"
+  ],
+  "tr": "!CEscolha Pó mágico"
+ },
+ {
+  "en": "!CChoisir poudre magique.",
+  "max": 25,
+  "addrs": [
+   "17903e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CDeluxe Magic Dust",
+  "max": 19,
+  "addrs": [
+   "179095"
+  ],
+  "tr": "!CPó mágico deluxe"
+ },
+ {
+  "en": "!CMagic Dust",
+  "max": 12,
+  "addrs": [
+   "1790a9"
+  ],
+  "tr": "!CPó mágico"
+ },
+ {
+  "en": "!CPoudre magique deluxe",
+  "max": 23,
+  "addrs": [
+   "1790d4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!Cpoudre magique",
+  "max": 16,
+  "addrs": [
+   "1790ec"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CMagischer Staub",
+  "max": 17,
+  "addrs": [
+   "17911b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF2F2FCannot learn while purchasing skill points.!N!cFFFF00Tap the APPLY button to complete transaction.",
+  "max": 108,
+  "addrs": [
+   "179151"
+  ],
+  "tr": "!C!cFF2F2FNão pode aprender enquanto compra pontos.!N!cFFFF00Toque em APPLY para concluir a compra."
+ },
+ {
+  "en": "!C!cFFFFFFNot Enough Zen.",
+  "max": 25,
+  "addrs": [
+   "1793d9"
+  ],
+  "tr": "!C!cFFFFFFFalta Zen."
+ },
+ {
+  "en": "!cFFFFFF!C[Quest Reward]",
+  "max": 24,
+  "addrs": [
+   "179454"
+  ],
+  "tr": "!cFFFFFF!C[Recompensa]"
+ },
+ {
+  "en": "!cFFFFFF!C[Quest Belohnung]",
+  "max": 27,
+  "addrs": [
+   "1794a4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFZENONIA 4 v%s",
+  "max": 21,
+  "addrs": [
+   "1794dd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!N!N!NCS Code :!N   ",
+  "max": 20,
+  "addrs": [
+   "17954c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00Price:%d Gold",
+  "max": 23,
+  "addrs": [
+   "179685"
+  ],
+  "tr": "!C!cFFFF00Preço:%d Ouro"
+ },
+ {
+  "en": "!C!cFFFF00Preis:%d Gold",
+  "max": 23,
+  "addrs": [
+   "1796b8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00Price:%d ZEN",
+  "max": 22,
+  "addrs": [
+   "1796e6"
+  ],
+  "tr": "!C!cFFFF00Preço:%d ZEN"
+ },
+ {
+  "en": "!C!cFFFF00Preis:%d ZEN",
+  "max": 22,
+  "addrs": [
+   "179715"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s Combine Recipe",
+  "max": 17,
+  "addrs": [
+   "179743"
+  ],
+  "tr": "Receita: %s"
+ },
+ {
+  "en": "%s Recette d'association",
+  "max": 24,
+  "addrs": [
+   "179768"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s Kombinations Rezept",
+  "max": 22,
+  "addrs": [
+   "179781"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00Price:%dGold",
+  "max": 22,
+  "addrs": [
+   "1797ad"
+  ],
+  "tr": "!C!cFFFF00Preço:%dOuro"
+ },
+ {
+  "en": "!C!cFFFF00Preis:%dGold",
+  "max": 22,
+  "addrs": [
+   "1797f1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Magic Dust",
+  "max": 10,
+  "addrs": [
+   "179822"
+  ],
+  "tr": "Pó mágico"
+ },
+ {
+  "en": "poudre magique",
+  "max": 14,
+  "addrs": [
+   "179837"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Magischer Staub",
+  "max": 15,
+  "addrs": [
+   "179846"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Next Area:%s",
+  "max": 12,
+  "addrs": [
+   "179870"
+  ],
+  "tr": "Prox.área:%s"
+ },
+ {
+  "en": "Layer",
+  "max": 5,
+  "addrs": [
+   "179892"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Palette",
+  "max": 7,
+  "addrs": [
+   "1798a0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFExtreme Action RPG!",
+  "max": 29,
+  "addrs": [
+   "1798b2"
+  ],
+  "tr": "!C!cFFFFFFAction RPG extremo!"
+ },
+ {
+  "en": "!C!cFFFFFFShare the wonder of !cFFFF00ZENONIA 4!!N!NYour 5 Stars review brings free updates to make ZENONIA 4 even better!",
+  "max": 122,
+  "addrs": [
+   "1798d0"
+  ],
+  "tr": "!C!cFFFFFFCompartilhe a magia de !cFFFF00ZENONIA 4!!N!NSua avaliação 5 estrelas traz melhorias grátis ao ZENONIA 4!"
+ },
+ {
+  "en": "!C!cFFFFFFExtremes Aktion RPG!",
+  "max": 30,
+  "addrs": [
+   "179b34"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFTeile die Wunder von !cFFFF00Zenonia 4 !cFFFFFFmit anderen!!N!NMehr Spieler fuhren zu mehr Spielen und mehr Updates. Hinterlasse noch heute eine positive Bewertung!",
+  "max": 174,
+  "addrs": [
+   "179b53"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFRate Now",
+  "max": 18,
+  "addrs": [
+   "179cdb"
+  ],
+  "tr": "!C!cFFFFFFAvaliar"
+ },
+ {
+  "en": "!C!cFFFFFFLater",
+  "max": 15,
+  "addrs": [
+   "179cee"
+  ],
+  "tr": "!C!cFFFFFFAdiar"
+ },
+ {
+  "en": "!C!cFFFFFFOUI",
+  "max": 13,
+  "addrs": [
+   "179d20"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNON",
+  "max": 13,
+  "addrs": [
+   "179d2e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFJetzt bewerten",
+  "max": 24,
+  "addrs": [
+   "179d3c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Start",
+  "max": 5,
+  "addrs": [
+   "179d9f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Commencer",
+  "max": 9,
+  "addrs": [
+   "179dac"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Mining Pick",
+  "max": 11,
+  "addrs": [
+   "179e19"
+  ],
+  "tr": "Picareta"
+ },
+ {
+  "en": "Bergbaupickel",
+  "max": 13,
+  "addrs": [
+   "179e2f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c%X%s x %dea!N",
+  "max": 15,
+  "addrs": [
+   "179e7a"
+  ],
+  "tr": "!c%X%s x %d!N"
+ },
+ {
+  "en": "!c%X%s x Jeweils %d!N",
+  "max": 21,
+  "addrs": [
+   "179ea9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF2F2There is an unlimited entry pass in your inventory.",
+  "max": 60,
+  "addrs": [
+   "179eeb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF2F2Du hast eine Dauereintrittskarte in deinem Inventar.",
+  "max": 61,
+  "addrs": [
+   "179fb2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Legend",
+  "max": 6,
+  "addrs": [
+   "17a084"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Food",
+  "max": 4,
+  "addrs": [
+   "17a0c8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Nourritre",
+  "max": 9,
+  "addrs": [
+   "17a0d7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Nahrung",
+  "max": 7,
+  "addrs": [
+   "17a0e1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFF0000Main Type(%s) !cFFFF00Tendency(%s)",
+  "max": 43,
+  "addrs": [
+   "17a0f0"
+  ],
+  "tr": " !cFF0000Tipo(%s) !cFFFF00Tendência(%s)"
+ },
+ {
+  "en": " !cFF0000Type principal(%s) !cFFFF00Tendance(%s)",
+  "max": 48,
+  "addrs": [
+   "17a14c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFF0000Haupt Typ(%s) !cFFFF00Tendance(%s)",
+  "max": 43,
+  "addrs": [
+   "17a17d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFF00Special Attack(%d)",
+  "max": 27,
+  "addrs": [
+   "17a1d3"
+  ],
+  "tr": " !cFFFF00Ataque esp.(%d)"
+ },
+ {
+  "en": " !cFFFF00Spezial Attacke(%d)",
+  "max": 28,
+  "addrs": [
+   "17a228"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFF00Special Defense1(%d)",
+  "max": 28,
+  "addrs": [
+   "17a25f"
+  ],
+  "tr": "!cFFFF00Defesa esp.1(%d)"
+ },
+ {
+  "en": "!cFFFF00Spezielle Verteidigung1(%d)",
+  "max": 35,
+  "addrs": [
+   "17a2b6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFF00Special Defense2(%d)",
+  "max": 29,
+  "addrs": [
+   "17a2f4"
+  ],
+  "tr": " !cFFFF00Defesa esp.2(%d)"
+ },
+ {
+  "en": " !cFFFF00Spezielle Verteidigung2(%d)",
+  "max": 36,
+  "addrs": [
+   "17a34e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFF00Skill Slot(%d)",
+  "max": 23,
+  "addrs": [
+   "17a38e"
+  ],
+  "tr": " !cFFFF00Slot hab.(%d)"
+ },
+ {
+  "en": "!C!cFFFFFFItem's main ability!Nhas been improved(!cFFFF0010%s).",
+  "max": 63,
+  "addrs": [
+   "17a408"
+  ],
+  "tr": "!C!cFFFFFFO atributo principal!Ndo item melhorou(!cFFFF0010%s)."
+ },
+ {
+  "en": "- EMPTY - ",
+  "max": 10,
+  "addrs": [
+   "17a592"
+  ],
+  "tr": "- VAZIO - "
+ },
+ {
+  "en": "- VIDE - ",
+  "max": 9,
+  "addrs": [
+   "17a59d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "- LEER - ",
+  "max": 9,
+  "addrs": [
+   "17a5a7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "- CLOSE - ",
+  "max": 10,
+  "addrs": [
+   "17a5b1"
+  ],
+  "tr": "- SAIR - "
+ },
+ {
+  "en": "- FERMER - ",
+  "max": 11,
+  "addrs": [
+   "17a5bc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFF%s(LV%d)",
+  "max": 16,
+  "addrs": [
+   "17a5e0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFA800%s(%dea)",
+  "max": 16,
+  "addrs": [
+   "17a5f1"
+  ],
+  "tr": "!cFFA800%s(%d)"
+ },
+ {
+  "en": "!cFFA800%s(Jeweils %d)",
+  "max": 22,
+  "addrs": [
+   "17a623"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFF%s!c0060FF(Unidentified)",
+  "max": 32,
+  "addrs": [
+   "17a65b"
+  ],
+  "tr": "!cFFFFFF%s!c0060FF(Não ident.)"
+ },
+ {
+  "en": "!cFFFFFF%s!c0060FF(Nicht identifiziert)",
+  "max": 39,
+  "addrs": [
+   "17a6bd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFF%s!cFFFF00(Paid)",
+  "max": 24,
+  "addrs": [
+   "17a703"
+  ],
+  "tr": "!cFFFFFF%s!cFFFF00(Pago)"
+ },
+ {
+  "en": "!cFFFFFF%s!cFFFF00(Bezahlt)",
+  "max": 27,
+  "addrs": [
+   "17a751"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FF00%s Set Bonus",
+  "max": 20,
+  "addrs": [
+   "17a788"
+  ],
+  "tr": "!c00FF00Bônus %s"
+ },
+ {
+  "en": "!c00FF00%s Appliquer bonus",
+  "max": 26,
+  "addrs": [
+   "17a7b8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " Combine Recipe",
+  "max": 15,
+  "addrs": [
+   "17a804"
+  ],
+  "tr": " Receita comb."
+ },
+ {
+  "en": " Recette d'association",
+  "max": 22,
+  "addrs": [
+   "17a825"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " Kombinations Rezept",
+  "max": 20,
+  "addrs": [
+   "17a83c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFFFFLV.%d",
+  "max": 14,
+  "addrs": [
+   "17a85c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFF0000LV.%d",
+  "max": 14,
+  "addrs": [
+   "17a86b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFFFFNIV.%d",
+  "max": 15,
+  "addrs": [
+   "17a87a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFF0000NIV.%d",
+  "max": 15,
+  "addrs": [
+   "17a88a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFFFFFFLVL%d",
+  "max": 14,
+  "addrs": [
+   "17a89a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " !cFF0000LVL%d",
+  "max": 14,
+  "addrs": [
+   "17a8a9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c31E0C1Home:%s",
+  "max": 15,
+  "addrs": [
+   "17a924"
+  ],
+  "tr": "!c31E0C1Lar:%s"
+ },
+ {
+  "en": "!cFF6EEDNo set Home,can be at town",
+  "max": 34,
+  "addrs": [
+   "17a934"
+  ],
+  "tr": "!cFF6EEDSem lar,defina na vila"
+ },
+ {
+  "en": "!c31E0C1domicile:%s",
+  "max": 19,
+  "addrs": [
+   "17a9a2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c31E0C1hauses:%s",
+  "max": 17,
+  "addrs": [
+   "17a9f0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF6EEDBestimmung des Hauses, kann in der Stadt getan werden",
+  "max": 61,
+  "addrs": [
+   "17aa02"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cdeb887[Combine Recipe]!N",
+  "max": 26,
+  "addrs": [
+   "17aa8e"
+  ],
+  "tr": "!cdeb887[Receita comb.]!N"
+ },
+ {
+  "en": "!cdeb887[Recette d'association]!N",
+  "max": 33,
+  "addrs": [
+   "17aabc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cdeb887[Kombinations Rezept]!N",
+  "max": 31,
+  "addrs": [
+   "17aade"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Extremer Attacken Type",
+  "max": 22,
+  "addrs": [
+   "17ab73"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attacken Type",
+  "max": 13,
+  "addrs": [
+   "17ab8a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Normal",
+  "max": 6,
+  "addrs": [
+   "17ab98",
+   "1869db",
+   "186afb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Verteidigungs Type",
+  "max": 18,
+  "addrs": [
+   "17ab9f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Extremer Verteidigunds Type",
+  "max": 27,
+  "addrs": [
+   "17abb2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Feuer",
+  "max": 5,
+  "addrs": [
+   "17abce"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Eis",
+  "max": 3,
+  "addrs": [
+   "17abd4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Heilig",
+  "max": 6,
+  "addrs": [
+   "17abd8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Dunkel",
+  "max": 6,
+  "addrs": [
+   "17abdf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "type d'attaque",
+  "max": 14,
+  "addrs": [
+   "17abfe"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Feu",
+  "max": 3,
+  "addrs": [
+   "17ac40"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Gel",
+  "max": 3,
+  "addrs": [
+   "17ac44"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Saint",
+  "max": 5,
+  "addrs": [
+   "17ac48"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Extreme Attack",
+  "max": 14,
+  "addrs": [
+   "17aca4"
+  ],
+  "tr": "Ataque extremo"
+ },
+ {
+  "en": "Extreme Defense",
+  "max": 15,
+  "addrs": [
+   "17acb3"
+  ],
+  "tr": "Defesa extrema"
+ },
+ {
+  "en": "Fire",
+  "max": 4,
+  "addrs": [
+   "17acc3"
+  ],
+  "tr": "Fogo"
+ },
+ {
+  "en": "Frost",
+  "max": 5,
+  "addrs": [
+   "17acc8"
+  ],
+  "tr": "Gelo"
+ },
+ {
+  "en": "Holy",
+  "max": 4,
+  "addrs": [
+   "17acce"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Dark",
+  "max": 4,
+  "addrs": [
+   "17acd3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Magic",
+  "max": 5,
+  "addrs": [
+   "17acd8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Rare",
+  "max": 4,
+  "addrs": [
+   "17acde"
+  ],
+  "tr": "Raro"
+ },
+ {
+  "en": "Epic",
+  "max": 4,
+  "addrs": [
+   "17ace3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Unique",
+  "max": 6,
+  "addrs": [
+   "17ace8"
+  ],
+  "tr": "Único"
+ },
+ {
+  "en": "Magique",
+  "max": 7,
+  "addrs": [
+   "17ad1d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Epique",
+  "max": 6,
+  "addrs": [
+   "17ad25"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Magisch",
+  "max": 7,
+  "addrs": [
+   "17ad2c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Rar",
+  "max": 3,
+  "addrs": [
+   "17ad34"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Episch",
+  "max": 6,
+  "addrs": [
+   "17ad38"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Einzigartig",
+  "max": 11,
+  "addrs": [
+   "17ad3f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000Cannot summon in this area.",
+  "max": 35,
+  "addrs": [
+   "17ad71"
+  ],
+  "tr": "!cFF0000Não pode invocar aqui."
+ },
+ {
+  "en": "!cFF0000Tu ne peux pas invoquer ici.",
+  "max": 36,
+  "addrs": [
+   "17adbf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF%s Use [Owned:%d]",
+  "max": 27,
+  "addrs": [
+   "17ae49"
+  ],
+  "tr": "!C!cFFFFFF%s Usar [Tem:%d]"
+ },
+ {
+  "en": "!C!cFFFFFF%s Utiliser [Solde:%d]",
+  "max": 32,
+  "addrs": [
+   "17ae86"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF%s Benutzen [Guthaben:%d]",
+  "max": 35,
+  "addrs": [
+   "17aea7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CBuy !cFFFFFF%s for %dZEN",
+  "max": 26,
+  "addrs": [
+   "17aeee"
+  ],
+  "tr": "!CComprar !cFFFFFF%s:%dZEN"
+ },
+ {
+  "en": "!C!cFFFFFF%s Payer %dZEN",
+  "max": 24,
+  "addrs": [
+   "17af25"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF%s Mit %dZEN einkaufen",
+  "max": 32,
+  "addrs": [
+   "17af3e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Owned %dZEN]!N%s",
+  "max": 27,
+  "addrs": [
+   "17af80"
+  ],
+  "tr": "!C!cFFFFFF[Saldo %dZEN]!N%s"
+ },
+ {
+  "en": "!C!cFFFFFF[Solde %dZEN]!N%s",
+  "max": 27,
+  "addrs": [
+   "17afbc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Guthaben %dZEN]!N%s",
+  "max": 30,
+  "addrs": [
+   "17afd8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFExit",
+  "max": 14,
+  "addrs": [
+   "17b014"
+  ],
+  "tr": "!C!cFFFFFFSair"
+ },
+ {
+  "en": "!C!cFFFFFFQuitter",
+  "max": 17,
+  "addrs": [
+   "17b034"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFVerlassen",
+  "max": 19,
+  "addrs": [
+   "17b046"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFBuy %s(20ea)!Nfor 3000Zen!cFF0000(Discounted - 25%s)",
+  "max": 62,
+  "addrs": [
+   "17b06e"
+  ],
+  "tr": "!C!cFFFFFFCompre %s(20)!Npor 3000Zen!cFF0000(Desconto - 25%s)"
+ },
+ {
+  "en": "!C!cFFFFFFAcheter %s(20)!Npour 3000 Zen!cFF0000(Rabais de 25%s)",
+  "max": 63,
+  "addrs": [
+   "17b0e7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cffffffCheck Mail?",
+  "max": 21,
+  "addrs": [
+   "17b1af"
+  ],
+  "tr": "!C!cffffffVer cartas?"
+ },
+ {
+  "en": "!C!cffffffNachrichten checken?",
+  "max": 30,
+  "addrs": [
+   "17b214"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cF5CA00Accessing, please wait.",
+  "max": 33,
+  "addrs": [
+   "17b299"
+  ],
+  "tr": "!C!cF5CA00Acessando, aguarde."
+ },
+ {
+  "en": "!C!cF5CA00En cours. Un instant.",
+  "max": 31,
+  "addrs": [
+   "17b2fd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFID",
+  "max": 10,
+  "addrs": [
+   "17b401"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!COUI",
+  "max": 5,
+  "addrs": [
+   "17b41e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CJA",
+  "max": 4,
+  "addrs": [
+   "17b424"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CYES",
+  "max": 5,
+  "addrs": [
+   "17b429"
+  ],
+  "tr": "!CSIM"
+ },
+ {
+  "en": "!CNON",
+  "max": 5,
+  "addrs": [
+   "17b42f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CNEIN",
+  "max": 6,
+  "addrs": [
+   "17b435"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CNO",
+  "max": 4,
+  "addrs": [
+   "17b43c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFCANCEL",
+  "max": 16,
+  "addrs": [
+   "17b450"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFOK",
+  "max": 12,
+  "addrs": [
+   "17b461"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFYES",
+  "max": 13,
+  "addrs": [
+   "17b46e"
+  ],
+  "tr": "!C!cFFFFFFSIM"
+ },
+ {
+  "en": "!C!cFFFFFFOui",
+  "max": 13,
+  "addrs": [
+   "17b48d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFJa",
+  "max": 12,
+  "addrs": [
+   "17b49b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNO",
+  "max": 12,
+  "addrs": [
+   "17b4a8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNon",
+  "max": 13,
+  "addrs": [
+   "17b4c9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNein",
+  "max": 14,
+  "addrs": [
+   "17b4d7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Yes",
+  "max": 3,
+  "addrs": [
+   "17b4e9"
+  ],
+  "tr": "Sim"
+ },
+ {
+  "en": "No",
+  "max": 2,
+  "addrs": [
+   "17b4ed"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Send",
+  "max": 4,
+  "addrs": [
+   "17b4f0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Reply",
+  "max": 5,
+  "addrs": [
+   "17b4f5"
+  ],
+  "tr": "Resp."
+ },
+ {
+  "en": "Delete",
+  "max": 6,
+  "addrs": [
+   "17b4fb"
+  ],
+  "tr": "Apagar"
+ },
+ {
+  "en": "!C!cFFFFFFEasy",
+  "max": 14,
+  "addrs": [
+   "17b502"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFHard",
+  "max": 14,
+  "addrs": [
+   "17b511"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFComplete",
+  "max": 18,
+  "addrs": [
+   "17b520"
+  ],
+  "tr": "!C!cFFFFFFCompleto"
+ },
+ {
+  "en": "!C!cFFFFFFYes",
+  "max": 13,
+  "addrs": [
+   "17b533"
+  ],
+  "tr": "!C!cFFFFFFSim"
+ },
+ {
+  "en": "Loading Data",
+  "max": 12,
+  "addrs": [
+   "17b541"
+  ],
+  "tr": "Carregando"
+ },
+ {
+  "en": "!C!c00FFFFIdentify Item",
+  "max": 23,
+  "addrs": [
+   "17b54e"
+  ],
+  "tr": "!C!c00FFFFIdentificar"
+ },
+ {
+  "en": "!C!c00FFFFRefine Item",
+  "max": 21,
+  "addrs": [
+   "17b566"
+  ],
+  "tr": "!C!c00FFFFRefinar"
+ },
+ {
+  "en": "!C!c00FFFFCombine Item",
+  "max": 22,
+  "addrs": [
+   "17b57c"
+  ],
+  "tr": "!C!c00FFFFCombinar"
+ },
+ {
+  "en": "!C!c00FFFFCreate Sheathe Stone",
+  "max": 30,
+  "addrs": [
+   "17b593"
+  ],
+  "tr": "!C!c00FFFFCriar pedra engaste"
+ },
+ {
+  "en": "Success",
+  "max": 7,
+  "addrs": [
+   "17b5b2"
+  ],
+  "tr": "Sucesso"
+ },
+ {
+  "en": "Fail",
+  "max": 4,
+  "addrs": [
+   "17b5ba"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "North",
+  "max": 5,
+  "addrs": [
+   "17b5bf"
+  ],
+  "tr": "Norte"
+ },
+ {
+  "en": "East",
+  "max": 4,
+  "addrs": [
+   "17b5c5",
+   "187634"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "South",
+  "max": 5,
+  "addrs": [
+   "17b5ca",
+   "18763b"
+  ],
+  "tr": "Sul"
+ },
+ {
+  "en": "West",
+  "max": 4,
+  "addrs": [
+   "17b5d0",
+   "187642"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00* Signpost *!N",
+  "max": 24,
+  "addrs": [
+   "17b5d5"
+  ],
+  "tr": "!C!cFFFF00* Placa *!N"
+ },
+ {
+  "en": "!cFFFFFFOnly the strong survive!",
+  "max": 32,
+  "addrs": [
+   "17b5ee"
+  ],
+  "tr": "!cFFFFFFSó os fortes sobrevivem!"
+ },
+ {
+  "en": "!cFFFFFF!CHidden mission achieved",
+  "max": 33,
+  "addrs": [
+   "17b60f"
+  ],
+  "tr": "!cFFFFFF!CMissão oculta concluída"
+ },
+ {
+  "en": "!cFFFF00!CAcquired new title!!",
+  "max": 30,
+  "addrs": [
+   "17b631"
+  ],
+  "tr": "!cFFFF00!CNovo título obtido!"
+ },
+ {
+  "en": "!cFFFFFFDesignate as Home:!c00FF00%s",
+  "max": 36,
+  "addrs": [
+   "17b650"
+  ],
+  "tr": "!cFFFFFFDefinir como lar:!c00FF00%s"
+ },
+ {
+  "en": "Examining   ",
+  "max": 12,
+  "addrs": [
+   "17b675"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Examining.  ",
+  "max": 12,
+  "addrs": [
+   "17b682"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Examining.. ",
+  "max": 12,
+  "addrs": [
+   "17b68f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Examining...",
+  "max": 12,
+  "addrs": [
+   "17b69c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Examine Complete!",
+  "max": 17,
+  "addrs": [
+   "17b6a9"
+  ],
+  "tr": "Avaliação pronta!"
+ },
+ {
+  "en": "Combining   ",
+  "max": 12,
+  "addrs": [
+   "17b6bb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Combining.  ",
+  "max": 12,
+  "addrs": [
+   "17b6c8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Combining.. ",
+  "max": 12,
+  "addrs": [
+   "17b6d5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Combining...",
+  "max": 12,
+  "addrs": [
+   "17b6e2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Combine Complete!",
+  "max": 17,
+  "addrs": [
+   "17b6ef"
+  ],
+  "tr": "Combinado!"
+ },
+ {
+  "en": "Refining   ",
+  "max": 11,
+  "addrs": [
+   "17b701"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Refining.  ",
+  "max": 11,
+  "addrs": [
+   "17b70d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Refining.. ",
+  "max": 11,
+  "addrs": [
+   "17b719"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Refining...",
+  "max": 11,
+  "addrs": [
+   "17b725"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Refine Complete!",
+  "max": 16,
+  "addrs": [
+   "17b731"
+  ],
+  "tr": "Refinado!"
+ },
+ {
+  "en": "Strengthening   ",
+  "max": 16,
+  "addrs": [
+   "17b742"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Strengthening.  ",
+  "max": 16,
+  "addrs": [
+   "17b753"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Strengthening.. ",
+  "max": 16,
+  "addrs": [
+   "17b764"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Strengthening...",
+  "max": 16,
+  "addrs": [
+   "17b775"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Strengthening Complete!",
+  "max": 23,
+  "addrs": [
+   "17b786"
+  ],
+  "tr": "Reforço concluído!"
+ },
+ {
+  "en": "Extracting...",
+  "max": 13,
+  "addrs": [
+   "17b79e"
+  ],
+  "tr": "Extraindo..."
+ },
+ {
+  "en": "Extraction Complete!!",
+  "max": 21,
+  "addrs": [
+   "17b7ac"
+  ],
+  "tr": "Extração concluída!!"
+ },
+ {
+  "en": "Magic Item or Higher",
+  "max": 20,
+  "addrs": [
+   "17b7c2"
+  ],
+  "tr": "Mágico ou superior"
+ },
+ {
+  "en": "%s class item",
+  "max": 13,
+  "addrs": [
+   "17b7d7"
+  ],
+  "tr": "Item cl. %s"
+ },
+ {
+  "en": "!cFF0000[Active] ",
+  "max": 17,
+  "addrs": [
+   "17b7e5"
+  ],
+  "tr": "!cFF0000[Ativa] "
+ },
+ {
+  "en": "!c008BFF[Passive] ",
+  "max": 18,
+  "addrs": [
+   "17b7f7"
+  ],
+  "tr": "!c008BFF[Passiva] "
+ },
+ {
+  "en": "!c1CFF00[Buff] ",
+  "max": 15,
+  "addrs": [
+   "17b80a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c8D00FF[Ultimate] ",
+  "max": 19,
+  "addrs": [
+   "17b81a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Quest Start",
+  "max": 11,
+  "addrs": [
+   "17b82e"
+  ],
+  "tr": "Nova missão"
+ },
+ {
+  "en": "Quest Complete",
+  "max": 14,
+  "addrs": [
+   "17b83a"
+  ],
+  "tr": "Missão feita"
+ },
+ {
+  "en": "Oui",
+  "max": 3,
+  "addrs": [
+   "17bb5f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Non",
+  "max": 3,
+  "addrs": [
+   "17bb63"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Envoyer",
+  "max": 7,
+  "addrs": [
+   "17bb67"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Supprimer",
+  "max": 9,
+  "addrs": [
+   "17bb79"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFFacile",
+  "max": 16,
+  "addrs": [
+   "17bb83"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFDifficile",
+  "max": 19,
+  "addrs": [
+   "17bb94"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFExaminerobjet",
+  "max": 23,
+  "addrs": [
+   "17bbd3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFRaffinerobjet",
+  "max": 23,
+  "addrs": [
+   "17bbeb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFAllierobjet",
+  "max": 21,
+  "addrs": [
+   "17bc03"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFRengainerpierre",
+  "max": 25,
+  "addrs": [
+   "17bc19"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Echec",
+  "max": 5,
+  "addrs": [
+   "17bc3d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Nord",
+  "max": 4,
+  "addrs": [
+   "17bc43",
+   "187665",
+   "187681"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Est",
+  "max": 3,
+  "addrs": [
+   "17bc48",
+   "18766c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Sud",
+  "max": 3,
+  "addrs": [
+   "17bc4c",
+   "187673"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ouest",
+  "max": 5,
+  "addrs": [
+   "17bc50",
+   "18767a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00* Panneau *!N",
+  "max": 23,
+  "addrs": [
+   "17bc56"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFSeuls les plus forts survivent !",
+  "max": 40,
+  "addrs": [
+   "17bc6e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFF00!CNouveau titre obtenu !!",
+  "max": 33,
+  "addrs": [
+   "17bcba"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFMarquer destination retour:!c00FF00%s",
+  "max": 45,
+  "addrs": [
+   "17bcdc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "En cours   ",
+  "max": 11,
+  "addrs": [
+   "17bd0a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "En cours.  ",
+  "max": 11,
+  "addrs": [
+   "17bd16"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "En cours.. ",
+  "max": 11,
+  "addrs": [
+   "17bd22"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "En cours...",
+  "max": 11,
+  "addrs": [
+   "17bd2e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "objet de class %s",
+  "max": 17,
+  "addrs": [
+   "17bd6c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000[Actif] ",
+  "max": 16,
+  "addrs": [
+   "17bd7e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c008BFF[Passif] ",
+  "max": 17,
+  "addrs": [
+   "17bd8f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c1CFF00[Booste] ",
+  "max": 17,
+  "addrs": [
+   "17bda1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c8D00FF[Ultime] ",
+  "max": 17,
+  "addrs": [
+   "17bdb3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Commencer la mission",
+  "max": 20,
+  "addrs": [
+   "17bdc5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ja",
+  "max": 2,
+  "addrs": [
+   "17bdec"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Nein",
+  "max": 4,
+  "addrs": [
+   "17bdef"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Senden",
+  "max": 6,
+  "addrs": [
+   "17bdf4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Antworten",
+  "max": 9,
+  "addrs": [
+   "17bdfb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFLeicht",
+  "max": 16,
+  "addrs": [
+   "17be0e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFSchwer",
+  "max": 16,
+  "addrs": [
+   "17be1f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Lade Daten",
+  "max": 10,
+  "addrs": [
+   "17be47"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFUntersuche Gegenstand",
+  "max": 31,
+  "addrs": [
+   "17be52"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFVeredle Gegenstand",
+  "max": 28,
+  "addrs": [
+   "17be72"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFKombiniere Gegenstand",
+  "max": 31,
+  "addrs": [
+   "17be8f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FFFFErstelle Sockelstein",
+  "max": 30,
+  "addrs": [
+   "17beaf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Erfolgreich",
+  "max": 11,
+  "addrs": [
+   "17bece"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Fehlgeschlagen",
+  "max": 14,
+  "addrs": [
+   "17beda"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ost",
+  "max": 3,
+  "addrs": [
+   "17bee9",
+   "187688"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Westen",
+  "max": 6,
+  "addrs": [
+   "17bef2",
+   "187696"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00* Zeichen *!N",
+  "max": 23,
+  "addrs": [
+   "17bef9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFF!CVersteckte Mission aufgedeckt",
+  "max": 39,
+  "addrs": [
+   "17bf35"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFF00!CNeuen Titel erhalten !!",
+  "max": 33,
+  "addrs": [
+   "17bf5d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchen   ",
+  "max": 14,
+  "addrs": [
+   "17bfa8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchen.  ",
+  "max": 14,
+  "addrs": [
+   "17bfb7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchen.. ",
+  "max": 14,
+  "addrs": [
+   "17bfc6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchen...",
+  "max": 14,
+  "addrs": [
+   "17bfd5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchung abgeschlossen!",
+  "max": 27,
+  "addrs": [
+   "17bfe4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln   ",
+  "max": 11,
+  "addrs": [
+   "17c000"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln.  ",
+  "max": 11,
+  "addrs": [
+   "17c00c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln.. ",
+  "max": 11,
+  "addrs": [
+   "17c018"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln...",
+  "max": 11,
+  "addrs": [
+   "17c024"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Veredeln abgeschlossen!",
+  "max": 23,
+  "addrs": [
+   "17c030"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s Klasse Gegenstand",
+  "max": 20,
+  "addrs": [
+   "17c0c0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000[Aktiv] ",
+  "max": 16,
+  "addrs": [
+   "17c0d5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c008BFF[Passiv] ",
+  "max": 17,
+  "addrs": [
+   "17c0e6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c8D00FF[Ultimativ] ",
+  "max": 20,
+  "addrs": [
+   "17c0f8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Quest starten",
+  "max": 13,
+  "addrs": [
+   "17c10d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Quest Abgeschlossen",
+  "max": 19,
+  "addrs": [
+   "17c11b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFExtreme Action RPG! Thank you for playing Zenonia 4!!N!N!cFFFFFF<TIP>!N!cFFFFFF NOTICE: There is a save-data bug which occurs when abruptly closing Zenonia 4 -- either by force-close or from battery depletion. Please exit Zenonia 4 through normal means to avoid this critical error. Also, we strongly recommend exporting your data onto our servers as a back-up. (Main Menu>> Community>> Export data.)",
+  "max": 408,
+  "addrs": [
+   "17ccbd"
+  ],
+  "tr": "!cFFFFFFAction RPG extremo! Obrigado por jogar Zenonia 4!!N!N!cFFFFFF<DICA>!N!cFFFFFF AVISO: Existe um erro nos dados salvos que ocorre ao fechar Zenonia 4 de repente, seja forçando o fechamento ou por falta de bateria. Saia de Zenonia 4 normalmente para evitar este erro grave. Também recomendamos exportar seus dados para nossos servidores como backup. (Menu principal>> Comunidade>> Exportar dados.)"
+ },
+ {
+  "en": "!cFFFFFFGameplay may suffer due to the processing and resolution specifications of this device.!N!NWe apologize for any inconvenience this may cause.",
+  "max": 149,
+  "addrs": [
+   "17d128"
+  ],
+  "tr": "!cFFFFFFO jogo pode ser afetado pelas especificações de processamento e resolução deste aparelho.!N!NPedimos desculpas pelo incômodo."
+ },
+ {
+  "en": "!C!cFFFFFFDaten erfolgreich abgefragt",
+  "max": 37,
+  "addrs": [
+   "17d3e1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFDaten erfolgreich upgeloaded",
+  "max": 38,
+  "addrs": [
+   "17d407"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFData retrieval successful.",
+  "max": 36,
+  "addrs": [
+   "17d42e"
+  ],
+  "tr": "!C!cFFFFFFDados recuperados."
+ },
+ {
+  "en": "!C!cFFFFFFData upload successful.",
+  "max": 33,
+  "addrs": [
+   "17d453"
+  ],
+  "tr": "!C!cFFFFFFDados enviados."
+ },
+ {
+  "en": "!C!cFFFFFFCreate Group",
+  "max": 22,
+  "addrs": [
+   "17d475"
+  ],
+  "tr": "!C!cFFFFFFCriar grupo"
+ },
+ {
+  "en": "!C!cFFFFFFContinue with this Group name?",
+  "max": 40,
+  "addrs": [
+   "17d48c"
+  ],
+  "tr": "!C!cFFFFFFUsar este nome de grupo?"
+ },
+ {
+  "en": "!C!cFFFFFFCreate ID",
+  "max": 19,
+  "addrs": [
+   "17d4b5"
+  ],
+  "tr": "!C!cFFFFFFCriar ID"
+ },
+ {
+  "en": "!C!cFFFFFFContinue with this ID?",
+  "max": 32,
+  "addrs": [
+   "17d4c9"
+  ],
+  "tr": "!C!cFFFFFFUsar este ID?"
+ },
+ {
+  "en": "!C!cFFFFFFGruppe kreieren",
+  "max": 25,
+  "addrs": [
+   "17d5ff"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFWeiter mit diesem Gruppennamen?",
+  "max": 41,
+  "addrs": [
+   "17d619"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFID kreieren",
+  "max": 21,
+  "addrs": [
+   "17d643"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFWeiter mit dieser ID?",
+  "max": 31,
+  "addrs": [
+   "17d659"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CRank",
+  "max": 6,
+  "addrs": [
+   "17d7a9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CID",
+  "max": 4,
+  "addrs": [
+   "17d7b0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CPoint",
+  "max": 7,
+  "addrs": [
+   "17d7b5"
+  ],
+  "tr": "!CPonto"
+ },
+ {
+  "en": "!CWin",
+  "max": 5,
+  "addrs": [
+   "17d7bd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CLose",
+  "max": 6,
+  "addrs": [
+   "17d7c3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CClassement",
+  "max": 12,
+  "addrs": [
+   "17d7f1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!Cpoint",
+  "max": 7,
+  "addrs": [
+   "17d7fe"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!Cperdu",
+  "max": 7,
+  "addrs": [
+   "17d80f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CPunkt",
+  "max": 7,
+  "addrs": [
+   "17d817"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CGewonnen",
+  "max": 10,
+  "addrs": [
+   "17d81f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CVerloren",
+  "max": 10,
+  "addrs": [
+   "17d82a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "droid-sans",
+  "max": 10,
+  "addrs": [
+   "17d85f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFTip %d",
+  "max": 16,
+  "addrs": [
+   "17d87d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFConnecting",
+  "max": 20,
+  "addrs": [
+   "17d88e",
+   "187bbb"
+  ],
+  "tr": "!C!cFFFFFFConectando"
+ },
+ {
+  "en": "!C!cFFFFFFEn cours de connexion",
+  "max": 31,
+  "addrs": [
+   "17d8b7",
+   "187c3b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFwird verbunden",
+  "max": 24,
+  "addrs": [
+   "17d8d7",
+   "187c86"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FF00Complete NPC:%s!N",
+  "max": 25,
+  "addrs": [
+   "17d9ab"
+  ],
+  "tr": "!c00FF00Entregar a:%s!N"
+ },
+ {
+  "en": "[%s] Quest Starting.",
+  "max": 20,
+  "addrs": [
+   "17da3c"
+  ],
+  "tr": "[%s] Nova missão."
+ },
+ {
+  "en": "[%s] Commencer la mission.",
+  "max": 26,
+  "addrs": [
+   "17da7b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "[%s] Angefangenes Quest.",
+  "max": 24,
+  "addrs": [
+   "17da96"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFF00[%s] Quest Completed.",
+  "max": 29,
+  "addrs": [
+   "17dad1"
+  ],
+  "tr": "!cFFFF00[%s] Missão cumprida."
+ },
+ {
+  "en": "Unspecified",
+  "max": 11,
+  "addrs": [
+   "17daef"
+  ],
+  "tr": "Indefinido"
+ },
+ {
+  "en": "!cFF0000[%s] Quest Abandoned.",
+  "max": 29,
+  "addrs": [
+   "17dafb"
+  ],
+  "tr": "!cFF0000[%s] Missão anulada."
+ },
+ {
+  "en": "!cFFFF00[%s] Abgeschlossenes Quest.",
+  "max": 35,
+  "addrs": [
+   "17dbcd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "nicht spezifiziert",
+  "max": 18,
+  "addrs": [
+   "17dbf1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000[%s] Abgebrochenes Quest.",
+  "max": 33,
+  "addrs": [
+   "17dc04"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Punish",
+  "max": 6,
+  "addrs": [
+   "17dc94"
+  ],
+  "tr": "Punir"
+ },
+ {
+  "en": "Obliterate",
+  "max": 10,
+  "addrs": [
+   "17dc9b"
+  ],
+  "tr": "Aniquilar"
+ },
+ {
+  "en": "Punir",
+  "max": 5,
+  "addrs": [
+   "17dca6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Strafe",
+  "max": 6,
+  "addrs": [
+   "17dcbf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Investigate",
+  "max": 11,
+  "addrs": [
+   "17dce0"
+  ],
+  "tr": "Investigar"
+ },
+ {
+  "en": "Meet",
+  "max": 4,
+  "addrs": [
+   "17dcec"
+  ],
+  "tr": "Ver"
+ },
+ {
+  "en": "Investiger",
+  "max": 10,
+  "addrs": [
+   "17dcff"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Rencontre",
+  "max": 9,
+  "addrs": [
+   "17dd0a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c%s%s Investigate %s",
+  "max": 21,
+  "addrs": [
+   "17dd2b"
+  ],
+  "tr": "!c%s%s Investigar %s"
+ },
+ {
+  "en": "Target:",
+  "max": 7,
+  "addrs": [
+   "17dd41"
+  ],
+  "tr": "Alvo:"
+ },
+ {
+  "en": "!c%s%s Move to %s",
+  "max": 17,
+  "addrs": [
+   "17dd49"
+  ],
+  "tr": "!c%s%s Ir para %s"
+ },
+ {
+  "en": "!c%s%s Investiger %s",
+  "max": 20,
+  "addrs": [
+   "17dd85"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Objectif:",
+  "max": 9,
+  "addrs": [
+   "17dd9a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c%s%s Entrer dans:%s",
+  "max": 21,
+  "addrs": [
+   "17dda4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ziel:",
+  "max": 5,
+  "addrs": [
+   "17ddcc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c%s%sConnect to network ",
+  "max": 25,
+  "addrs": [
+   "17dec8"
+  ],
+  "tr": "!c%s%sConectar à rede "
+ },
+ {
+  "en": "!c%s%sMit Netzwerk verbinden  ",
+  "max": 30,
+  "addrs": [
+   "17df1f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "EXP:%d",
+  "max": 6,
+  "addrs": [
+   "17df65"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Compensation:%d Gold",
+  "max": 20,
+  "addrs": [
+   "17df8b"
+  ],
+  "tr": "Prêmio:%d Ouro"
+ },
+ {
+  "en": "Compensation:%d Or",
+  "max": 18,
+  "addrs": [
+   "17dfaf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Skill Point:%d",
+  "max": 14,
+  "addrs": [
+   "17dff6"
+  ],
+  "tr": "Pts. hab.:%d"
+ },
+ {
+  "en": "Skill Punkt:%d",
+  "max": 14,
+  "addrs": [
+   "17e036"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " GAMEVIL",
+  "max": 8,
+  "addrs": [
+   "17e094"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!N!cFFFF00%d Or",
+  "max": 15,
+  "addrs": [
+   "17e0c1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!N!cFFFF00%d Gold",
+  "max": 17,
+  "addrs": [
+   "17e0d1"
+  ],
+  "tr": "!N!cFFFF00%d Ouro"
+ },
+ {
+  "en": "!N!cFFFF00%d Zen",
+  "max": 16,
+  "addrs": [
+   "17e0e3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Clone",
+  "max": 5,
+  "addrs": [
+   "17e0f8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Verbrannt",
+  "max": 9,
+  "addrs": [
+   "17e10d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s Chance:%d%s",
+  "max": 14,
+  "addrs": [
+   "17e11e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%sChance:%d%s",
+  "max": 13,
+  "addrs": [
+   "17e14a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Duration:%dsec",
+  "max": 14,
+  "addrs": [
+   "17e17f"
+  ],
+  "tr": "Duração:%dseg"
+ },
+ {
+  "en": "Dauer:%dSek",
+  "max": 11,
+  "addrs": [
+   "17e1ae"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " Clone",
+  "max": 6,
+  "addrs": [
+   "17e1cd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": " Verbrannt",
+  "max": 10,
+  "addrs": [
+   "17e1dc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "  Duration:%dsec",
+  "max": 16,
+  "addrs": [
+   "17e21d"
+  ],
+  "tr": "  Duração:%dseg"
+ },
+ {
+  "en": "  Dauer:%dSek",
+  "max": 13,
+  "addrs": [
+   "17e252"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Next Level",
+  "max": 10,
+  "addrs": [
+   "17e28c"
+  ],
+  "tr": "Próx. nív."
+ },
+ {
+  "en": "Niveau suivant",
+  "max": 14,
+  "addrs": [
+   "17e2d5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cBC8F8F[Required:LVL%d]",
+  "max": 24,
+  "addrs": [
+   "17e315"
+  ],
+  "tr": "!cBC8F8F[Requer:LVL%d]"
+ },
+ {
+  "en": "!cBC8F8F[Les conditions d'obtention:NIV%d]",
+  "max": 42,
+  "addrs": [
+   "17e34b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cBC8F8F[Empfangsbedingungen:LVL%d]",
+  "max": 35,
+  "addrs": [
+   "17e376"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "SP %d",
+  "max": 5,
+  "addrs": [
+   "17e3b6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attack:%d%s",
+  "max": 11,
+  "addrs": [
+   "17e3c8"
+  ],
+  "tr": "Ataque:%d%s"
+ },
+ {
+  "en": "Niveau d'attaque:%d%s",
+  "max": 21,
+  "addrs": [
+   "17e3e3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attacke Rating:%d%s",
+  "max": 19,
+  "addrs": [
+   "17e3f9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%sDamage over time:%s%d%s",
+  "max": 25,
+  "addrs": [
+   "17e41c"
+  ],
+  "tr": "%sDano contínuo:%s%d%s"
+ },
+ {
+  "en": " %s%s Chance:%d%s",
+  "max": 17,
+  "addrs": [
+   "17e4a2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s Duration:%dsec",
+  "max": 17,
+  "addrs": [
+   "17e4ff"
+  ],
+  "tr": "%s Duração:%dseg"
+ },
+ {
+  "en": "%s Dauer:%dSek",
+  "max": 14,
+  "addrs": [
+   "17e537"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Create ID]",
+  "max": 21,
+  "addrs": [
+   "17e569"
+  ],
+  "tr": "!C!cFFFFFF[Criar ID]"
+ },
+ {
+  "en": "!C!cFFFFFF[ID kreieren]",
+  "max": 23,
+  "addrs": [
+   "17e5b4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "%s(LV %d)",
+  "max": 9,
+  "addrs": [
+   "17e6d8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!CNotice",
+  "max": 8,
+  "addrs": [
+   "17e6e2"
+  ],
+  "tr": "!CAviso"
+ },
+ {
+  "en": "!CNotiz",
+  "max": 7,
+  "addrs": [
+   "17e6fa"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFMaximum allowed ZEN reached.!N(MAX : %dZen)",
+  "max": 53,
+  "addrs": [
+   "17e711"
+  ],
+  "tr": "!C!cFFFFFFAtingiu o máximo de ZEN.!N(MAX : %dZen)"
+ },
+ {
+  "en": "!C!cFFFFFFErlaubtes ZEN Maximum erreicht!N(MAX : %dZen)",
+  "max": 55,
+  "addrs": [
+   "17e7c7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFMaximum allowed Gold reached.!N(MAX : %dGold)",
+  "max": 55,
+  "addrs": [
+   "17e83e"
+  ],
+  "tr": "!C!cFFFFFFAtingiu o máximo de Ouro.!N(MAX : %dOuro)"
+ },
+ {
+  "en": "!C!cFFFFFFErlaubtes Gold Maximum erreicht!N(MAX : %dGold)",
+  "max": 57,
+  "addrs": [
+   "17e905"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Item to be refined",
+  "max": 18,
+  "addrs": [
+   "17ea34"
+  ],
+  "tr": "Item a refinar"
+ },
+ {
+  "en": "Gegenstand wird veredelt",
+  "max": 24,
+  "addrs": [
+   "17ea75"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "- No Title -",
+  "max": 12,
+  "addrs": [
+   "17eabf"
+  ],
+  "tr": "-Sem título-"
+ },
+ {
+  "en": "- Sans titre -",
+  "max": 14,
+  "addrs": [
+   "17eadd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "- Kein Titel -",
+  "max": 14,
+  "addrs": [
+   "17eaec"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Charge:%dGOLD",
+  "max": 13,
+  "addrs": [
+   "17eb16"
+  ],
+  "tr": "Custo:%dOURO"
+ },
+ {
+  "en": "prix:%dGOLD",
+  "max": 11,
+  "addrs": [
+   "17eb35"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Laden:%dGOLD",
+  "max": 12,
+  "addrs": [
+   "17eb41"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Tendency",
+  "max": 8,
+  "addrs": [
+   "17eb8c"
+  ],
+  "tr": "Tendênc."
+ },
+ {
+  "en": "Tendance",
+  "max": 8,
+  "addrs": [
+   "17eb9c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Tendenz",
+  "max": 7,
+  "addrs": [
+   "17eba5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Special Attack",
+  "max": 14,
+  "addrs": [
+   "17ebb4"
+  ],
+  "tr": "Ataque esp."
+ },
+ {
+  "en": "Spezial Attacke",
+  "max": 15,
+  "addrs": [
+   "17ebe2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Special Defense",
+  "max": 15,
+  "addrs": [
+   "17ebff"
+  ],
+  "tr": "Defesa esp."
+ },
+ {
+  "en": "Spezielle Verteidigung",
+  "max": 22,
+  "addrs": [
+   "17ec2f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFID Search",
+  "max": 19,
+  "addrs": [
+   "17ec6d"
+  ],
+  "tr": "!C!cFFFFFFBuscar ID"
+ },
+ {
+  "en": "!C!cFFFFFFWould you like to search?",
+  "max": 35,
+  "addrs": [
+   "17ec81"
+  ],
+  "tr": "!C!cFFFFFFDeseja buscar?"
+ },
+ {
+  "en": "!C!cFFFFFFRecherche d'ID",
+  "max": 24,
+  "addrs": [
+   "17ecd6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFlancer une recherche ?",
+  "max": 32,
+  "addrs": [
+   "17ecef"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFID Suche",
+  "max": 18,
+  "addrs": [
+   "17ed10"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000!C(Not Received: %dea)",
+  "max": 30,
+  "addrs": [
+   "17ed88"
+  ],
+  "tr": "!cFF0000!C(Não recebido: %d)"
+ },
+ {
+  "en": "!cFF0000!C(Nicht erhalten: je%d)",
+  "max": 32,
+  "addrs": [
+   "17edeb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFF00Fame LV %d Improved!NFame POINT %dAcquired!N!cFFFFFFRandom Treasure Chest*%dAcquired!N%s",
+  "max": 96,
+  "addrs": [
+   "17ee33"
+  ],
+  "tr": "!cFFFF00Fama LV %d aumentou!NPontos de fama %d obtidos!N!cFFFFFFBaú aleatório*%d obtido!N%s"
+ },
+ {
+  "en": "!cFFFFFF!CLatest News Update",
+  "max": 28,
+  "addrs": [
+   "17f01e"
+  ],
+  "tr": "!cFFFFFF!CÚltimas notícias"
+ },
+ {
+  "en": "!cFFFFFF!CNeuestes News Update",
+  "max": 30,
+  "addrs": [
+   "17f07a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFA825Notice",
+  "max": 16,
+  "addrs": [
+   "17f0bd"
+  ],
+  "tr": "!C!cFFA825Aviso"
+ },
+ {
+  "en": "!C!cFFA825Notiz",
+  "max": 15,
+  "addrs": [
+   "17f0df"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFLeveling can be done quicker in the Den of Trials than in the filed.",
+  "max": 76,
+  "addrs": [
+   "17f100"
+  ],
+  "tr": "!cFFFFFFVocê sobe de nível mais rápido na Den of Trials do que no campo."
+ },
+ {
+  "en": "!cFFFFFFFame LVL.%02d",
+  "max": 21,
+  "addrs": [
+   "17f2ab"
+  ],
+  "tr": "!cFFFFFFFama LVL.%02d"
+ },
+ {
+  "en": "!cFFFFFFGloire NIV.%02d",
+  "max": 23,
+  "addrs": [
+   "17f2d8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFRuhm LVL.%02d",
+  "max": 21,
+  "addrs": [
+   "17f2f0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF0000%d!cFFFFFFplayers!Nregistered!N!cF89A00%s!cFFFFFF's character .",
+  "max": 73,
+  "addrs": [
+   "17f32a"
+  ],
+  "tr": "!C!cFF0000%d!cFFFFFFjogadores!Nregistraram!N!cF89A00%s!cFFFFFF."
+ },
+ {
+  "en": "!C!cFF0000%d!cFFFFFFjoueurs!Nont enregistre!Nle personnage de !cF89A00%s!cFFFFFF.",
+  "max": 81,
+  "addrs": [
+   "17f3dc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF0000%d!cFFFFFFSpieler!Nsind registriert!N!cF89A00%s!cFFFFFF's Charakter,",
+  "max": 78,
+  "addrs": [
+   "17f42e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cF89A00[Received a present.]",
+  "max": 31,
+  "addrs": [
+   "17f4e2"
+  ],
+  "tr": "!C!cF89A00[Presente recebido.]"
+ },
+ {
+  "en": "!C!cF89A00[Geschenk erhalten.]",
+  "max": 30,
+  "addrs": [
+   "17f54c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFF0000(Not Received : %dea)",
+  "max": 29,
+  "addrs": [
+   "17f595"
+  ],
+  "tr": "!cFF0000(Não recebido : %d)"
+ },
+ {
+  "en": "!cFF0000(Nicht erhalten : je%d)",
+  "max": 31,
+  "addrs": [
+   "17f5f5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFAcquired %d random treasure chest!N%s",
+  "max": 47,
+  "addrs": [
+   "17f631"
+  ],
+  "tr": "!C!cFFFFFFObteve %d baús aleatórios!N%s"
+ },
+ {
+  "en": "!C!cF89A00Did not receive any item.",
+  "max": 35,
+  "addrs": [
+   "17f719"
+  ],
+  "tr": "!C!cF89A00Nenhum item recebido."
+ },
+ {
+  "en": "!cFFFFFFFame LVL.",
+  "max": 17,
+  "addrs": [
+   "17f7e0"
+  ],
+  "tr": "!cFFFFFFFama LVL."
+ },
+ {
+  "en": "!cFFFFFFGloire NIV.",
+  "max": 19,
+  "addrs": [
+   "17f805"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFRuhm LVL.",
+  "max": 17,
+  "addrs": [
+   "17f819"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNeed !cFF0000%dGOLD.",
+  "max": 30,
+  "addrs": [
+   "17f83d"
+  ],
+  "tr": "!C!cFFFFFFReq. !cFF0000%dOURO."
+ },
+ {
+  "en": "!C!cFFFFFFConsume !cFF0000%dGOLD.!NContinue?",
+  "max": 44,
+  "addrs": [
+   "17f85c"
+  ],
+  "tr": "!C!cFFFFFFGastar !cFF0000%dOURO.!NContinuar?"
+ },
+ {
+  "en": "!C!cFFFFFFBrauche !cFF0000%d GOLD.",
+  "max": 34,
+  "addrs": [
+   "17f978"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFEs kostet !cFF0000%d GOLD. Fortfahren?",
+  "max": 48,
+  "addrs": [
+   "17f99b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFNIV.%02d",
+  "max": 16,
+  "addrs": [
+   "17fa68"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFLV.%02d",
+  "max": 15,
+  "addrs": [
+   "17fa79"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFF00FBank!cFF2F2Fis full!Ncannot continue.",
+  "max": 47,
+  "addrs": [
+   "17fa89"
+  ],
+  "tr": "!C!cFFF00FBanco !cFF2F2Fcheio!Nnão pode seguir"
+ },
+ {
+  "en": "!C!cFFFF00Inventory[%s]!cFF2F2Fis full!Ncannot continue.",
+  "max": 56,
+  "addrs": [
+   "17fab9"
+  ],
+  "tr": "!C!cFFFF00Inventário[%s] !cFF2F2Fcheio!Nnão pode seguir"
+ },
+ {
+  "en": "!C!cFFF00FLe banque!cFF2F2Fest plein,!Nimpossible de continuer.",
+  "max": 63,
+  "addrs": [
+   "17fb70"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00L'inventaire[%s]!cFF2F2Fest plein,!Nimpossible de continuer.",
+  "max": 70,
+  "addrs": [
+   "17fbb0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFF00FTasche !cFF2F2Fist voll, !Nkann nicht weiter machen.",
+  "max": 62,
+  "addrs": [
+   "17fbf7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFF00Inventar[%s] !cFF2F2Fist voll, !Nkann nicht weiter machen.",
+  "max": 68,
+  "addrs": [
+   "17fc36"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFOpponent Search",
+  "max": 25,
+  "addrs": [
+   "17fd1b"
+  ],
+  "tr": "!C!cFFFFFFBuscar oponente"
+ },
+ {
+  "en": "!C!cFFFFFFSearch for Opponent?",
+  "max": 30,
+  "addrs": [
+   "17fd35"
+  ],
+  "tr": "!C!cFFFFFFBuscar oponente?"
+ },
+ {
+  "en": "!C!cFFFFFFRecherche d'adversaire",
+  "max": 32,
+  "addrs": [
+   "17fd71"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFLancer la recherche d'adversaire ?",
+  "max": 44,
+  "addrs": [
+   "17fd92"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFGegnersuche",
+  "max": 21,
+  "addrs": [
+   "17fdbf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFNach einem Gegner suchen?",
+  "max": 35,
+  "addrs": [
+   "17fdd5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF7D11 Select PVP mode.",
+  "max": 27,
+  "addrs": [
+   "17fe18"
+  ],
+  "tr": "!C!cFF7D11 Escolha o PVP."
+ },
+ {
+  "en": "!C!cFF7D11 Choisir le mode JcJ.",
+  "max": 31,
+  "addrs": [
+   "17fe6a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFYou've won the match.",
+  "max": 31,
+  "addrs": [
+   "17fed1"
+  ],
+  "tr": "!C!cFFFFFFVenceu a partida!"
+ },
+ {
+  "en": "!C!cFFFFFFYou have been defeated.",
+  "max": 33,
+  "addrs": [
+   "17fef1"
+  ],
+  "tr": "!C!cFFFFFFVocê foi derrotado."
+ },
+ {
+  "en": "!C!cFFFFFFDu hast das Match gewonnen.",
+  "max": 37,
+  "addrs": [
+   "17ff93"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFDu hast das Match verloren.",
+  "max": 37,
+  "addrs": [
+   "17ffb9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFF600[Match Reward]",
+  "max": 24,
+  "addrs": [
+   "18003d"
+  ],
+  "tr": "!C!cFFF600[Recompensa]"
+ },
+ {
+  "en": "!C!cFFF600[Match Belohnung]",
+  "max": 27,
+  "addrs": [
+   "18008a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FF06Point %d!cFFFFFF Acquired!!",
+  "max": 37,
+  "addrs": [
+   "1800bf"
+  ],
+  "tr": "!C!c00FF06Pontos %d!cFFFFFF ganhos!!"
+ },
+ {
+  "en": "!C!cFF0000Point %d deducted!!",
+  "max": 29,
+  "addrs": [
+   "1800e5"
+  ],
+  "tr": "!C!cFF0000%d pontos a menos!!"
+ },
+ {
+  "en": "!C!c00FF06%d point(s) !cFFFFFFacquis!!",
+  "max": 38,
+  "addrs": [
+   "18014b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FF06%d Punkte !cFFFFFFerworben!!",
+  "max": 38,
+  "addrs": [
+   "18019b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c00FF06%d Punkte !cFFFFFFabgezogen!!",
+  "max": 39,
+  "addrs": [
+   "1801c2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C%s !cFFFFFFAcquired!!",
+  "max": 23,
+  "addrs": [
+   "18022b"
+  ],
+  "tr": "!C%s !cFFFFFFObtido!!"
+ },
+ {
+  "en": "!C%s !cFFFFFFacquis!!",
+  "max": 21,
+  "addrs": [
+   "180259"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C%s !cFFFFFFerworben!!",
+  "max": 23,
+  "addrs": [
+   "18026f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!c5D5D5DDid not receive any item.",
+  "max": 35,
+  "addrs": [
+   "18029d"
+  ],
+  "tr": "!C!c5D5D5DNenhum item recebido."
+ },
+ {
+  "en": "!cFFFFFFCurrent",
+  "max": 15,
+  "addrs": [
+   "180379"
+  ],
+  "tr": "!cFFFFFFAtual"
+ },
+ {
+  "en": "!c00FF00Home",
+  "max": 12,
+  "addrs": [
+   "180389"
+  ],
+  "tr": "!c00FF00Lar"
+ },
+ {
+  "en": "!cCC00FFTwo way",
+  "max": 15,
+  "addrs": [
+   "180396"
+  ],
+  "tr": "!cCC00FFDuplo"
+ },
+ {
+  "en": "!cFFFFFFQuest",
+  "max": 13,
+  "addrs": [
+   "1803a6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FF00Complete",
+  "max": 16,
+  "addrs": [
+   "1803b4"
+  ],
+  "tr": "!c00FF00Completa"
+ },
+ {
+  "en": "!cFFFFFFLieu actuel",
+  "max": 19,
+  "addrs": [
+   "18042e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FF00Retour",
+  "max": 14,
+  "addrs": [
+   "180442"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cCC00FFDouble!Nsens",
+  "max": 20,
+  "addrs": [
+   "180451"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFMission en cours",
+  "max": 24,
+  "addrs": [
+   "180466"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFMomentane Position",
+  "max": 26,
+  "addrs": [
+   "180499"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cCC00FFZwei Weg",
+  "max": 16,
+  "addrs": [
+   "1804c6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!cFFFFFFQuest unterwegs",
+  "max": 23,
+  "addrs": [
+   "1804d7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!c00FF00Quest abgeschlossen",
+  "max": 27,
+  "addrs": [
+   "1804ef"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Notice]",
+  "max": 18,
+  "addrs": [
+   "180570"
+  ],
+  "tr": "!C!cFFFFFF[Aviso]"
+ },
+ {
+  "en": "!C!cFFFFFF[Notiz]",
+  "max": 17,
+  "addrs": [
+   "18059c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFBuy Ticket",
+  "max": 20,
+  "addrs": [
+   "1805cf"
+  ],
+  "tr": "!C!cFFFFFFComprar"
+ },
+ {
+  "en": "!C!cFFFFFFAcheter billet",
+  "max": 24,
+  "addrs": [
+   "1805fe"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFTicket kaufen",
+  "max": 23,
+  "addrs": [
+   "180617"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Owned !cFFFF00%d!cFFFFFFZen]",
+  "max": 39,
+  "addrs": [
+   "180657"
+  ],
+  "tr": "!C!cFFFFFF[Saldo !cFFFF00%d!cFFFFFFZen]"
+ },
+ {
+  "en": "!C!cFFFFFF[Solde !cFFFF00%d!cFFFFFFZen]",
+  "max": 39,
+  "addrs": [
+   "1806a8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF[Guthaben !cFFFF00%d!cFFFFFFZen]",
+  "max": 42,
+  "addrs": [
+   "1806d0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Entry Pass",
+  "max": 10,
+  "addrs": [
+   "180737"
+  ],
+  "tr": "Passe"
+ },
+ {
+  "en": "Zen",
+  "max": 3,
+  "addrs": [
+   "180742"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Eintrag Pass",
+  "max": 12,
+  "addrs": [
+   "180756"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFF2F2FCannot enter with current level.",
+  "max": 42,
+  "addrs": [
+   "180779"
+  ],
+  "tr": "!C!cFF2F2FSeu nível não permite entrar."
+ },
+ {
+  "en": "!C!cFF2F2FKann mit derzeitigen Level nicht betreten werden.",
+  "max": 59,
+  "addrs": [
+   "180803"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Hell",
+  "max": 4,
+  "addrs": [
+   "18086f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C-%s Mode- !cFF0000%s ( Level %d)",
+  "max": 34,
+  "addrs": [
+   "180892"
+  ],
+  "tr": "!C-Modo %s- !cFF0000%s ( Nível %d)"
+ },
+ {
+  "en": "!C-Mode %s- !cFF0000%s ( Niveau %d)",
+  "max": 35,
+  "addrs": [
+   "1808e1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C-%s Modus- !cFF0000%s ( Level %d)",
+  "max": 35,
+  "addrs": [
+   "180905"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFF!N%d. %s %d %02d:%02d Uhr",
+  "max": 35,
+  "addrs": [
+   "1809b7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C- EMPTY -",
+  "max": 11,
+  "addrs": [
+   "180a06"
+  ],
+  "tr": "!C- VAZIO -"
+ },
+ {
+  "en": "!C- VIDE -",
+  "max": 10,
+  "addrs": [
+   "180a12"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C- LEER -",
+  "max": 10,
+  "addrs": [
+   "180a1d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFSelect a Class",
+  "max": 24,
+  "addrs": [
+   "180a28"
+  ],
+  "tr": "!C!cFFFFFFEscolha classe"
+ },
+ {
+  "en": "!C!cFFFFFFChoisir sa classe",
+  "max": 27,
+  "addrs": [
+   "180a73"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFSelect a Slot",
+  "max": 23,
+  "addrs": [
+   "180ad2"
+  ],
+  "tr": "!C!cFFFFFFEscolha slot"
+ },
+ {
+  "en": "!C!cFFFFFFChoisir un emplacement",
+  "max": 32,
+  "addrs": [
+   "180b1c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Januar",
+  "max": 6,
+  "addrs": [
+   "180b81"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Februar",
+  "max": 7,
+  "addrs": [
+   "180b88"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "April",
+  "max": 5,
+  "addrs": [
+   "180b96"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Mai",
+  "max": 3,
+  "addrs": [
+   "180b9c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Juni",
+  "max": 4,
+  "addrs": [
+   "180ba0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Juli",
+  "max": 4,
+  "addrs": [
+   "180ba5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "August",
+  "max": 6,
+  "addrs": [
+   "180baa"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "September",
+  "max": 9,
+  "addrs": [
+   "180bb1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Oktober",
+  "max": 7,
+  "addrs": [
+   "180bbb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "November",
+  "max": 8,
+  "addrs": [
+   "180bc3"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Dezember",
+  "max": 8,
+  "addrs": [
+   "180bcc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Janvier",
+  "max": 7,
+  "addrs": [
+   "180bd5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Mars",
+  "max": 4,
+  "addrs": [
+   "180be6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Avril",
+  "max": 5,
+  "addrs": [
+   "180beb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Juin",
+  "max": 4,
+  "addrs": [
+   "180bf1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Juillet",
+  "max": 7,
+  "addrs": [
+   "180bf6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Septembre",
+  "max": 9,
+  "addrs": [
+   "180c04"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Octobre",
+  "max": 7,
+  "addrs": [
+   "180c0e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Novembre",
+  "max": 8,
+  "addrs": [
+   "180c16"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "January",
+  "max": 7,
+  "addrs": [
+   "180c29"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "February",
+  "max": 8,
+  "addrs": [
+   "180c31"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "March",
+  "max": 5,
+  "addrs": [
+   "180c3a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "May",
+  "max": 3,
+  "addrs": [
+   "180c40"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "June",
+  "max": 4,
+  "addrs": [
+   "180c44"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "July",
+  "max": 4,
+  "addrs": [
+   "180c49"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "October",
+  "max": 7,
+  "addrs": [
+   "180c4e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "December",
+  "max": 8,
+  "addrs": [
+   "180c56"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Hard",
+  "max": 4,
+  "addrs": [
+   "180c5f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Schwer",
+  "max": 6,
+  "addrs": [
+   "180c78"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Kk",
+  "max": 3,
+  "addrs": [
+   "1826e0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "`ab",
+  "max": 3,
+  "addrs": [
+   "184fe0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrQuest_Y",
+  "max": 10,
+  "addrs": [
+   "18560a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrQuest_M",
+  "max": 10,
+  "addrs": [
+   "185615"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrQuest_N",
+  "max": 10,
+  "addrs": [
+   "185620"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrQuest_C",
+  "max": 10,
+  "addrs": [
+   "18562b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrMaptheme_Name",
+  "max": 16,
+  "addrs": [
+   "185636"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "StrMaptheme_Explain",
+  "max": 19,
+  "addrs": [
+   "185647"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Move",
+  "max": 7,
+  "addrs": [
+   "1859f8"
+  ],
+  "tr": "Mover"
+ },
+ {
+  "en": "Equip",
+  "max": 12,
+  "addrs": [
+   "185a0b",
+   "1863b5"
+  ],
+  "tr": "Equipar"
+ },
+ {
+  "en": "Unequip",
+  "max": 18,
+  "addrs": [
+   "185a1e"
+  ],
+  "tr": "Desequipar"
+ },
+ {
+  "en": "Use",
+  "max": 18,
+  "addrs": [
+   "185a31"
+  ],
+  "tr": "Usar"
+ },
+ {
+  "en": "Quick On",
+  "max": 11,
+  "addrs": [
+   "185a44",
+   "185fba"
+  ],
+  "tr": "Pôr atalho"
+ },
+ {
+  "en": "Quick Off",
+  "max": 18,
+  "addrs": [
+   "185a57",
+   "185fdf"
+  ],
+  "tr": "Tirar atalho"
+ },
+ {
+  "en": "Examine",
+  "max": 18,
+  "addrs": [
+   "185a6a"
+  ],
+  "tr": "Examinar"
+ },
+ {
+  "en": "Repair",
+  "max": 18,
+  "addrs": [
+   "185a7d"
+  ],
+  "tr": "Consertar"
+ },
+ {
+  "en": "Learn",
+  "max": 7,
+  "addrs": [
+   "185a90"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Purchase",
+  "max": 18,
+  "addrs": [
+   "185aa3"
+  ],
+  "tr": "Comprar"
+ },
+ {
+  "en": "To the Bank",
+  "max": 18,
+  "addrs": [
+   "185ab6"
+  ],
+  "tr": "Ao banco"
+ },
+ {
+  "en": "To Inventory",
+  "max": 18,
+  "addrs": [
+   "185ac9"
+  ],
+  "tr": "Ao inventário"
+ },
+ {
+  "en": "World Map",
+  "max": 11,
+  "addrs": [
+   "185adc"
+  ],
+  "tr": "Mapa-múndi"
+ },
+ {
+  "en": "Destroy",
+  "max": 18,
+  "addrs": [
+   "185aef"
+  ],
+  "tr": "Destruir"
+ },
+ {
+  "en": "Sell",
+  "max": 18,
+  "addrs": [
+   "185b02"
+  ],
+  "tr": "Vender"
+ },
+ {
+  "en": "Bank Expand, small",
+  "max": 18,
+  "addrs": [
+   "185b15"
+  ],
+  "tr": "Ampliar banco, mín"
+ },
+ {
+  "en": "Bank Expand, Max",
+  "max": 18,
+  "addrs": [
+   "185b28"
+  ],
+  "tr": "Ampliar banco, máx"
+ },
+ {
+  "en": "Equiper",
+  "max": 36,
+  "addrs": [
+   "185cd6"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Utiliser",
+  "max": 11,
+  "addrs": [
+   "185d20"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Monte Rapide",
+  "max": 36,
+  "addrs": [
+   "185d45"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Descente Rapide",
+  "max": 36,
+  "addrs": [
+   "185d6a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Examiner",
+  "max": 36,
+  "addrs": [
+   "185d8f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Apprendre",
+  "max": 36,
+  "addrs": [
+   "185dd9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Acheter",
+  "max": 12,
+  "addrs": [
+   "185dfe",
+   "186623"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "La banque",
+  "max": 36,
+  "addrs": [
+   "185e23"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "L'inventaire",
+  "max": 15,
+  "addrs": [
+   "185e48"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "La carte du monde",
+  "max": 36,
+  "addrs": [
+   "185e6d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Vendre",
+  "max": 36,
+  "addrs": [
+   "185eb7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Aggrandit le sac - petit",
+  "max": 27,
+  "addrs": [
+   "185edc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Aggrandit le sac  - max",
+  "max": 36,
+  "addrs": [
+   "185f01"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Bewegen",
+  "max": 36,
+  "addrs": [
+   "185f26"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Anlegen",
+  "max": 36,
+  "addrs": [
+   "185f4b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ablegen",
+  "max": 7,
+  "addrs": [
+   "185f70"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Benutzen",
+  "max": 36,
+  "addrs": [
+   "185f95"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Untersuchen",
+  "max": 11,
+  "addrs": [
+   "186004"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Reparieren",
+  "max": 36,
+  "addrs": [
+   "186029"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Lernen",
+  "max": 36,
+  "addrs": [
+   "18604e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Kaufen",
+  "max": 36,
+  "addrs": [
+   "186073"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Zur Bank",
+  "max": 11,
+  "addrs": [
+   "186098"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Zum Inventar",
+  "max": 36,
+  "addrs": [
+   "1860bd"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Weltkarte",
+  "max": 36,
+  "addrs": [
+   "1860e2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Verkaufen",
+  "max": 11,
+  "addrs": [
+   "18612c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Regret",
+  "max": 6,
+  "addrs": [
+   "18633c",
+   "186353",
+   "18635a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Item",
+  "max": 12,
+  "addrs": [
+   "1863c2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Skill",
+  "max": 12,
+  "addrs": [
+   "1863cf"
+  ],
+  "tr": "Habilidade"
+ },
+ {
+  "en": "Fairy",
+  "max": 5,
+  "addrs": [
+   "1863dc",
+   "1871ce"
+  ],
+  "tr": "Fada"
+ },
+ {
+  "en": "Quest",
+  "max": 12,
+  "addrs": [
+   "1863e9",
+   "1866dd"
+  ],
+  "tr": "Missão"
+ },
+ {
+  "en": "System",
+  "max": 12,
+  "addrs": [
+   "1863f6"
+  ],
+  "tr": "Sistema"
+ },
+ {
+  "en": "Shop",
+  "max": 12,
+  "addrs": [
+   "186403"
+  ],
+  "tr": "Loja"
+ },
+ {
+  "en": "Community",
+  "max": 9,
+  "addrs": [
+   "18642a",
+   "1879da"
+  ],
+  "tr": "Comunid."
+ },
+ {
+  "en": "Opponent",
+  "max": 25,
+  "addrs": [
+   "186437",
+   "186451"
+  ],
+  "tr": "Oponente"
+ },
+ {
+  "en": "Conditionner",
+  "max": 12,
+  "addrs": [
+   "1865c8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Adversaire",
+  "max": 25,
+  "addrs": [
+   "186657",
+   "186671"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ausdauer",
+  "max": 13,
+  "addrs": [
+   "1866a5"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Gegenstand",
+  "max": 13,
+  "addrs": [
+   "1866c1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Fee",
+  "max": 13,
+  "addrs": [
+   "1866cf"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Laden",
+  "max": 13,
+  "addrs": [
+   "1866f9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Allgemeinheit",
+  "max": 13,
+  "addrs": [
+   "186723",
+   "187a78"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Gegner",
+  "max": 27,
+  "addrs": [
+   "186731",
+   "18674d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Designate as Home",
+  "max": 17,
+  "addrs": [
+   "18687b"
+  ],
+  "tr": "Definir como lar"
+ },
+ {
+  "en": "Go to town",
+  "max": 10,
+  "addrs": [
+   "18688d"
+  ],
+  "tr": "Ir à vila"
+ },
+ {
+  "en": "Marquer comme domicile",
+  "max": 22,
+  "addrs": [
+   "1868b2"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Aller en ville",
+  "max": 14,
+  "addrs": [
+   "1868c9"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Low",
+  "max": 9,
+  "addrs": [
+   "1869d1"
+  ],
+  "tr": "Baixo"
+ },
+ {
+  "en": "High",
+  "max": 9,
+  "addrs": [
+   "1869e5"
+  ],
+  "tr": "Alto"
+ },
+ {
+  "en": "Sehr tief",
+  "max": 39,
+  "addrs": [
+   "186aab"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Hoch",
+  "max": 39,
+  "addrs": [
+   "186b23"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "English",
+  "max": 19,
+  "addrs": [
+   "186b67"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Deutcsch",
+  "max": 19,
+  "addrs": [
+   "186bb7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Cloud",
+  "max": 5,
+  "addrs": [
+   "186f16"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "ChallengeUI_1",
+  "max": 13,
+  "addrs": [
+   "186f1c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "ChallengeUI_2",
+  "max": 13,
+  "addrs": [
+   "186f2a"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "MainUI_1",
+  "max": 8,
+  "addrs": [
+   "18718e"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "MainUI_2",
+  "max": 8,
+  "addrs": [
+   "187197"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "MainUI_Icon",
+  "max": 11,
+  "addrs": [
+   "1871a0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "MainUI_Pop",
+  "max": 10,
+  "addrs": [
+   "1871ac"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Number",
+  "max": 6,
+  "addrs": [
+   "1871b7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Emoticon",
+  "max": 8,
+  "addrs": [
+   "1871be"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Shadow",
+  "max": 6,
+  "addrs": [
+   "1871c7"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "UITime",
+  "max": 6,
+  "addrs": [
+   "1871d4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Frog",
+  "max": 4,
+  "addrs": [
+   "1871db"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Popup",
+  "max": 5,
+  "addrs": [
+   "1871fc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Sale",
+  "max": 4,
+  "addrs": [
+   "18725b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Keypad",
+  "max": 6,
+  "addrs": [
+   "187260"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Title_001",
+  "max": 9,
+  "addrs": [
+   "187278"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Title_002",
+  "max": 9,
+  "addrs": [
+   "187282"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Title_003",
+  "max": 9,
+  "addrs": [
+   "18728c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Title_004",
+  "max": 9,
+  "addrs": [
+   "187296"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Title_005",
+  "max": 9,
+  "addrs": [
+   "1872a0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Continue",
+  "max": 8,
+  "addrs": [
+   "1879c8"
+  ],
+  "tr": "Retomar"
+ },
+ {
+  "en": "New Game",
+  "max": 8,
+  "addrs": [
+   "1879d1"
+  ],
+  "tr": "Começar"
+ },
+ {
+  "en": "Option",
+  "max": 6,
+  "addrs": [
+   "1879e4",
+   "187a59",
+   "187a86"
+  ],
+  "tr": "Opções"
+ },
+ {
+  "en": "Help",
+  "max": 4,
+  "addrs": [
+   "1879eb"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Continuer",
+  "max": 9,
+  "addrs": [
+   "187a37"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Nouveau jeu",
+  "max": 11,
+  "addrs": [
+   "187a41"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Aide",
+  "max": 4,
+  "addrs": [
+   "187a60"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Weiter",
+  "max": 6,
+  "addrs": [
+   "187a65"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Neues Spiel",
+  "max": 11,
+  "addrs": [
+   "187a6c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Hilfe",
+  "max": 5,
+  "addrs": [
+   "187a8d"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ranking",
+  "max": 7,
+  "addrs": [
+   "187ad1",
+   "187b59"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Export Data",
+  "max": 11,
+  "addrs": [
+   "187ad9"
+  ],
+  "tr": "Exportar"
+ },
+ {
+  "en": "Import Data",
+  "max": 11,
+  "addrs": [
+   "187ae5"
+  ],
+  "tr": "Importar"
+ },
+ {
+  "en": "Classement",
+  "max": 10,
+  "addrs": [
+   "187b24"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Daten exportieren",
+  "max": 17,
+  "addrs": [
+   "187b61"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Daten importieren",
+  "max": 17,
+  "addrs": [
+   "187b73"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFBackup",
+  "max": 16,
+  "addrs": [
+   "187bd0",
+   "187c9f"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFRestore",
+  "max": 17,
+  "addrs": [
+   "187be1"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFSauvegarde",
+  "max": 20,
+  "addrs": [
+   "187c5b"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFRestoration",
+  "max": 21,
+  "addrs": [
+   "187c70"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "!C!cFFFFFFWiederherstellung",
+  "max": 27,
+  "addrs": [
+   "187cb0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Create GxFont Android! (System font)",
+  "max": 39,
+  "addrs": [
+   "189a24"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Create GxBFont!",
+  "max": 15,
+  "addrs": [
+   "189a4c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - begin",
+  "max": 27,
+  "addrs": [
+   "18abc8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZDMgr->Close() - begin",
+  "max": 47,
+  "addrs": [
+   "18abe4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZDMgr->Close() - end",
+  "max": 47,
+  "addrs": [
+   "18ac14"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZFMgr->Close() - begin",
+  "max": 47,
+  "addrs": [
+   "18ac44"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZFMgr->Close() - end",
+  "max": 47,
+  "addrs": [
+   "18ac74"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZAMgr->Close() - begin",
+  "max": 47,
+  "addrs": [
+   "18aca4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "CGxPZxMgr::Close() - m_pPZAMgr->Close() - end",
+  "max": 47,
+  "addrs": [
+   "18acd4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv117__class_type_infoE",
+  "max": 35,
+  "addrs": [
+   "18af48"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv116__shim_type_infoE",
+  "max": 35,
+  "addrs": [
+   "18af6c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Can't allocate thread-specific C++ runtime info block.",
+  "max": 55,
+  "addrs": [
+   "18af90"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pure virtual function called!",
+  "max": 31,
+  "addrs": [
+   "18afc8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Not enough memory to allocate exception!",
+  "max": 43,
+  "addrs": [
+   "18afe8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Exception destructor has thrown!",
+  "max": 35,
+  "addrs": [
+   "18b014"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Attempting to rethrow an exception that doesn't exist!",
+  "max": 55,
+  "addrs": [
+   "18b038"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Can't handle non-C++ exception!",
+  "max": 31,
+  "addrs": [
+   "18b070"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Internal error during exception handling!",
+  "max": 43,
+  "addrs": [
+   "18b090"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Can't allocate C++ runtime pthread_key_t",
+  "max": 43,
+  "addrs": [
+   "18b0bc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "void const* (anonymous namespace)::walk_object(void const*, const __cxxabiv1::__class_type_info*, void const*, const __cxxabiv1::__class_type_info*)",
+  "max": 151,
+  "addrs": [
+   "18b0e8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "void (anonymous namespace)::base_to_derived_cast(void const*, const __cxxabiv1::__class_type_info*, (anonymous namespace)::cast_context*)",
+  "max": 139,
+  "addrs": [
+   "18b180"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "GAbi++",
+  "max": 7,
+  "addrs": [
+   "18b2a0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv119__pointer_type_infoE",
+  "max": 35,
+  "addrs": [
+   "18b2a8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv120__si_class_type_infoE",
+  "max": 39,
+  "addrs": [
+   "18b2cc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St9exception",
+  "max": 15,
+  "addrs": [
+   "18b2f4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St13bad_exception",
+  "max": 19,
+  "addrs": [
+   "18b304"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St8bad_cast",
+  "max": 11,
+  "addrs": [
+   "18b318"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St10bad_typeid",
+  "max": 15,
+  "addrs": [
+   "18b324"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "std::exception",
+  "max": 15,
+  "addrs": [
+   "18b334"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "std::bad_exception",
+  "max": 19,
+  "addrs": [
+   "18b344"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "std::bad_cast",
+  "max": 15,
+  "addrs": [
+   "18b358"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "std::bad_typeid",
+  "max": 15,
+  "addrs": [
+   "18b368"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St9type_info",
+  "max": 15,
+  "addrs": [
+   "18b378"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "virtual bool __cxxabiv1::__vmi_class_type_info::walk_to(const __cxxabiv1::__class_type_info*, void*&, __cxxabiv1::__UpcastInfo&) const",
+  "max": 135,
+  "addrs": [
+   "18b388"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv121__vmi_class_type_infoE",
+  "max": 39,
+  "addrs": [
+   "18b410"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "info.base_type != NULL && cur_base_info.base_type != NULL",
+  "max": 59,
+  "addrs": [
+   "18b49c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "*info.base_type == *cur_base_info.base_type",
+  "max": 43,
+  "addrs": [
+   "18b4d8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "info.adjustedPtr && cur_base_info.adjustedPtr",
+  "max": 47,
+  "addrs": [
+   "18b504"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St17__Named_exception",
+  "max": 23,
+  "addrs": [
+   "18b534"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St11logic_error",
+  "max": 15,
+  "addrs": [
+   "18b54c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St13runtime_error",
+  "max": 19,
+  "addrs": [
+   "18b55c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St12domain_error",
+  "max": 19,
+  "addrs": [
+   "18b570"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St16invalid_argument",
+  "max": 23,
+  "addrs": [
+   "18b584"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St12length_error",
+  "max": 19,
+  "addrs": [
+   "18b59c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St12out_of_range",
+  "max": 19,
+  "addrs": [
+   "18b5b0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St11range_error",
+  "max": 15,
+  "addrs": [
+   "18b5c4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St14overflow_error",
+  "max": 19,
+  "addrs": [
+   "18b5d4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St15underflow_error",
+  "max": 19,
+  "addrs": [
+   "18b5e8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv120__function_type_infoE",
+  "max": 39,
+  "addrs": [
+   "18b60c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pv",
+  "max": 3,
+  "addrs": [
+   "18b638"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKv",
+  "max": 3,
+  "addrs": [
+   "18b63c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pb",
+  "max": 3,
+  "addrs": [
+   "18b644"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKb",
+  "max": 3,
+  "addrs": [
+   "18b648"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pw",
+  "max": 3,
+  "addrs": [
+   "18b650"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKw",
+  "max": 3,
+  "addrs": [
+   "18b654"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ds",
+  "max": 3,
+  "addrs": [
+   "18b658"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDs",
+  "max": 3,
+  "addrs": [
+   "18b65c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDs",
+  "max": 7,
+  "addrs": [
+   "18b660"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Di",
+  "max": 3,
+  "addrs": [
+   "18b668"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDi",
+  "max": 3,
+  "addrs": [
+   "18b66c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDi",
+  "max": 7,
+  "addrs": [
+   "18b670"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pc",
+  "max": 3,
+  "addrs": [
+   "18b67c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKc",
+  "max": 3,
+  "addrs": [
+   "18b680"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pa",
+  "max": 3,
+  "addrs": [
+   "18b688"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKa",
+  "max": 3,
+  "addrs": [
+   "18b68c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ph",
+  "max": 3,
+  "addrs": [
+   "18b694"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKh",
+  "max": 3,
+  "addrs": [
+   "18b698"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Ps",
+  "max": 3,
+  "addrs": [
+   "18b6a0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKs",
+  "max": 3,
+  "addrs": [
+   "18b6a4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pt",
+  "max": 3,
+  "addrs": [
+   "18b6ac"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKt",
+  "max": 3,
+  "addrs": [
+   "18b6b0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pi",
+  "max": 3,
+  "addrs": [
+   "18b6b8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKi",
+  "max": 3,
+  "addrs": [
+   "18b6bc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pj",
+  "max": 3,
+  "addrs": [
+   "18b6c4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKj",
+  "max": 3,
+  "addrs": [
+   "18b6c8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pl",
+  "max": 3,
+  "addrs": [
+   "18b6d0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKl",
+  "max": 3,
+  "addrs": [
+   "18b6d4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pm",
+  "max": 3,
+  "addrs": [
+   "18b6dc"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKm",
+  "max": 3,
+  "addrs": [
+   "18b6e0"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Px",
+  "max": 3,
+  "addrs": [
+   "18b6e8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKx",
+  "max": 3,
+  "addrs": [
+   "18b6ec"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Py",
+  "max": 3,
+  "addrs": [
+   "18b6f4"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKy",
+  "max": 3,
+  "addrs": [
+   "18b6f8"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pf",
+  "max": 3,
+  "addrs": [
+   "18b700"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKf",
+  "max": 3,
+  "addrs": [
+   "18b704"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pd",
+  "max": 3,
+  "addrs": [
+   "18b70c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKd",
+  "max": 3,
+  "addrs": [
+   "18b710"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Pe",
+  "max": 3,
+  "addrs": [
+   "18b718"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKe",
+  "max": 3,
+  "addrs": [
+   "18b71c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Df",
+  "max": 3,
+  "addrs": [
+   "18b720"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDf",
+  "max": 3,
+  "addrs": [
+   "18b724"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDf",
+  "max": 7,
+  "addrs": [
+   "18b728"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Dd",
+  "max": 3,
+  "addrs": [
+   "18b730"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDd",
+  "max": 3,
+  "addrs": [
+   "18b734"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDd",
+  "max": 7,
+  "addrs": [
+   "18b738"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "De",
+  "max": 3,
+  "addrs": [
+   "18b740"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDe",
+  "max": 3,
+  "addrs": [
+   "18b744"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDe",
+  "max": 7,
+  "addrs": [
+   "18b748"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "Dn",
+  "max": 3,
+  "addrs": [
+   "18b750"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PDn",
+  "max": 3,
+  "addrs": [
+   "18b754"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "PKDn",
+  "max": 7,
+  "addrs": [
+   "18b758"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv123__fundamental_type_infoE",
+  "max": 39,
+  "addrs": [
+   "18b760"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "St9bad_alloc",
+  "max": 15,
+  "addrs": [
+   "18b788"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "std::bad_alloc",
+  "max": 15,
+  "addrs": [
+   "18b79c"
+  ],
+  "tr": ""
+ },
+ {
+  "en": "N10__cxxabiv117__pbase_type_infoE",
+  "max": 35,
+  "addrs": [
+   "18b7ac"
+  ],
+  "tr": ""
+ }
+]

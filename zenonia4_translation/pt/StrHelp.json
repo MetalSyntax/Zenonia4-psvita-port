@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "en": "!cFFFF00Welcome to the world of Zenonia 4 - Return of the Legend.!cFFFFFF!N!N Featuring 4 types of battle classes, 4000 different costumes, 150 unique areas, a rock solid battle system and a deep compelling story, embark on an epic adventure through time and space with your hero !cFFFF00Regret!cFFFFFF, striving to conquer evil and correct a broken destiny.",
+  "max": 537,
+  "tr": "!cFFFF00Bem-vindo ao mundo de Zenonia 4 - Return of the Legend.!cFFFFFF!N!N Com 4 classes de combate, 4000 trajes diferentes, 150 áreas únicas, um sistema de combate sólido e uma história profunda e envolvente, embarque numa aventura épica através do tempo e do espaço com seu herói !cFFFF00Regret!cFFFFFF, lutando para vencer o mal e corrigir um destino partido."
+ },
+ {
+  "i": 1,
+  "en": "!cFFFFFFMovement: D-Pad!NAttack/Select/Talk/Pick up: Action button!NMini map/World map toggle: Touch top right corner!NInfo screen/In game shop/Quick Save: Top left buttons!NUse Skills/Items: Quickslot buttons",
+  "max": 313,
+  "tr": "!cFFFFFFMovimento: Direcional!NAtacar/Selecionar/Falar/Pegar: botão de ação!NMinimapa/Mapa-múndi: toque no canto superior direito!NTela de info/Loja do jogo/Salvamento rápido: botões no canto superior esquerdo!NUsar habilidades/itens: botões de atalho"
+ },
+ {
+  "i": 2,
+  "en": "!cFFFFFFTop left: Popup Menu/Quick Save/Game shop!NTop center: Monster info!NTop right: Mini map/World map toggle!NBottom center: HP, SP, Exp, Quick slots, Buff icons!N!NQuick slots!NQuick slots can be customized as hotkeys for a total of 8 various skills and items.!NAny combination of Skills, Food, Portal Scrolls or Potions can be assigned for quick use.",
+  "max": 535,
+  "tr": "!cFFFFFFSup. esq.: Menu/Salvamento rápido/Loja do jogo!NSup. centro: Info do monstro!NSup. dir.: Minimapa/Mapa-múndi!NInf. centro: HP, SP, Exp, atalhos, ícones de bônus!N!NAtalhos!NOs atalhos podem ser personalizados com até 8 habilidades e itens.!NVocê pode atribuir qualquer combinação de habilidades, comida, pergaminhos de portal ou poções."
+ },
+ {
+  "i": 3,
+  "en": "!cFFFFFFSlayer:Melee warrior wielding a massive sword with incredible strength.Has powerful attacks and high defense, suitable for newer players.!NSpecial[Charge Attack]Focus the sword's energy to strike down with unbridled fury.!NBlader:Melee assassin versed in quickness and dual bladed deadliness. High damage and speed but lower health, better for veteran players.!NSpecial[Dash Attack]Dashes forward with amazing speed, slicing enemies in the way.!NRanger:Ranged mechanical gunslinger toting a futuristic hand cannon. Best at multiple hits, master of hit and run tactics. Good for everyone.!NSpecial[Charge Attack]Fires a nonstop volley of shots at the enemy.!NDruid:Ranged mystical guardian commanding natural elements with totems. Specialized class for one on one and boss battles. Good for everyone.!NSpecial[Charge Attack]Releases a powerful ball of nature magic that crushes all in its path.",
+  "max": 1351,
+  "tr": "!cFFFFFFSlayer:Guerreiro corpo a corpo que empunha uma espada enorme com força incrível. Ataques poderosos e defesa alta, ideal para novos jogadores.!NEspecial[Ataque carregado]Concentra a energia da espada para golpear com fúria desenfreada.!NBlader:Assassino corpo a corpo, mestre da rapidez e da letalidade de duas lâminas. Muito dano e velocidade, mas menos vida; melhor para veteranos.!NEspecial[Ataque investida]Avança em velocidade incrível, cortando os inimigos no caminho.!NRanger:Pistoleiro mecânico à distância com um canhão de mão futurista. O melhor em golpes múltiplos, mestre da tática de bater e correr. Bom para todos.!NEspecial[Ataque carregado]Dispara uma rajada incessante contra o inimigo.!NDruid:Guardião místico à distância que comanda os elementos naturais com totens. Classe especializada em duelos um contra um e contra chefes. Bom para todos.!NEspecial[Ataque carregado]Lança uma poderosa esfera de magia natural que esmaga tudo pelo caminho."
+ },
+ {
+  "i": 4,
+  "en": "!cFFFFFFHP: Character's health. Character dies when HP reaches 0, game is over.!NSP: Character's remaining energy. Use of Skills depletes SP.!NExp: Character's earned experience. Earning experience levels your character. Exp can be earned by quests/monster hunting/Den of trials.!N!NEvery point in the following stat categories contribute to the following battle stats. Classes have skills that boost stats in other ways as well.!NStrength (STR): Attack, Defense, Crit Chance, Crit Dmg!NDexterity (DEX): Hit rating, Evasion, Crit Chance, Crit Evasion, Crit Dmg!NCondition (CON): Defense, Evasion, Max HP, HP Recovery!NIntelligence (INT): Hit rating, Critical Evasion, Max SP, SP Recovery",
+  "max": 1030,
+  "tr": "!cFFFFFFHP: Saúde do personagem. O personagem morre quando o HP chega a 0 e o jogo acaba.!NSP: Energia restante do personagem. Usar habilidades consome SP.!NExp: Experiência ganha. Ganhar experiência sobe o nível do personagem. Obtida com missões, caçando monstros e no Den of Trials.!N!NCada ponto nestes atributos aumenta os seguintes valores de combate. As classes também têm habilidades que melhoram os atributos de outras formas.!NForça (STR): Ataque, Defesa, Chance de crítico, Dano crítico!NDestreza (DEX): Precisão, Esquiva, Chance de crítico, Esquiva de crítico, Dano crítico!NConstituição (CON): Defesa, Esquiva, HP máx., Recuperação de HP!NInteligência (INT): Precisão, Esquiva de crítico, SP máx., Recuperação de SP"
+ },
+ {
+  "i": 5,
+  "en": "!cFFFFFFAttack Stats: Info regarding ATT(Attack rating), HIT(Hit rating), CRI(Crit Chance), C.DMG(Crit Damage)!NDefense Stats: Info regarding DEF(Defense), EVA(Evasion), C.EVA(Crit Evasion)!NCharacter Stats: Info regarding HP(Health), SP(Energy), STR(Strength), DEX(Dexterity), CON(Condition), INT(Intelligence)!N!NPVP: Fight characters of other players in 1vs1 or 2vs2 battles in the Arena.!NThe ABYSS: An increasingly difficult, endless dungeon that can be accessed at any time. Legendary weapons and special items that don't drop in the field can be found here. The The ABYSS can be accessed only once per day for a fixed amount of time. (A The ABYSS Unlimited Entry Pass allows usage anytime)",
+  "max": 1044,
+  "tr": "!cFFFFFFAtributos de ataque: info sobre ATT (Ataque), HIT (Precisão), CRI (Chance de crítico), C.DMG (Dano crítico)!NAtributos de defesa: info sobre DEF (Defesa), EVA (Esquiva), C.EVA (Esquiva de crítico)!NAtributos do personagem: info sobre HP (Saúde), SP (Energia), STR (Força), DEX (Destreza), CON (Constituição), INT (Inteligência)!N!NPVP: Lute contra personagens de outros jogadores em batalhas 1vs1 ou 2vs2 na Arena.!NThe ABYSS: Uma masmorra infinita e cada vez mais difícil, acessível a qualquer momento. Aqui há armas lendárias e itens especiais que não caem no campo. Só é possível entrar no The ABYSS uma vez por dia, por um tempo fixo. (Um Passe de entrada ilimitada do The ABYSS permite entrar quando quiser)"
+ },
+ {
+  "i": 6,
+  "en": "!cFFFFFFZenonia 4 has difficulty modes of 'Normal, Hard and Hell'. Each mode has a level cap, afterwhich no more experience can be attained.!N!NNormal Mode: (Lv.1 - Lv. 70)!NNormal leveling game mode.!N!NHard Mode: ( - Lv. 90)!NStronger monsters than in Normal Mode.!NSee the real game ending.!NIntroduction of Unique class items drops.!N!NHell Mode: ( - Lv. 99)!NA free to roam open world with the exception of boss rooms.!NMonsters have been enhanced to hellish levels, test your abilities in this mode.",
+  "max": 757,
+  "tr": "!cFFFFFFZenonia 4 tem os modos de dificuldade 'Normal, Difícil e Inferno'. Cada modo tem um nível máximo, após o qual não se ganha mais experiência.!N!NModo Normal: (Lv.1 - Lv. 70)!NModo de jogo normal para subir de nível.!N!NModo Difícil: ( - Lv. 90)!NMonstros mais fortes que no Modo Normal.!NVeja o verdadeiro final do jogo.!NSurgem itens de classe Único.!N!NModo Inferno: ( - Lv. 99)!NUm mundo aberto para explorar livremente, exceto as salas de chefes.!NOs monstros estão infernais: teste suas habilidades neste modo."
+ },
+ {
+  "i": 7,
+  "en": "!cFFFFFFEach Character class has different usable skills.!NActive: Instantly executable battle skill, accessed via Quick Slots.!NBuff: A temporary beneficial boost, accessed via Quick Slots.!NPassive: A permanent improvement to a character's stats.!NSkill point: Allows for the learning of new skills. Acquired by leveling up.!NSpecial Move: Each class has a Special move. Consumes SP when used.",
+  "max": 592,
+  "tr": "!cFFFFFFCada classe de personagem tem habilidades diferentes.!NAtiva: Habilidade de combate instantânea, usada pelos atalhos.!NBônus: Um aumento temporário benéfico, usado pelos atalhos.!NPassiva: Uma melhoria permanente dos atributos do personagem.!NPonto de habilidade: Permite aprender novas habilidades. Obtido ao subir de nível.!NMovimento especial: Cada classe tem um movimento especial. Consome SP ao ser usado."
+ },
+ {
+  "i": 8,
+  "en": "!cFFFFFFTypes: Weapon/Armor/Accessory/General/Sheathe Stone. Weapons and Armor have a durability stat, and requires periodic repair.!N!NClasses: Normal/Magic/Rare/Epic/Unique/Legendary. Each class has different stats and effects, and can be obtained from hunting monsters as well as the Dark Merchant.!N!NSets: There are 12 different set items available in the game with various level requirements. A set is comprised of Weapon/Body armor/Helmet, and offer set bonuses.!NExamine Scroll: Allows for the identifying of unknown items in the game.",
+  "max": 814,
+  "tr": "!cFFFFFFTipos: Arma/Armadura/Acessório/Geral/Pedra de engaste. Armas e armaduras têm durabilidade e precisam de reparos periódicos.!N!NClasses: Normal/Mágico/Raro/Épico/Único/Lendário. Cada classe tem atributos e efeitos diferentes, e pode ser obtida caçando monstros ou com o Mercador sombrio.!N!NConjuntos: Há 12 conjuntos diferentes no jogo, com vários requisitos de nível. Um conjunto é composto de Arma/Armadura/Elmo e oferece bônus de conjunto.!NPergaminho de exame: Permite identificar itens desconhecidos do jogo."
+ },
+ {
+  "i": 9,
+  "en": "!cFFFFFFUnique Item: These have stats and options unavailable on any other class item.!NHP/SP Absorb: Character has a 10% chance of absorbing HP/SP from the basic attack combo.!NIncreased Gold: Increased gold drops from monsters.!NItem Drop: Increases likelihood of item drops from monsters.!NReflect: 30% chance of reflecting a portion of the damage taken back to the enemy.!NMovement Speed: Increased movement speed.!NAll Stat: STR, DEX, CON, INT are all increased.!N!NLegendary Items: The most powerful items in the game, can be obtained in the The ABYSS.",
+  "max": 837,
+  "tr": "!cFFFFFFItem Único: Tem atributos e opções que nenhum item de outra classe possui.!NAbsorver HP/SP: Chance de 10% com cada combo de ataque básico de absorver HP/SP.!NMais ouro: Os monstros deixam cair mais ouro.!NDrop de itens: Aumenta a chance de os monstros deixarem cair itens.!NRefletir: Chance de 30% com cada golpe sofrido de devolver parte do dano ao inimigo.!NVelocidade: Aumenta a velocidade de movimento.!NTodos os atributos: STR, DEX, CON e INT aumentam.!N!NItens Lendários: Os itens mais poderosos do jogo, obtidos no The ABYSS."
+ },
+ {
+  "i": 10,
+  "en": "!cFFFFFFFairy!NA traveling companion that provides various beneficial battle buffs, depending on the equipped Runestones and Skillstones.!NRunestones and Skillstones are extracted from Fairy Sync energy, are will be more powerful as the fairy levels higher.!NEquipping new Runestones and Skillstones will destroy the previous one.",
+  "max": 495,
+  "tr": "!cFFFFFFFada!NUma companheira de viagem que concede vários bônus de combate, conforme as Pedras rúnicas e Pedras de habilidade equipadas.!NAs Pedras rúnicas e de habilidade são extraídas da energia de sincronia da fada, e serão mais poderosas quanto maior o nível da fada.!NEquipar novas Pedras rúnicas ou de habilidade destrói as anteriores."
+ },
+ {
+  "i": 11,
+  "en": "!cFFFFFFMining!NCertain areas have mining nodes that can be mined for Gold/Ore/Jewels, all that is needed a mining pick.!NPlease note, mining picks will be destroyed once durability reaches 0.!N!NTitles!NCompleting hidden tasks will unlock titles. Acquired titles can be equipped, and will provide valuable bonuses.!N!NLegendary Monsters!NNamed legendary monsters will appear in certain maps. These may look like normal monsters but are much more powerful. They have been known to yield higher exp, gold and items.",
+  "max": 771,
+  "tr": "!cFFFFFFMineração!NAlgumas áreas têm veios que podem ser minerados para obter Ouro/Minério/Joias; basta ter uma picareta.!NAtenção: a picareta é destruída quando a durabilidade chega a 0.!N!NTítulos!NCompletar tarefas ocultas desbloqueia títulos. Os títulos obtidos podem ser equipados e dão bônus valiosos.!N!NMonstros lendários!NMonstros lendários com nome aparecem em certos mapas. Parecem monstros normais, mas são bem mais poderosos. Costumam render mais exp, ouro e itens."
+ },
+ {
+  "i": 12,
+  "en": "!cFFFFFFSheathe Stones!NSheathe Stones can be made by combining 2 items of the same class, and provide stat boosts when applied to an item.!NReplacing a Sheathe Stone will destroy the already equipped one.!NCombine!NBring a combine recipe along with all the needed materials to a blacksmith to produce items. Recipes and materials can be purchased or acquired via monsters.A failed combine destroys all the of the used materials, so be careful.!NRefining!NEquippable items can be refined by the blacksmith for an increase in stats. Different class items have a different refinement cap.",
+  "max": 879,
+  "tr": "!cFFFFFFPedras de engaste!NAs Pedras de engaste são criadas combinando 2 itens da mesma classe, e aumentam os atributos quando aplicadas a um item.!NSubstituir uma Pedra de engaste destrói a que estava equipada.!NCombinar!NLeve uma receita de combinação e todos os materiais necessários a um ferreiro para criar itens. Receitas e materiais podem ser comprados ou obtidos de monstros. Uma combinação falha destrói todos os materiais usados, então cuidado.!NRefinar!NO ferreiro pode refinar itens equipáveis para aumentar seus atributos. Cada classe de item tem um limite de refino diferente."
+ },
+ {
+  "i": 13,
+  "en": "!cFFFFFF!NEnchant Stones and Substat boosts can be used to further your character's abilities.!N!NEnchant Stone!NAre class specific and increases stats of an equippable item by 10%. Enchant stones can be used directly from the Equip screen.!N!NSubstat Boost!NUse ZEN to enhance Attack, Defense, and Hit. Lvl 1 allows for a total of 9 boosts, additional 9 boosts are available every 10 levels afterwards.!NSubstat boosts can be done in the Status window by tapping the green + buttons.",
+  "max": 726,
+  "tr": "!cFFFFFF!NAs Pedras de encantamento e os reforços de subatributos servem para melhorar as habilidades do seu personagem.!N!NPedra de encantamento!NSão específicas de cada classe e aumentam os atributos de um item equipável em 10%. Elas podem ser usadas direto da tela Equipar.!N!NReforço de subatributos!NUse ZEN para melhorar Ataque, Defesa e Precisão. No Lv. 1 há 9 reforços no total, e mais 9 ficam disponíveis a cada 10 níveis.!NOs reforços de subatributos são feitos na janela de Status tocando nos botões verdes +."
+ },
+ {
+  "i": 14,
+  "en": "!cFFFFFFArena!NEngage in 1vs1 or 2vs2 battles against other player's characters in the arena.!NArena victories yield rank points as well as a chance at rare items.!NThe arena can be accessed at any time via the PVP button in the status window. Challenge yourself!!N!NDen of Trials!NTalk to the Den of Trials attendant to enter a challenging training course fit for your character's level.!NFight solo or with another player's character. Quick battles yield fast experience, especially at higher levels.!NHigher level partners are not allowed, unless you possess a stone of aid.",
+  "max": 865,
+  "tr": "!cFFFFFFArena!NParticipe de batalhas 1vs1 ou 2vs2 contra personagens de outros jogadores na arena.!NVitórias na arena rendem pontos de ranking e a chance de ganhar itens raros.!NA arena pode ser acessada a qualquer momento pelo botão PVP na janela de status. Desafie-se!!N!NDen of Trials!NFale com o atendente do Den of Trials para entrar num percurso de treino desafiador, adequado ao nível do seu personagem.!NLute sozinho ou com o personagem de outro jogador. Batalhas rápidas rendem experiência rápida, principalmente em níveis altos.!NParceiros de nível mais alto não são permitidos, a menos que você tenha uma pedra de auxílio."
+ },
+ {
+  "i": 15,
+  "en": "!cFFFFFFOver 100 unique quests forge your adventure. Complete Main and Sub quests for Experience, Gold and items.!N!NMain Quests!NThese are necessary in advancing in the game and story, and cannot be abandoned.!N!NSub Quests!NThese are optional and may be abandoned at the player's discretion. ",
+  "max": 441,
+  "tr": "!cFFFFFFMais de 100 missões únicas formam sua aventura. Complete missões principais e secundárias para ganhar experiência, ouro e itens.!N!NMissões principais!NSão necessárias para avançar no jogo e na história, e não podem ser abandonadas.!N!NMissões secundárias!NSão opcionais e podem ser abandonadas quando o jogador quiser. "
+ },
+ {
+  "i": 16,
+  "en": "!cFFFFFFFire: Continuous burn damage.!NFrost: Movement speed is reduced.!NHoly: Stunned, cannot take any action.!NDark: Movement direction is reversed.!NKnockdown: Pushed back on hit.!NWeapon Break: Attack is reduced.!NArmor Break: Defense is reduced.!NElement Break: Elemental Defense is reduced.!NSlow: Movement speed is reduced.!NStun: Cannot take any action.!NEnsnared: Cannot move until hit.!NScorch: Continuous burn damage.!NPoison: Continuous poison damange.!NChaos: Movement direction is reversed.",
+  "max": 757,
+  "tr": "!cFFFFFFFogo: Dano contínuo de queimadura.!NGeada: A velocidade de movimento é reduzida.!NSagrado: Atordoado, não pode agir.!NTrevas: A direção do movimento é invertida.!NDerrubada: É empurrado para trás ao ser atingido.!NQuebra-arma: O ataque é reduzido.!NQuebra-armadura: A defesa é reduzida.!NQuebra-elemento: A defesa elemental é reduzida.!NLentidão: A velocidade de movimento é reduzida.!NAtordoamento: Não pode agir.!NPreso: Não pode se mover até ser atingido.!NChamuscar: Dano contínuo de queimadura.!NVeneno: Dano contínuo de veneno.!NCaos: A direção do movimento é invertida."
+ },
+ {
+  "i": 17,
+  "en": "!cFFFFFFRanking: See your PVP ranking among other players.!NData Backup: Upload your current save data to GAMEVIL servers. This will delete your save fil on your device.!NData Retrieve: Retrieves saved game data from server.!NRead Messages: Talk to NPC Community Gal to read messages. 12 messages are saved at a time.!NSpecial Item Purchases: The in game Network Shop has special items for purchase. The SHOP key is in the upper left corner.",
+  "max": 661,
+  "tr": "!cFFFFFFRanking: Veja seu ranking PVP entre os outros jogadores.!NBackup de dados: Envia seus dados salvos atuais aos servidores da GAMEVIL. Isso apagará o arquivo salvo do seu dispositivo.!NRecuperar dados: Recupera do servidor os dados de jogo salvos.!NLer mensagens: Fale com a NPC Community Gal para ler mensagens. São guardadas 12 mensagens por vez.!NCompras especiais: A Loja em rede do jogo tem itens especiais à venda. A tecla SHOP fica no canto superior esquerdo."
+ },
+ {
+  "i": 18,
+  "en": "!cFFFFFF!N!NGamevil Inc.!Nwww.gamevil.com!N!NE-Mail.!Ncontact@gamevilusa.com",
+  "max": 114,
+  "tr": "!cFFFFFF!N!NGamevil Inc.!Nwww.gamevil.com!N!NE-mail.!Ncontact@gamevilusa.com"
+ },
+ {
+  "i": 19,
+  "en": "!cFFFFFF1. Transferring game data to different service carriers is impossible.!N!N2. Legal!N",
+  "max": 138,
+  "tr": "!cFFFFFF1. Não é possível transferir dados de jogo para outras operadoras.!N!N2. Jurídico!N"
+ }
+]

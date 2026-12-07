@@ -1,0 +1,104 @@
+[
+ {
+  "i": 0,
+  "en": "Eraes Forest",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "i": 1,
+  "en": "Land of the Fallen",
+  "max": 30,
+  "tr": ""
+ },
+ {
+  "i": 2,
+  "en": "Eraes Forest (Past)",
+  "max": 31,
+  "tr": ""
+ },
+ {
+  "i": 3,
+  "en": "Adoram Forest",
+  "max": 25,
+  "tr": ""
+ },
+ {
+  "i": 4,
+  "en": "Deva Castle",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "i": 5,
+  "en": "Hades Snow Fields",
+  "max": 29,
+  "tr": ""
+ },
+ {
+  "i": 6,
+  "en": "Crystal Cave",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "i": 7,
+  "en": "Scorched Forest",
+  "max": 27,
+  "tr": ""
+ },
+ {
+  "i": 8,
+  "en": "Iris Cliffs",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "i": 9,
+  "en": "Abyss Cave",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "i": 10,
+  "en": "Hidden Dungeon (Past)",
+  "max": 33,
+  "tr": ""
+ },
+ {
+  "i": 11,
+  "en": "Aria Castle",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "i": 12,
+  "en": "Forgotten Temple",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "i": 13,
+  "en": "Heavenly Realm",
+  "max": 26,
+  "tr": ""
+ },
+ {
+  "i": 14,
+  "en": "Dark Realm",
+  "max": 22,
+  "tr": ""
+ },
+ {
+  "i": 15,
+  "en": "Basement Prison",
+  "max": 27,
+  "tr": ""
+ },
+ {
+  "i": 16,
+  "en": "Zerat Castle",
+  "max": 24,
+  "tr": ""
+ }
+]

@@ -1,0 +1,627 @@
+[
+ {
+  "en": "Mrs. Tender",
+  "max": 49,
+  "tr": "Sra. Tender"
+ },
+ {
+  "en": "Bronze mining errand",
+  "max": 49,
+  "tr": "Tarefa do bronze"
+ },
+ {
+  "en": "To the town of Eraes",
+  "max": 49,
+  "tr": "Para a vila de Eraes"
+ },
+ {
+  "en": "The Land of the Fallen",
+  "max": 49,
+  "tr": "The Land of the Fallen"
+ },
+ {
+  "en": "Find Dupre",
+  "max": 49,
+  "tr": "Encontrar Dupre"
+ },
+ {
+  "en": "Removing the seal",
+  "max": 49,
+  "tr": "Quebrando o selo"
+ },
+ {
+  "en": "Warden Azimet",
+  "max": 49,
+  "tr": "O carcereiro Azimet"
+ },
+ {
+  "en": "Anya has lost her glow",
+  "max": 49,
+  "tr": "Anya perdeu o brilho"
+ },
+ {
+  "en": "Seeking an Elementalist",
+  "max": 49,
+  "tr": "Em busca de uma Elementalista"
+ },
+ {
+  "en": "Restoring Light",
+  "max": 49,
+  "tr": "Restaurando a luz"
+ },
+ {
+  "en": "Jessica's request",
+  "max": 49,
+  "tr": "O pedido de Jessica"
+ },
+ {
+  "en": "The Chase",
+  "max": 49,
+  "tr": "A perseguição"
+ },
+ {
+  "en": "It's a trap!",
+  "max": 49,
+  "tr": "É uma armadilha!"
+ },
+ {
+  "en": "Noble Warrior",
+  "max": 49,
+  "tr": "Guerreiro nobre"
+ },
+ {
+  "en": "A Needle in a Haystack",
+  "max": 49,
+  "tr": "Agulha no palheiro"
+ },
+ {
+  "en": "Mark of Ladon",
+  "max": 49,
+  "tr": "A Marca de Ladon"
+ },
+ {
+  "en": "Ladon's minion Frodo",
+  "max": 49,
+  "tr": "Frodo, lacaio de Ladon"
+ },
+ {
+  "en": "Side effect",
+  "max": 49,
+  "tr": "Efeito colateral"
+ },
+ {
+  "en": "Joining the Royal Guard",
+  "max": 49,
+  "tr": "Entrando na Guarda Real"
+ },
+ {
+  "en": "Chael's test",
+  "max": 49,
+  "tr": "O teste de Chael"
+ },
+ {
+  "en": "Infiltration!",
+  "max": 49,
+  "tr": "Infiltração!"
+ },
+ {
+  "en": "Hunting Elruba",
+  "max": 49,
+  "tr": "Caçando Elruba"
+ },
+ {
+  "en": "Uncomfortable Return",
+  "max": 49,
+  "tr": "Retorno incômodo"
+ },
+ {
+  "en": "Requesting Support",
+  "max": 49,
+  "tr": "Pedido de reforços"
+ },
+ {
+  "en": "Infiltrating the Temple",
+  "max": 49,
+  "tr": "Infiltrando o templo"
+ },
+ {
+  "en": "Dark General Leonard",
+  "max": 49,
+  "tr": "General sombrio Leonard"
+ },
+ {
+  "en": "Return to Snowy Outpost",
+  "max": 49,
+  "tr": "Voltar ao posto nevado"
+ },
+ {
+  "en": "Clear the Area",
+  "max": 49,
+  "tr": "Limpar a área"
+ },
+ {
+  "en": "Gathering Information",
+  "max": 49,
+  "tr": "Reunindo informações"
+ },
+ {
+  "en": "Preparing the Welcoming",
+  "max": 49,
+  "tr": "Preparando a recepção"
+ },
+ {
+  "en": "Meeting of the Generals",
+  "max": 49,
+  "tr": "Reunião dos generais"
+ },
+ {
+  "en": "Traces of Morpice",
+  "max": 49,
+  "tr": "Rastros de Morpice"
+ },
+ {
+  "en": "The Cave Guardian",
+  "max": 49,
+  "tr": "O guardião da caverna"
+ },
+ {
+  "en": "Voice of Morpice",
+  "max": 49,
+  "tr": "A voz de Morpice"
+ },
+ {
+  "en": "The First Sealstone",
+  "max": 49,
+  "tr": "A primeira pedra-selo"
+ },
+ {
+  "en": "The Second Sealstone",
+  "max": 49,
+  "tr": "A segunda pedra-selo"
+ },
+ {
+  "en": "Taking care of Elisa",
+  "max": 49,
+  "tr": "Cuidando de Elisa"
+ },
+ {
+  "en": "The Source of Evil",
+  "max": 49,
+  "tr": "A fonte do mal"
+ },
+ {
+  "en": "Wake up Morpice",
+  "max": 49,
+  "tr": "Acordar Morpice"
+ },
+ {
+  "en": "Bittersweet Victory",
+  "max": 49,
+  "tr": "Vitória agridoce"
+ },
+ {
+  "en": "Locating the Holy gem",
+  "max": 49,
+  "tr": "Localizando a gema sagrada"
+ },
+ {
+  "en": "Anya's Power",
+  "max": 49,
+  "tr": "O poder de Anya"
+ },
+ {
+  "en": "Grasping the Situation",
+  "max": 49,
+  "tr": "Entendendo a situação"
+ },
+ {
+  "en": "Archmage Zelos",
+  "max": 49,
+  "tr": "Arquimago Zelos"
+ },
+ {
+  "en": "The Hidden Dungeon",
+  "max": 49,
+  "tr": "A masmorra oculta"
+ },
+ {
+  "en": "Seeking the Holy gem",
+  "max": 49,
+  "tr": "Buscando a gema sagrada"
+ },
+ {
+  "en": "The Stone Guardian",
+  "max": 49,
+  "tr": "O guardião de pedra"
+ },
+ {
+  "en": "Escape",
+  "max": 49,
+  "tr": "Fuga"
+ },
+ {
+  "en": "Embers of Hope",
+  "max": 49,
+  "tr": "Brasas de esperança"
+ },
+ {
+  "en": "Readying for Battle",
+  "max": 49,
+  "tr": "Preparando-se para a batalha"
+ },
+ {
+  "en": "To Aria Castle",
+  "max": 49,
+  "tr": "Rumo ao castelo Aria"
+ },
+ {
+  "en": "For the Greater Good",
+  "max": 49,
+  "tr": "Pelo bem maior"
+ },
+ {
+  "en": "Dark General Proneus",
+  "max": 49,
+  "tr": "General sombrio Proneus"
+ },
+ {
+  "en": "Confirming Authenticity",
+  "max": 49,
+  "tr": "Confirmando a verdade"
+ },
+ {
+  "en": "Battle for Aria (1)",
+  "max": 49,
+  "tr": "Batalha por Aria (1)"
+ },
+ {
+  "en": "Battle for Aria (2)",
+  "max": 49,
+  "tr": "Batalha por Aria (2)"
+ },
+ {
+  "en": "Battle for Aria (3)",
+  "max": 49,
+  "tr": "Batalha por Aria (3)"
+ },
+ {
+  "en": "Battle for Aria (4)",
+  "max": 49,
+  "tr": "Batalha por Aria (4)"
+ },
+ {
+  "en": "This way to the Heavenly Realm",
+  "max": 49,
+  "tr": "Rumo ao Reino Celestial"
+ },
+ {
+  "en": "Mysterious Man",
+  "max": 49,
+  "tr": "Homem misterioso"
+ },
+ {
+  "en": "Heavenly Camp",
+  "max": 49,
+  "tr": "Acampamento celestial"
+ },
+ {
+  "en": "Dark Portal",
+  "max": 49,
+  "tr": "Portal sombrio"
+ },
+ {
+  "en": "Keeper of the Dark Portal",
+  "max": 49,
+  "tr": "Guardião do portal sombrio"
+ },
+ {
+  "en": "Prisonbreak",
+  "max": 49,
+  "tr": "Fuga da prisão"
+ },
+ {
+  "en": "Dark General Leviathan",
+  "max": 49,
+  "tr": "General sombrio Leviathan"
+ },
+ {
+  "en": "Find Elisa",
+  "max": 49,
+  "tr": "Encontrar Elisa"
+ },
+ {
+  "en": "Crossroads of Choice (Normal)",
+  "max": 49,
+  "tr": "Encruzilhada (Normal)"
+ },
+ {
+  "en": "Crossroads of Choice (Hard)",
+  "max": 49,
+  "tr": "Encruzilhada (Difícil)"
+ },
+ {
+  "en": "To the Dark Castle",
+  "max": 49,
+  "tr": "Rumo ao castelo sombrio"
+ },
+ {
+  "en": "Get Out of my Way",
+  "max": 49,
+  "tr": "Saia do meu caminho"
+ },
+ {
+  "en": "Find Shaturu",
+  "max": 49,
+  "tr": "Encontrar Shaturu"
+ },
+ {
+  "en": "Disarming the Seal",
+  "max": 49,
+  "tr": "Desativando o selo"
+ },
+ {
+  "en": "Before it's too Late",
+  "max": 49,
+  "tr": "Antes que seja tarde"
+ },
+ {
+  "en": "The Final Showdown",
+  "max": 49,
+  "tr": "O confronto final"
+ },
+ {
+  "en": "The Final Showdown (Hard)",
+  "max": 49,
+  "tr": "O confronto final (Difícil)"
+ },
+ {
+  "en": "Hunting Slimes",
+  "max": 49,
+  "tr": "Caçando gosmas"
+ },
+ {
+  "en": "Escaping the Maze",
+  "max": 49,
+  "tr": "Fugindo do labirinto"
+ },
+ {
+  "en": "Obstacle",
+  "max": 49,
+  "tr": "Obstáculo"
+ },
+ {
+  "en": "The Soldier's Letter",
+  "max": 49,
+  "tr": "A carta do soldado"
+ },
+ {
+  "en": "Maintaining Peace",
+  "max": 49,
+  "tr": "Mantendo a paz"
+ },
+ {
+  "en": "Maintaining Peace (Repeatable)",
+  "max": 49,
+  "tr": "Mantendo a paz (Repetível)"
+ },
+ {
+  "en": "A Need for Bronze",
+  "max": 49,
+  "tr": "Falta bronze"
+ },
+ {
+  "en": "Weapon Combine",
+  "max": 49,
+  "tr": "Combinar armas"
+ },
+ {
+  "en": "Angela's Request",
+  "max": 49,
+  "tr": "O pedido de Angela"
+ },
+ {
+  "en": "Hero's War",
+  "max": 49,
+  "tr": "Guerra do herói"
+ },
+ {
+  "en": "A Child's Request",
+  "max": 49,
+  "tr": "O pedido de uma criança"
+ },
+ {
+  "en": "Cursed Man",
+  "max": 49,
+  "tr": "Homem amaldiçoado"
+ },
+ {
+  "en": "Refining and Strengthening",
+  "max": 49,
+  "tr": "Refinar e reforçar"
+ },
+ {
+  "en": "Revenge for my Parents",
+  "max": 49,
+  "tr": "Vingança pelos meus pais"
+ },
+ {
+  "en": "Kan's Request",
+  "max": 49,
+  "tr": "O pedido de Kan"
+ },
+ {
+  "en": "Zeratus' Request",
+  "max": 49,
+  "tr": "O pedido de Zeratus"
+ },
+ {
+  "en": "Material Production",
+  "max": 49,
+  "tr": "Produção de materiais"
+ },
+ {
+  "en": "Material Production (Repeatable)",
+  "max": 49,
+  "tr": "Produção de materiais (Repetível)"
+ },
+ {
+  "en": "Training Recruits",
+  "max": 49,
+  "tr": "Treinando recrutas"
+ },
+ {
+  "en": "The Den of Trials",
+  "max": 49,
+  "tr": "O covil das provas"
+ },
+ {
+  "en": "Hard to Find Food",
+  "max": 49,
+  "tr": "Comida difícil de achar"
+ },
+ {
+  "en": "Cold as Ice",
+  "max": 49,
+  "tr": "Frio como gelo"
+ },
+ {
+  "en": "Legend of the Hero",
+  "max": 49,
+  "tr": "A lenda do herói"
+ },
+ {
+  "en": "A Young Girl's Wish",
+  "max": 49,
+  "tr": "O desejo de uma jovem"
+ },
+ {
+  "en": "Conveying the Message",
+  "max": 49,
+  "tr": "Levando a mensagem"
+ },
+ {
+  "en": "Puppy Love",
+  "max": 49,
+  "tr": "Amor jovem"
+ },
+ {
+  "en": "Toasty Winter Coat",
+  "max": 49,
+  "tr": "Casaco de inverno"
+ },
+ {
+  "en": "Natural Medicine",
+  "max": 49,
+  "tr": "Remédio natural"
+ },
+ {
+  "en": "Restoring Adoram Forest",
+  "max": 49,
+  "tr": "Restaurando a floresta Adoram"
+ },
+ {
+  "en": "A Mother's Request",
+  "max": 49,
+  "tr": "O pedido de uma mãe"
+ },
+ {
+  "en": "Protect Momo!",
+  "max": 49,
+  "tr": "Proteja Momo!"
+ },
+ {
+  "en": "Strange Happenings",
+  "max": 49,
+  "tr": "Acontecimentos estranhos"
+ },
+ {
+  "en": "Blast from the Past (1)",
+  "max": 49,
+  "tr": "Ecos do passado (1)"
+ },
+ {
+  "en": "Blast from the Past (2)",
+  "max": 49,
+  "tr": "Ecos do passado (2)"
+ },
+ {
+  "en": "Blast from the Past (3)",
+  "max": 49,
+  "tr": "Ecos do passado (3)"
+ },
+ {
+  "en": "Blast from the Past (4)",
+  "max": 49,
+  "tr": "Ecos do passado (4)"
+ },
+ {
+  "en": "Momo's Necklace",
+  "max": 49,
+  "tr": "O colar de Momo"
+ },
+ {
+  "en": "Extinguishing the Flame",
+  "max": 49,
+  "tr": "Apagando a chama"
+ },
+ {
+  "en": "Extinguishing the Flame (Repeatable)",
+  "max": 49,
+  "tr": "Apagando a chama (Repetível)"
+ },
+ {
+  "en": "The Tiresome Undead",
+  "max": 49,
+  "tr": "Os mortos-vivos incansáveis"
+ },
+ {
+  "en": "The Tiresome Undead (Repeatable)",
+  "max": 49,
+  "tr": "Os mortos-vivos incansáveis (Repetível)"
+ },
+ {
+  "en": "The Hidden Dungeon Tablet",
+  "max": 49,
+  "tr": "A tábua da masmorra oculta"
+ },
+ {
+  "en": "Preparing for War",
+  "max": 49,
+  "tr": "Preparando a guerra"
+ },
+ {
+  "en": "Preparing for War (Repeatable)",
+  "max": 49,
+  "tr": "Preparando a guerra (Repetível)"
+ },
+ {
+  "en": "Strange Old Man",
+  "max": 49,
+  "tr": "Velho estranho"
+ },
+ {
+  "en": "Restoring Coelraum",
+  "max": 49,
+  "tr": "Restaurando Coelraum"
+ },
+ {
+  "en": "Restoring Coelraum (Repeatable)",
+  "max": 49,
+  "tr": "Restaurando Coelraum (Repetível)"
+ },
+ {
+  "en": "Coelraum Reconstruction",
+  "max": 49,
+  "tr": "Reconstrução de Coelraum"
+ },
+ {
+  "en": "Coelraum Reconstruction (Repeatable)",
+  "max": 49,
+  "tr": "Reconstrução de Coelraum (Repetível)"
+ },
+ {
+  "en": "Heavenly Judgment",
+  "max": 49,
+  "tr": "Julgamento celestial"
+ }
+]

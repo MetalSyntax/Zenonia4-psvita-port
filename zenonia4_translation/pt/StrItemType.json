@@ -1,0 +1,158 @@
+[
+ {
+  "i": 0,
+  "en": "Equipment",
+  "max": 21,
+  "tr": "Equipamento"
+ },
+ {
+  "i": 1,
+  "en": "Ornament",
+  "max": 20,
+  "tr": "Adorno"
+ },
+ {
+  "i": 2,
+  "en": "Misc",
+  "max": 16,
+  "tr": "Diversos"
+ },
+ {
+  "i": 3,
+  "en": "Material",
+  "max": 20,
+  "tr": "Material"
+ },
+ {
+  "i": 4,
+  "en": "Title",
+  "max": 17,
+  "tr": "Título"
+ },
+ {
+  "i": 5,
+  "en": "Quest Item",
+  "max": 22,
+  "tr": "Item de missão"
+ },
+ {
+  "i": 6,
+  "en": "Weapon",
+  "max": 18,
+  "tr": "Arma"
+ },
+ {
+  "i": 7,
+  "en": "Head",
+  "max": 16,
+  "tr": "Cabeça"
+ },
+ {
+  "i": 8,
+  "en": "Armor",
+  "max": 17,
+  "tr": "Armadura"
+ },
+ {
+  "i": 9,
+  "en": "Glove",
+  "max": 17,
+  "tr": "Luva"
+ },
+ {
+  "i": 10,
+  "en": "Shoes",
+  "max": 17,
+  "tr": "Calçado"
+ },
+ {
+  "i": 11,
+  "en": "Necklace",
+  "max": 20,
+  "tr": "Colar"
+ },
+ {
+  "i": 12,
+  "en": "Cloak",
+  "max": 17,
+  "tr": "Capa"
+ },
+ {
+  "i": 13,
+  "en": "Ring",
+  "max": 16,
+  "tr": "Anel"
+ },
+ {
+  "i": 14,
+  "en": "Amulet",
+  "max": 18,
+  "tr": "Amuleto"
+ },
+ {
+  "i": 15,
+  "en": "Title",
+  "max": 17,
+  "tr": "Título"
+ },
+ {
+  "i": 16,
+  "en": "Equipment",
+  "max": 21,
+  "tr": "Equipamento"
+ },
+ {
+  "i": 17,
+  "en": "Ornament",
+  "max": 20,
+  "tr": "Adorno"
+ },
+ {
+  "i": 18,
+  "en": "Misc",
+  "max": 16,
+  "tr": "Diversos"
+ },
+ {
+  "i": 19,
+  "en": "Material",
+  "max": 20,
+  "tr": "Material"
+ },
+ {
+  "i": 20,
+  "en": "Title",
+  "max": 17,
+  "tr": "Título"
+ },
+ {
+  "i": 21,
+  "en": "Quest Item",
+  "max": 22,
+  "tr": "Item de missão"
+ },
+ {
+  "i": 22,
+  "en": "Equipment",
+  "max": 21,
+  "tr": "Equipamento"
+ },
+ {
+  "i": 23,
+  "en": "Ornament",
+  "max": 20,
+  "tr": "Adorno"
+ },
+ {
+  "i": 24,
+  "en": "Misc",
+  "max": 16,
+  "tr": "Diversos"
+ },
+ {
+  "i": 25,
+  "en": "Material",
+  "max": 20,
+  "tr": "Material"
+ }
+]

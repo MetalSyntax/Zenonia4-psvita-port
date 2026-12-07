@@ -22,6 +22,11 @@ extern int cfg_fps;              /**< 23 = the speed the game asks for (SetSpeed
 extern int cfg_frameskip_off;     /**< 0 = AUTO (default), 1 = OFF. */
 extern int cfg_vbuttons_opacity; /**< Virtual D-pad/action buttons: 0 (invisible, still touchable) or 100. */
 extern uint32_t cfg_binds[ACT_COUNT]; /**< SCE_CTRL_* mask per action. */
+extern int cfg_lang;             /**< Text language: 0 English, 1 Spanish, 2 Portuguese (LANG_COUNT). */
+
+#define LANG_COUNT 3
+const char *config_lang_label(int lang); /**< "ENGLISH" / "ESPANOL" / "PORTUGUES". */
+const char *config_lang_dir(int lang);   /**< assets/ subdir replacing eng/ for text ("spa"/"por"), NULL = English. */
 
 void config_defaults(void);
 void config_load(void);  /**< Defaults, then whatever config.txt / controls.txt override. */

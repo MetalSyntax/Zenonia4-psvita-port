@@ -1,0 +1,806 @@
+[
+ {
+  "i": 0,
+  "en": "Strikes at the defenses of your target, reducing their armor. (5/10 LVL: Increase in armor rate)",
+  "max": 144,
+  "tr": "Golpeia as defesas do alvo e reduz sua armadura. (Nv. 5/10: mais redução de armadura)"
+ },
+ {
+  "i": 1,
+  "en": "A frontal charging attack with your sword leading the way. (5/10 LVL: Increase in Charge distance)",
+  "max": 147,
+  "tr": "Investida frontal com a espada à frente. (Nv. 5/10: maior distância de investida)"
+ },
+ {
+  "i": 2,
+  "en": "Blasts an advancing projectile of Sword energy. (5/10 LVL: Increased projectile count)",
+  "max": 129,
+  "tr": "Dispara um projétil de energia de espada que avança. (Nv. 5/10: mais projéteis)"
+ },
+ {
+  "i": 3,
+  "en": "A fearsome howl frightens nearby monsters into running in fear. (5/10 LVL: Increased range)",
+  "max": 136,
+  "tr": "Um uivo temível faz os monstros próximos fugirem de medo. (Nv. 5/10: mais alcance)"
+ },
+ {
+  "i": 4,
+  "en": "Leap into the air and strike the ground, damaging nearby enemies. (5/10 LVL: Increased damage range)",
+  "max": 150,
+  "tr": "Salta e golpeia o chão, ferindo inimigos próximos. (Nv. 5/10: maior área de dano)"
+ },
+ {
+  "i": 5,
+  "en": "A fixed time spinning attack that damages surroung enemies. (5/10 LVL: Increased movement range)",
+  "max": 144,
+  "tr": "Ataque giratório por um tempo que fere os inimigos ao redor. (Nv. 5/10: mais movimento)"
+ },
+ {
+  "i": 6,
+  "en": "A damaging bolt of lightning that pulls nearby enemies in.",
+  "max": 87,
+  "tr": "Um raio danoso que puxa os inimigos próximos."
+ },
+ {
+  "i": 7,
+  "en": "Temporarily transform into a demonic spirit of death. (Ranged attack, attack up 25%, HP up 50%)",
+  "max": 142,
+  "tr": "Transforma você num espírito demoníaco da morte. (Ataque à distância, ataque +25%, HP +50%)"
+ },
+ {
+  "i": 8,
+  "en": "Defense is increased for a fixed time.",
+  "max": 57,
+  "tr": "A defesa aumenta por um tempo."
+ },
+ {
+  "i": 9,
+  "en": "All stats are increased for a fixed time.",
+  "max": 61,
+  "tr": "Todos os atributos aumentam por um tempo."
+ },
+ {
+  "i": 10,
+  "en": "Attack is doubled for a fixed time, but drains SP.",
+  "max": 75,
+  "tr": "O ataque dobra por um tempo, mas consome SP."
+ },
+ {
+  "i": 11,
+  "en": "Chance to reflect damage to enemy for a fixed time.",
+  "max": 76,
+  "tr": "Chance de refletir o dano ao inimigo por um tempo."
+ },
+ {
+  "i": 12,
+  "en": "Dramatically increases Attack and Defense for a fixed time.",
+  "max": 88,
+  "tr": "Aumenta muito o ataque e a defesa por um tempo."
+ },
+ {
+  "i": 13,
+  "en": "Permanently increase the effect of HP and SP potions.",
+  "max": 79,
+  "tr": "Aumenta permanentemente o efeito das poções de HP e SP."
+ },
+ {
+  "i": 14,
+  "en": "Hit rating (HIT) is increased permanently.",
+  "max": 63,
+  "tr": "A precisão (HIT) aumenta permanentemente."
+ },
+ {
+  "i": 15,
+  "en": "Attack Power (ATT) is increased permanently.",
+  "max": 66,
+  "tr": "O poder de ataque (ATT) aumenta permanentemente."
+ },
+ {
+  "i": 16,
+  "en": "Strength (STR) is increased permanently.",
+  "max": 60,
+  "tr": "A força (STR) aumenta permanentemente."
+ },
+ {
+  "i": 17,
+  "en": "Critical Hit Chance (CRI) is increased permanently.",
+  "max": 76,
+  "tr": "A chance de crítico (CRI) aumenta permanentemente."
+ },
+ {
+  "i": 18,
+  "en": "Movement speed increases when hit by enemies.",
+  "max": 67,
+  "tr": "A velocidade de movimento aumenta ao sofrer golpes."
+ },
+ {
+  "i": 19,
+  "en": "Permanently increase Attack(ATT) according to the level of constitution(CON).",
+  "max": 115,
+  "tr": "Aumenta permanentemente o ataque (ATT) conforme a constituição (CON)."
+ },
+ {
+  "i": 20,
+  "en": "Defense Rating (DEF) is increased permanently.",
+  "max": 69,
+  "tr": "A defesa (DEF) aumenta permanentemente."
+ },
+ {
+  "i": 21,
+  "en": "[Passive] Chance on Critical Hit, gain unlimited SP for a limited time.",
+  "max": 106,
+  "tr": "[Passiva] Chance de, com crítico, ter SP ilimitado por um tempo."
+ },
+ {
+  "i": 22,
+  "en": "Instantly dash forward, slicing enemies multiple times. (5/10 LVL: Increased forward movement)",
+  "max": 141,
+  "tr": "Avança na hora cortando os inimigos várias vezes. (Nv. 5/10: maior avanço)"
+ },
+ {
+  "i": 23,
+  "en": "Fire a X shaped projectile using both swords. (5/10 LVL: Increased projectile count)",
+  "max": 126,
+  "tr": "Dispara um projétil em X com as duas espadas. (Nv. 5/10: mais projéteis)"
+ },
+ {
+  "i": 24,
+  "en": "Slows down nearby enemies by a flash of swords.",
+  "max": 70,
+  "tr": "Deixa lentos os inimigos próximos com um clarão de espadas."
+ },
+ {
+  "i": 25,
+  "en": "A dash forward followed by a barrage of slashes, finished by an energy blast. (5/10 LVL: Increased forward movement)",
+  "max": 174,
+  "tr": "Investida seguida de uma rajada de cortes e uma explosão de energia. (Nv. 5/10: maior avanço)"
+ },
+ {
+  "i": 26,
+  "en": "Mince nearby enemies with a mystic magic enhanced technique.",
+  "max": 90,
+  "tr": "Retalha os inimigos próximos com uma técnica de magia mística."
+ },
+ {
+  "i": 27,
+  "en": "An 8 sword spinning cyclone damages nearby foes, then is fired forward. (5/10 LVL: Increased hit chance)",
+  "max": 156,
+  "tr": "Um ciclone de 8 espadas fere os inimigos próximos e depois é lançado. (Nv. 5/10: mais precisão)"
+ },
+ {
+  "i": 28,
+  "en": "Leap into the air and fling multiple blades to the ground. (5/10 LVL: Increased hit count)",
+  "max": 135,
+  "tr": "Salta e arremessa várias lâminas no chão. (Nv. 5/10: mais golpes)"
+ },
+ {
+  "i": 29,
+  "en": "Calls forth a shadowy assistant to do your bidding. (5/10 LVL: Increased shadow count)",
+  "max": 129,
+  "tr": "Invoca um ajudante sombrio que obedece você. (Nv. 5/10: mais sombras)"
+ },
+ {
+  "i": 30,
+  "en": "Evasion is increased for a fixed time.",
+  "max": 57,
+  "tr": "A esquiva aumenta por um tempo."
+ },
+ {
+  "i": 31,
+  "en": "Become undetectable for a fixed time.",
+  "max": 55,
+  "tr": "Você fica indetectável por um tempo."
+ },
+ {
+  "i": 32,
+  "en": "Movement speed is increased for a fixed time.",
+  "max": 67,
+  "tr": "A velocidade de movimento aumenta por um tempo."
+ },
+ {
+  "i": 33,
+  "en": "Normal attack is doubled for a fixed time, but drains SP.",
+  "max": 85,
+  "tr": "O ataque normal dobra por um tempo, mas consome SP."
+ },
+ {
+  "i": 34,
+  "en": "A percentage of your attack contributes to health recovery.",
+  "max": 88,
+  "tr": "Uma parte do seu ataque vira recuperação de vida."
+ },
+ {
+  "i": 35,
+  "en": "Permanently increase the effect of HP and SP potions.",
+  "max": 79,
+  "tr": "Aumenta permanentemente o efeito das poções de HP e SP."
+ },
+ {
+  "i": 36,
+  "en": "Evasion (EVA) is increased permanently.",
+  "max": 58,
+  "tr": "A esquiva (EVA) aumenta permanentemente."
+ },
+ {
+  "i": 37,
+  "en": "Crit Chance (CRI) is increased permanently.",
+  "max": 64,
+  "tr": "A chance de crítico (CRI) aumenta permanentemente."
+ },
+ {
+  "i": 38,
+  "en": "Attack (ATT) is increased permanently.",
+  "max": 57,
+  "tr": "O ataque (ATT) aumenta permanentemente."
+ },
+ {
+  "i": 39,
+  "en": "Dexterity (DEX) is increased permanently.",
+  "max": 61,
+  "tr": "A destreza (DEX) aumenta permanentemente."
+ },
+ {
+  "i": 40,
+  "en": "EVA is permanently increased by a factor of DEX.",
+  "max": 72,
+  "tr": "EVA aumenta permanentemente conforme a DEX."
+ },
+ {
+  "i": 41,
+  "en": "ATT is permanently increased by a factor of CON.",
+  "max": 72,
+  "tr": "ATT aumenta permanentemente conforme a CON."
+ },
+ {
+  "i": 42,
+  "en": "Crit Damge (C.DMG) is permanently increased.",
+  "max": 66,
+  "tr": "O dano crítico (C.DMG) aumenta permanentemente."
+ },
+ {
+  "i": 43,
+  "en": "Chance on Crit to use skills without consuming SP.",
+  "max": 75,
+  "tr": "Com crítico, chance de usar habilidades sem gastar SP."
+ },
+ {
+  "i": 44,
+  "en": "Anesthetic imbued shot that slows down monster movement.",
+  "max": 84,
+  "tr": "Tiro com anestésico que deixa os monstros lentos."
+ },
+ {
+  "i": 45,
+  "en": "Activates a mechanical ally that fires at enemies.",
+  "max": 75,
+  "tr": "Ativa um aliado mecânico que atira nos inimigos."
+ },
+ {
+  "i": 46,
+  "en": "An explosive electric shot that spreads at enemies.",
+  "max": 76,
+  "tr": "Tiro elétrico explosivo que se espalha entre os inimigos."
+ },
+ {
+  "i": 47,
+  "en": "Fires a giant continuous beam of proton energy. (5/10 LVL: Increased hit count)",
+  "max": 118,
+  "tr": "Dispara um enorme raio contínuo de energia de prótons. (Nv. 5/10: mais golpes)"
+ },
+ {
+  "i": 48,
+  "en": "A spinning whirlwind of bullets that damage surrounding foes. (5/10 LVL: Increased hit count)",
+  "max": 139,
+  "tr": "Um redemoinho giratório de balas fere os inimigos ao redor. (Nv. 5/10: mais golpes)"
+ },
+ {
+  "i": 49,
+  "en": "Fires a bolt of lightning into the air, striking down on nearby enemies.",
+  "max": 108,
+  "tr": "Lança um raio ao céu que cai sobre os inimigos próximos."
+ },
+ {
+  "i": 50,
+  "en": "Sends a signal to a satellite, resulting in a concentrated blast.",
+  "max": 97,
+  "tr": "Envia um sinal a um satélite e provoca uma explosão concentrada."
+ },
+ {
+  "i": 51,
+  "en": "Gain control of an enemy for a limited time. Enemy explodes once control is lost.",
+  "max": 121,
+  "tr": "Controla um inimigo por um tempo. Ao perder o controle, o inimigo explode."
+ },
+ {
+  "i": 52,
+  "en": "Attack and Range are increased for a fixed time.",
+  "max": 72,
+  "tr": "O ataque e o alcance aumentam por um tempo."
+ },
+ {
+  "i": 53,
+  "en": "Decreases nearby enemy's defenses for a fixed time.",
+  "max": 76,
+  "tr": "Reduz as defesas dos inimigos próximos por um tempo."
+ },
+ {
+  "i": 54,
+  "en": "Generates an electric shell that converts damage taken into SP.",
+  "max": 94,
+  "tr": "Cria um escudo elétrico que converte o dano recebido em SP."
+ },
+ {
+  "i": 55,
+  "en": "Normal attack is doubled for a fixed time, but drains SP.",
+  "max": 85,
+  "tr": "O ataque normal dobra por um tempo, mas consome SP."
+ },
+ {
+  "i": 56,
+  "en": "Touch the area to summon devastating thunderbolt strikes, brutalizing enemies.",
+  "max": 117,
+  "tr": "Toque na área para invocar raios devastadores que arrasam os inimigos."
+ },
+ {
+  "i": 57,
+  "en": "Dexterity (DEX) is increased permanently.",
+  "max": 61,
+  "tr": "A destreza (DEX) aumenta permanentemente."
+ },
+ {
+  "i": 58,
+  "en": "Hit rating (HIT) is increased permanently.",
+  "max": 63,
+  "tr": "A precisão (HIT) aumenta permanentemente."
+ },
+ {
+  "i": 59,
+  "en": "Permanently increase the effect of HP and SP potions.",
+  "max": 79,
+  "tr": "Aumenta permanentemente o efeito das poções de HP e SP."
+ },
+ {
+  "i": 60,
+  "en": "Permanently decreases cooldown times for Skills.",
+  "max": 72,
+  "tr": "Reduz permanentemente a recarga das habilidades."
+ },
+ {
+  "i": 61,
+  "en": "EVA is permanently increased by a factor of INT.",
+  "max": 72,
+  "tr": "EVA aumenta permanentemente conforme a INT."
+ },
+ {
+  "i": 62,
+  "en": "Attack (ATT) is increased permanently.",
+  "max": 57,
+  "tr": "O ataque (ATT) aumenta permanentemente."
+ },
+ {
+  "i": 63,
+  "en": "ATT is permanently increased by a factor of INT.",
+  "max": 72,
+  "tr": "ATT aumenta permanentemente conforme a INT."
+ },
+ {
+  "i": 64,
+  "en": "Crit Chance (CRI) is increased permanently.",
+  "max": 64,
+  "tr": "A chance de crítico (CRI) aumenta permanentemente."
+ },
+ {
+  "i": 65,
+  "en": "Chance on Crit to use skills without consuming SP.",
+  "max": 75,
+  "tr": "Com crítico, chance de usar habilidades sem gastar SP."
+ },
+ {
+  "i": 66,
+  "en": "Summons a Serpent Totem that fires projectiles at enemies.",
+  "max": 87,
+  "tr": "Invoca um totem serpente que dispara projéteis nos inimigos."
+ },
+ {
+  "i": 67,
+  "en": "Transform into a Bear for a fixed time. (STR, Defense, HP increased by 50%, Melee attack)",
+  "max": 133,
+  "tr": "Transforma você em urso por um tempo. (STR, defesa e HP +50%, ataque corpo a corpo)"
+ },
+ {
+  "i": 68,
+  "en": "Throw down a patch of vicious roots that entangle and damage enemy. (5/10 LVL: Increased Attack Range)",
+  "max": 153,
+  "tr": "Lança raízes ferozes que prendem e ferem o inimigo. (Nv. 5/10: mais alcance de ataque)"
+ },
+ {
+  "i": 69,
+  "en": "Unleash a lightning attack that jumps to several nearby enemies.",
+  "max": 96,
+  "tr": "Um ataque de raio que salta entre vários inimigos próximos."
+ },
+ {
+  "i": 70,
+  "en": "Throw down a fiery bottle that enflames the ground. (5/10 LVL: Increased Attack Range)",
+  "max": 129,
+  "tr": "Arremessa uma garrafa em chamas que incendeia o chão. (Nv. 5/10: mais alcance de ataque)"
+ },
+ {
+  "i": 71,
+  "en": "[Only usable during Spirit Bear] Dash at enemies, stunning them. (5/10 LVL: Increased Attack Range)",
+  "max": 148,
+  "tr": "[Só com Urso espiritual] Investe contra inimigos e os atordoa. (Nv. 5/10: mais alcance de ataque)"
+ },
+ {
+  "i": 72,
+  "en": "Summon a giant tornado that demolishes all in its path. (5/10 LVL: Increased Projectile Range)",
+  "max": 141,
+  "tr": "Invoca um tornado gigante que destrói tudo pelo caminho. (Nv. 5/10: mais alcance do projétil)"
+ },
+ {
+  "i": 73,
+  "en": "Plants a giant healing tree that restores HP. (5/10 LVL: Increased HP Recovery)",
+  "max": 118,
+  "tr": "Planta uma árvore curativa gigante que restaura HP. (Nv. 5/10: mais recuperação de HP)"
+ },
+ {
+  "i": 74,
+  "en": "Summons a shield of thorns that damages attackers for a fixed time.",
+  "max": 100,
+  "tr": "Invoca um escudo de espinhos que fere os atacantes por um tempo."
+ },
+ {
+  "i": 75,
+  "en": "Blaze a path of flame in your wake, damaging all those that follow.",
+  "max": 100,
+  "tr": "Deixa um rastro de fogo que fere todos que seguem você."
+ },
+ {
+  "i": 76,
+  "en": "Normal attack is doubled for a fixed time, but drains SP.",
+  "max": 85,
+  "tr": "O ataque normal dobra por um tempo, mas consome SP."
+ },
+ {
+  "i": 77,
+  "en": "All stats are increased for a fixed time.",
+  "max": 61,
+  "tr": "Todos os atributos aumentam por um tempo."
+ },
+ {
+  "i": 78,
+  "en": "Dramatically increases normal attack abilities for a fixed time.",
+  "max": 96,
+  "tr": "Aumenta muito as capacidades do ataque normal por um tempo."
+ },
+ {
+  "i": 79,
+  "en": "Intelligence (INT) is increased permanently.",
+  "max": 66,
+  "tr": "A inteligência (INT) aumenta permanentemente."
+ },
+ {
+  "i": 80,
+  "en": "Permanently increase the effect of HP and SP potions.",
+  "max": 79,
+  "tr": "Aumenta permanentemente o efeito das poções de HP e SP."
+ },
+ {
+  "i": 81,
+  "en": "HP is permanently increased by a factor of STR.",
+  "max": 70,
+  "tr": "O HP aumenta permanentemente conforme a STR."
+ },
+ {
+  "i": 82,
+  "en": "Defense (DEF) is increased permanently.",
+  "max": 58,
+  "tr": "A defesa (DEF) aumenta permanentemente."
+ },
+ {
+  "i": 83,
+  "en": "Attack (ATT) is increased permanently.",
+  "max": 57,
+  "tr": "O ataque (ATT) aumenta permanentemente."
+ },
+ {
+  "i": 84,
+  "en": "Condition (CON) is increased permanently.",
+  "max": 61,
+  "tr": "A constituição (CON) aumenta permanentemente."
+ },
+ {
+  "i": 85,
+  "en": "Chance to recover HP when hit by monsters.",
+  "max": 63,
+  "tr": "Chance de recuperar HP ao ser atingido por monstros."
+ },
+ {
+  "i": 86,
+  "en": "ATT is permanently increased by a factor of CON.",
+  "max": 72,
+  "tr": "ATT aumenta permanentemente conforme a CON."
+ },
+ {
+  "i": 87,
+  "en": "Chance on Crit to use skills without consuming SP.",
+  "max": 75,
+  "tr": "Com crítico, chance de usar habilidades sem gastar SP."
+ },
+ {
+  "i": 88,
+  "en": "Temporarily increase hero's STR stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo STR do herói."
+ },
+ {
+  "i": 89,
+  "en": "Temporarily increase hero's DEX stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo DEX do herói."
+ },
+ {
+  "i": 90,
+  "en": "Temporarily increase hero's CON stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo CON do herói."
+ },
+ {
+  "i": 91,
+  "en": "Temporarily increase hero's INT stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo INT do herói."
+ },
+ {
+  "i": 92,
+  "en": "Temporarily increase hero's CRI stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo CRI do herói."
+ },
+ {
+  "i": 93,
+  "en": "Temporarily increase hero's EVA stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo EVA do herói."
+ },
+ {
+  "i": 94,
+  "en": "Temporarily decrease hero's skill cooldown times.",
+  "max": 73,
+  "tr": "Reduz temporariamente a recarga das habilidades do herói."
+ },
+ {
+  "i": 95,
+  "en": "Temporarily increase hero's DEF stat.",
+  "max": 55,
+  "tr": "Aumenta temporariamente o atributo DEF do herói."
+ },
+ {
+  "i": 96,
+  "en": "Temporarily grant hero the ability to reflect damage taken.",
+  "max": 88,
+  "tr": "O herói reflete temporariamente o dano recebido."
+ },
+ {
+  "i": 97,
+  "en": "Temporarily decrease hero's SP consumed while perfoming a skill.",
+  "max": 96,
+  "tr": "Reduz temporariamente o SP que o herói gasta nas habilidades."
+ },
+ {
+  "i": 98,
+  "en": "Temporarily recover hero's HP and SP by a small amount.",
+  "max": 82,
+  "tr": "Recupera temporariamente um pouco de HP e SP do herói."
+ },
+ {
+  "i": 99,
+  "en": "Temporarily absorb HP by a percentage of hero's attack.",
+  "max": 82,
+  "tr": "Absorve temporariamente HP conforme parte do ataque do herói."
+ },
+ {
+  "i": 100,
+  "en": "Temporarily increase all stats for our hero.",
+  "max": 66,
+  "tr": "Aumenta temporariamente todos os atributos do herói."
+ },
+ {
+  "i": 101,
+  "en": "Strength (STR) is increased for a fixed time.",
+  "max": 67,
+  "tr": "A força (STR) aumenta por um tempo."
+ },
+ {
+  "i": 102,
+  "en": "Dexterity (DEX) is increased for a fixed time.",
+  "max": 69,
+  "tr": "A destreza (DEX) aumenta por um tempo."
+ },
+ {
+  "i": 103,
+  "en": "Condition (CON) is increased for a fixed time.",
+  "max": 69,
+  "tr": "A constituição (CON) aumenta por um tempo."
+ },
+ {
+  "i": 104,
+  "en": "Intelligence (INT) is increased for a fixed time.",
+  "max": 73,
+  "tr": "A inteligência (INT) aumenta por um tempo."
+ },
+ {
+  "i": 105,
+  "en": "Crit Chance (CRI) is increased for a fixed time.",
+  "max": 72,
+  "tr": "A chance de crítico (CRI) aumenta por um tempo."
+ },
+ {
+  "i": 106,
+  "en": "Evasion (EVA) is increased for a fixed time.",
+  "max": 66,
+  "tr": "A esquiva (EVA) aumenta por um tempo."
+ },
+ {
+  "i": 107,
+  "en": "Cooldown time for skills decreased for a fixed time.",
+  "max": 78,
+  "tr": "A recarga das habilidades diminui por um tempo."
+ },
+ {
+  "i": 108,
+  "en": "SP required for skills reduced for a fixed time.",
+  "max": 72,
+  "tr": "O SP exigido pelas habilidades diminui por um tempo."
+ },
+ {
+  "i": 109,
+  "en": "Defense (DEF) is increased for a fixed time.",
+  "max": 66,
+  "tr": "A defesa (DEF) aumenta por um tempo."
+ },
+ {
+  "i": 110,
+  "en": "Damage received is reflected for a fixed time.",
+  "max": 69,
+  "tr": "O dano recebido é refletido por um tempo."
+ },
+ {
+  "i": 111,
+  "en": "HP slowly recovers for a fixed time.",
+  "max": 54,
+  "tr": "O HP se recupera aos poucos por um tempo."
+ },
+ {
+  "i": 112,
+  "en": "SP slowly recovers for a fixed time.",
+  "max": 54,
+  "tr": "O SP se recupera aos poucos por um tempo."
+ },
+ {
+  "i": 113,
+  "en": "All stats are increased for a fixed time.",
+  "max": 61,
+  "tr": "Todos os atributos aumentam por um tempo."
+ },
+ {
+  "i": 114,
+  "en": "Flamethrower",
+  "max": 24,
+  "tr": "Lança-chamas"
+ },
+ {
+  "i": 115,
+  "en": "Negative Aura",
+  "max": 25,
+  "tr": "Aura negativa"
+ },
+ {
+  "i": 116,
+  "en": "Hell Fireball Self Destruct",
+  "max": 40,
+  "tr": "Autodestruição ígnea"
+ },
+ {
+  "i": 117,
+  "en": "Flamethrower (Always)",
+  "max": 33,
+  "tr": "Lança-chamas (sempre)"
+ },
+ {
+  "i": 118,
+  "en": "Cure Totem 1",
+  "max": 24,
+  "tr": "Totem de cura 1"
+ },
+ {
+  "i": 119,
+  "en": "Cure Totem 2",
+  "max": 24,
+  "tr": "Totem de cura 2"
+ },
+ {
+  "i": 120,
+  "en": "Cure Totem 3",
+  "max": 24,
+  "tr": "Totem de cura 3"
+ },
+ {
+  "i": 121,
+  "en": "Recovers monster's HP for a fixed time.",
+  "max": 58,
+  "tr": "Recupera o HP do monstro por um tempo."
+ },
+ {
+  "i": 122,
+  "en": "Summons a monster through a dark portal.",
+  "max": 60,
+  "tr": "Invoca um monstro por um portal sombrio."
+ },
+ {
+  "i": 123,
+  "en": "Quad buff",
+  "max": 21,
+  "tr": "Buff quádruplo"
+ },
+ {
+  "i": 124,
+  "en": "Shaturu Leg Kick (Instant return)",
+  "max": 49,
+  "tr": "Chute de Shaturu (retorno instantâneo)"
+ },
+ {
+  "i": 125,
+  "en": "Shaturu Leg Recovery",
+  "max": 32,
+  "tr": "Recuperar perna de Shaturu"
+ },
+ {
+  "i": 126,
+  "en": "Maggot Charge (Stun)",
+  "max": 32,
+  "tr": "Investida de larva (atordoa)"
+ },
+ {
+  "i": 127,
+  "en": "Fires a damaging bolt of lightning that jumps to nearby enemies.",
+  "max": 96,
+  "tr": "Dispara um raio danoso que salta para os inimigos próximos."
+ },
+ {
+  "i": 128,
+  "en": "Pulls enemies close.",
+  "max": 32,
+  "tr": "Puxa os inimigos."
+ },
+ {
+  "i": 129,
+  "en": "Temporary",
+  "max": 21,
+  "tr": "Temporário"
+ },
+ {
+  "i": 130,
+  "en": "Temporary",
+  "max": 21,
+  "tr": "Temporário"
+ },
+ {
+  "i": 131,
+  "en": "Temporary",
+  "max": 21,
+  "tr": "Temporário"
+ },
+ {
+  "i": 132,
+  "en": "A powerful downward slam of the axe.",
+  "max": 54,
+  "tr": "Um poderoso golpe de machado para baixo."
+ },
+ {
+  "i": 133,
+  "en": "Spins and follows the user.",
+  "max": 40,
+  "tr": "Gira e segue o usuário."
+ }
+]

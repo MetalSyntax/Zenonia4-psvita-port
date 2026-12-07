@@ -466,10 +466,75 @@ void gl_init() {
     gl_active = 1;
 }
 
+/**
+ * @brief Swaps the English UI strings hardcoded in libgameDSO.so .rodata using
+ *        assets/<dir>/data/libstrings.txt ("vaddr\tslot\ten\ttr" per line,
+ *        written by scripts/zt1_lang.py): en->tr, or tr->en when @p revert.
+ *        A line is applied only if the expected text and its NUL padding up to
+ *        the slot are found intact, so another .so build or a stale file can't
+ *        corrupt memory.
+ */
+static void lang_so_strings(const char *dir, int revert) {
+	uintptr_t base = zenonia4_mod.text_base;
+	char path[128], line[512], buf[256];
+	snprintf(path, sizeof(path), "ux0:data/zenonia-4/assets/%s/data/libstrings.txt", dir);
+	FILE *f = fopen(path, "r");
+	if (!f) {
+		game_log("[LANG] %s no encontrado, menus del .so en ingles\n", path);
+		return;
+	}
+	int ok = 0, bad = 0;
+	while (fgets(line, sizeof(line), f)) {
+		char *a = strtok(line, "\t"), *c = strtok(NULL, "\t");
+		char *en = strtok(NULL, "\t"), *tr = strtok(NULL, "\r\n");
+		if (!tr) continue;
+		if (revert) { char *t = en; en = tr; tr = t; }
+		uintptr_t off = strtoul(a, NULL, 16);
+		size_t cap = strtoul(c, NULL, 10), le = strlen(en), lt = strlen(tr);
+		char *p = (char *) (base + off);
+		// .rodata = 0x1770a8..0x18b7d0 (libgameDSO.so md5 98c34bc2...)
+		int match = off >= 0x1770a8 && off + cap < 0x18b7d0 && cap < sizeof(buf) &&
+		            lt <= cap && le <= cap && memcmp(p, en, le + 1) == 0;
+		for (size_t i = le + 1; match && i <= cap; i++) match = p[i] == 0;
+		if (!match) { bad++; continue; }
+		memset(buf, 0, cap + 1);
+		memcpy(buf, tr, lt);
+		kuKernelCpuUnrestrictedMemcpy(p, buf, cap + 1);
+		ok++;
+	}
+	fclose(f);
+	game_log("[LANG] %s%s: %d textos del .so, %d omitidos\n", revert ? "-" : "+", dir, ok, bad);
+}
+
+/**
+ * @brief Applies cfg_lang: .so strings, and when @p live, the engine's own
+ *        language reload (CMvOptionSaveData::Apply, what its options screen
+ *        runs: reopens every Xls/Str table -- java.c serves them from the new
+ *        dir -- resets the dialogue and refreshes NPC names).
+ * @param old_lang language currently applied (0 = English at boot).
+ * @note ponytail: a dialogue box open at that moment is closed by
+ *       ResetDialog, same as switching language in the original game.
+ */
+static int applied_lang; // language whose .so strings are patched in
+
+static void set_text_language(int old_lang, int live) {
+	const char *old_dir = config_lang_dir(old_lang), *dir = config_lang_dir(cfg_lang);
+	applied_lang = cfg_lang;
+	if (old_dir == dir) return;
+	if (old_dir) lang_so_strings(old_dir, 1);
+	if (dir) lang_so_strings(dir, 0);
+	if (!live) return;
+	uintptr_t menu = so_symbol(&zenonia4_mod, "_ZN12CGsSingletonI13CMvSystemMenuE13ms_pSingletonE");
+	void (*apply)(void *) = (void *) so_symbol(&zenonia4_mod, "_ZN17CMvOptionSaveData5ApplyEv");
+	if (menu && *(uint8_t **) menu && apply) apply(*(uint8_t **) menu + 0x18c);
+	game_log("[LANG] idioma: %s\n", dir ? dir : "eng");
+}
+
 int main() {
     init_log();
     config_load();
     config_save(); // escribe config.txt/controls.txt completos para editarlos a mano
+    vitamenu_init();
 #ifdef ZENONIA_FRAMESKIP
     g_frameskip_mode = cfg_frameskip_off ? FRAMESKIP_OFF : FRAMESKIP_AUTO;
 #endif
@@ -517,6 +582,7 @@ int main() {
 		}
 		so_flush_caches(&zenonia4_mod);
 		so_initialize(&zenonia4_mod);
+		set_text_language(0, 0); // .so strings; tables load from the right dir via java.c
 
 		game_log("SoLoader inicializado. Iniciando vitaGL...\n");
 		gl_init();
@@ -836,6 +902,7 @@ int main() {
 			}
 			if (menu_was_open && !vitamenu_active()) {
 				suppressed = pad.buttons;
+				if (applied_lang != cfg_lang) set_text_language(applied_lang, 1);
 				zenonia_set_vbuttons_visible(cfg_vbuttons_opacity > 0); // el menu pudo cambiarlo
 #ifdef ZENONIA_FRAMESKIP
 				g_frameskip_mode = cfg_frameskip_off ? FRAMESKIP_OFF : FRAMESKIP_AUTO;
@@ -1126,6 +1193,11 @@ int main() {
 			g_gpu_quads_decoded_this_frame = 0;
 
 			// En frames normales (no saltados), componer UI y presentar a pantalla
+			if (vitamenu_active()) {
+				g_frameskip_is_skip_frame = 0;
+				glDisable(GL_SCISSOR_TEST);
+				glViewport(0, 0, SCREEN_W, SCREEN_H);
+			}
 			if (!g_frameskip_is_skip_frame) {
 				// Mientras el motor este en logo/titulo (estados de UI de Java,
 				// invisibles en el loader nativo -- pendiente confirmar los

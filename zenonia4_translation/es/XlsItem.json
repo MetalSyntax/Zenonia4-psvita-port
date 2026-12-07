@@ -1,0 +1,5062 @@
+[
+ {
+  "en": "Sealed Sword",
+  "max": 49,
+  "tr": "Espada sellada"
+ },
+ {
+  "en": "Lifeless Sabre",
+  "max": 49,
+  "tr": "Sable sin vida"
+ },
+ {
+  "en": "Rebirth Sword",
+  "max": 49,
+  "tr": "Espada del Renacer"
+ },
+ {
+  "en": "Sword of Resistance",
+  "max": 49,
+  "tr": "Espada de la Resistencia"
+ },
+ {
+  "en": "Knight Templar Sword",
+  "max": 49,
+  "tr": "Espada de Caballero templario"
+ },
+ {
+  "en": "Ravenous Sword",
+  "max": 49,
+  "tr": "Espada voraz"
+ },
+ {
+  "en": "Destiny Sword",
+  "max": 49,
+  "tr": "Espada del Destino"
+ },
+ {
+  "en": "Expedition Sabre",
+  "max": 49,
+  "tr": "Sable de Expedición"
+ },
+ {
+  "en": "Head Chief Sword",
+  "max": 49,
+  "tr": "Espada de Gran jefe"
+ },
+ {
+  "en": "Orihalcon Sword",
+  "max": 49,
+  "tr": "Espada de Oricalco"
+ },
+ {
+  "en": "Amantium Sabre",
+  "max": 49,
+  "tr": "Sable de Amantium"
+ },
+ {
+  "en": "Sword of Despair",
+  "max": 49,
+  "tr": "Espada de la Desesperación"
+ },
+ {
+  "en": "Infinity Sword",
+  "max": 49,
+  "tr": "Espada del Infinito"
+ },
+ {
+  "en": "Soul Sabre",
+  "max": 49,
+  "tr": "Sable del Alma"
+ },
+ {
+  "en": "Ancient Sword",
+  "max": 49,
+  "tr": "Espada antigua"
+ },
+ {
+  "en": "Sword of Honor",
+  "max": 49,
+  "tr": "Espada de Honor"
+ },
+ {
+  "en": "Ascaron Sword",
+  "max": 49,
+  "tr": "Espada de Ascaron"
+ },
+ {
+  "en": "Heavenly Sabre",
+  "max": 49,
+  "tr": "Sable celestial"
+ },
+ {
+  "en": "Fortuitous Sword",
+  "max": 49,
+  "tr": "Espada fortuita"
+ },
+ {
+  "en": "Transcendent Sabre",
+  "max": 49,
+  "tr": "Sable trascendente"
+ },
+ {
+  "en": "Glorious Sabre",
+  "max": 49,
+  "tr": "Sable glorioso"
+ },
+ {
+  "en": "Dawn Sword",
+  "max": 49,
+  "tr": "Espada del Alba"
+ },
+ {
+  "en": "Dusk Sword",
+  "max": 49,
+  "tr": "Espada del Ocaso"
+ },
+ {
+  "en": "Luminous Sword",
+  "max": 49,
+  "tr": "Espada luminosa"
+ },
+ {
+  "en": "Construct Sword",
+  "max": 49,
+  "tr": "Espada de Constructo"
+ },
+ {
+  "en": "Dimensional Sword",
+  "max": 49,
+  "tr": "Espada dimensional"
+ },
+ {
+  "en": "Master Sword",
+  "max": 49,
+  "tr": "Espada de Maestro"
+ },
+ {
+  "en": "Artisan Sword",
+  "max": 49,
+  "tr": "Espada de Artesano"
+ },
+ {
+  "en": "Truth Sabre",
+  "max": 49,
+  "tr": "Sable de la Verdad"
+ },
+ {
+  "en": "Guardian Sword",
+  "max": 49,
+  "tr": "Espada de Guardián"
+ },
+ {
+  "en": "Hero Sabre",
+  "max": 49,
+  "tr": "Sable de Héroe"
+ },
+ {
+  "en": "Officer Sword",
+  "max": 49,
+  "tr": "Espada de Oficial"
+ },
+ {
+  "en": "Dupre Sabre",
+  "max": 49,
+  "tr": "Sable de Dupre"
+ },
+ {
+  "en": "Saurabi Sword",
+  "max": 49,
+  "tr": "Espada de Saurabi"
+ },
+ {
+  "en": "Challenger Sabre",
+  "max": 49,
+  "tr": "Sable de Retador"
+ },
+ {
+  "en": "Victorious Sabre",
+  "max": 49,
+  "tr": "Sable victorioso"
+ },
+ {
+  "en": "Warrior Sword",
+  "max": 49,
+  "tr": "Espada de Guerrero"
+ },
+ {
+  "en": "Conviction Sword",
+  "max": 49,
+  "tr": "Espada de Convicción"
+ },
+ {
+  "en": "Champion Sword",
+  "max": 49,
+  "tr": "Espada de Campeón"
+ },
+ {
+  "en": "Emperor Sword",
+  "max": 49,
+  "tr": "Espada de Emperador"
+ },
+ {
+  "en": "Conqueror Sword",
+  "max": 49,
+  "tr": "Espada de Conquistador"
+ },
+ {
+  "en": "Sealed Blade",
+  "max": 49,
+  "tr": "Hoja sellada"
+ },
+ {
+  "en": "Lifeless Blade",
+  "max": 49,
+  "tr": "Hoja sin vida"
+ },
+ {
+  "en": "Rebirth Tanto",
+  "max": 49,
+  "tr": "Tanto del Renacer"
+ },
+ {
+  "en": "Wakizashi",
+  "max": 49,
+  "tr": "Wakizashi"
+ },
+ {
+  "en": "Forged Edge",
+  "max": 49,
+  "tr": "Filo forjado"
+ },
+ {
+  "en": "Ravenous Katana",
+  "max": 49,
+  "tr": "Katana voraz"
+ },
+ {
+  "en": "Cutlass",
+  "max": 49,
+  "tr": "Alfanje"
+ },
+ {
+  "en": "Deadly Edge",
+  "max": 49,
+  "tr": "Filo mortal"
+ },
+ {
+  "en": "Chief Katana",
+  "max": 49,
+  "tr": "Katana de Jefe"
+ },
+ {
+  "en": "Burning Blade",
+  "max": 49,
+  "tr": "Hoja ardiente"
+ },
+ {
+  "en": "Storm Tanto",
+  "max": 49,
+  "tr": "Tanto de la Tormenta"
+ },
+ {
+  "en": "Unmatched Blade",
+  "max": 49,
+  "tr": "Hoja inigualable"
+ },
+ {
+  "en": "Infinity Katana",
+  "max": 49,
+  "tr": "Katana del Infinito"
+ },
+ {
+  "en": "Shadow Tanto",
+  "max": 49,
+  "tr": "Tanto de Sombra"
+ },
+ {
+  "en": "Ancient Katana",
+  "max": 49,
+  "tr": "Katana antigua"
+ },
+ {
+  "en": "Honored Edge",
+  "max": 49,
+  "tr": "Filo honorable"
+ },
+ {
+  "en": "Furious Edge",
+  "max": 49,
+  "tr": "Filo furioso"
+ },
+ {
+  "en": "Celestial Katana",
+  "max": 49,
+  "tr": "Katana celestial"
+ },
+ {
+  "en": "Fortuitous Edge",
+  "max": 49,
+  "tr": "Filo fortuito"
+ },
+ {
+  "en": "Transcendent Tanto",
+  "max": 49,
+  "tr": "Tanto trascendente"
+ },
+ {
+  "en": "Glorious Edge",
+  "max": 49,
+  "tr": "Filo glorioso"
+ },
+ {
+  "en": "Accurate Edge",
+  "max": 49,
+  "tr": "Filo preciso"
+ },
+ {
+  "en": "Dusk Edge",
+  "max": 49,
+  "tr": "Filo del Ocaso"
+ },
+ {
+  "en": "Luminous Katana",
+  "max": 49,
+  "tr": "Katana luminosa"
+ },
+ {
+  "en": "Construct Tanto",
+  "max": 49,
+  "tr": "Tanto de Constructo"
+ },
+ {
+  "en": "Dimensional Katana",
+  "max": 49,
+  "tr": "Katana dimensional"
+ },
+ {
+  "en": "Master Blade",
+  "max": 49,
+  "tr": "Hoja de Maestro"
+ },
+ {
+  "en": "Artisan Katana",
+  "max": 49,
+  "tr": "Katana de Artesano"
+ },
+ {
+  "en": "Truth Edge",
+  "max": 49,
+  "tr": "Filo de la Verdad"
+ },
+ {
+  "en": "Guardian Tanto",
+  "max": 49,
+  "tr": "Tanto de Guardián"
+ },
+ {
+  "en": "Hero Blade",
+  "max": 49,
+  "tr": "Hoja de Héroe"
+ },
+ {
+  "en": "Officer Katana",
+  "max": 49,
+  "tr": "Katana de Oficial"
+ },
+ {
+  "en": "Blessed Edge",
+  "max": 49,
+  "tr": "Filo bendito"
+ },
+ {
+  "en": "Saurabi Blade",
+  "max": 49,
+  "tr": "Hoja de Saurabi"
+ },
+ {
+  "en": "Challenger Edge",
+  "max": 49,
+  "tr": "Filo de Retador"
+ },
+ {
+  "en": "Victorious Katana",
+  "max": 49,
+  "tr": "Katana victoriosa"
+ },
+ {
+  "en": "Acrobatic Edge",
+  "max": 49,
+  "tr": "Filo acrobático"
+ },
+ {
+  "en": "Conviction Tanto",
+  "max": 49,
+  "tr": "Tanto de Convicción"
+ },
+ {
+  "en": "Gladiator Saber",
+  "max": 49,
+  "tr": "Sable de Gladiador"
+ },
+ {
+  "en": "Emperor Katana",
+  "max": 49,
+  "tr": "Katana de Emperador"
+ },
+ {
+  "en": "Conqueror Saber",
+  "max": 49,
+  "tr": "Sable de Conquistador"
+ },
+ {
+  "en": "Sealed Heavy Gun",
+  "max": 49,
+  "tr": "Cañón pesado sellado"
+ },
+ {
+  "en": "Lifeless Iron Rifle",
+  "max": 49,
+  "tr": "Rifle de hierro sin vida"
+ },
+ {
+  "en": "Rebirth Heavy Gun",
+  "max": 49,
+  "tr": "Cañón pesado del Renacer"
+ },
+ {
+  "en": "Resistance Rifle",
+  "max": 49,
+  "tr": "Rifle de la Resistencia"
+ },
+ {
+  "en": "Templar Buster",
+  "max": 49,
+  "tr": "Destructor templario"
+ },
+ {
+  "en": "Ravenous Blaster",
+  "max": 49,
+  "tr": "Bláster voraz"
+ },
+ {
+  "en": "Destiny Buster",
+  "max": 49,
+  "tr": "Destructor del Destino"
+ },
+ {
+  "en": "Expedition Rifle",
+  "max": 49,
+  "tr": "Rifle de Expedición"
+ },
+ {
+  "en": "Head Chief Buster",
+  "max": 49,
+  "tr": "Destructor de Gran jefe"
+ },
+ {
+  "en": "Soul Buster",
+  "max": 49,
+  "tr": "Destructor del Alma"
+ },
+ {
+  "en": "Photon Cannon",
+  "max": 49,
+  "tr": "Cañón de fotones"
+ },
+ {
+  "en": "Blaze Buster",
+  "max": 49,
+  "tr": "Destructor de Llamas"
+ },
+ {
+  "en": "Infinity Buster",
+  "max": 49,
+  "tr": "Destructor del Infinito"
+ },
+ {
+  "en": "Lively Buster",
+  "max": 49,
+  "tr": "Destructor vivaz"
+ },
+ {
+  "en": "Conceptual Heavy Gun",
+  "max": 49,
+  "tr": "Cañón pesado conceptual"
+ },
+ {
+  "en": "Honored Metal Blaster",
+  "max": 49,
+  "tr": "Bláster de metal honorable"
+ },
+ {
+  "en": "Swift Buster",
+  "max": 49,
+  "tr": "Destructor veloz"
+ },
+ {
+  "en": "Heavenly Buster",
+  "max": 49,
+  "tr": "Destructor celestial"
+ },
+ {
+  "en": "Devilish Metal Gun",
+  "max": 49,
+  "tr": "Arma de metal diabólica"
+ },
+ {
+  "en": "Transcendent Buster",
+  "max": 49,
+  "tr": "Destructor trascendente"
+ },
+ {
+  "en": "Glorious Blaster",
+  "max": 49,
+  "tr": "Bláster glorioso"
+ },
+ {
+  "en": "Destruction Buster",
+  "max": 49,
+  "tr": "Destructor de la Destrucción"
+ },
+ {
+  "en": "Dusk Buster",
+  "max": 49,
+  "tr": "Destructor del Ocaso"
+ },
+ {
+  "en": "Luminous Buster",
+  "max": 49,
+  "tr": "Destructor luminoso"
+ },
+ {
+  "en": "Construct Cannon",
+  "max": 49,
+  "tr": "Cañón de Constructo"
+ },
+ {
+  "en": "Dimensional Rifle",
+  "max": 49,
+  "tr": "Rifle dimensional"
+ },
+ {
+  "en": "Master Buster",
+  "max": 49,
+  "tr": "Destructor de Maestro"
+ },
+ {
+  "en": "Artisan Buster",
+  "max": 49,
+  "tr": "Destructor de Artesano"
+ },
+ {
+  "en": "Truth Heavy Gun",
+  "max": 49,
+  "tr": "Cañón pesado de la Verdad"
+ },
+ {
+  "en": "Guardian Steel Gun",
+  "max": 49,
+  "tr": "Arma de acero de Guardián"
+ },
+ {
+  "en": "Hero Buster",
+  "max": 49,
+  "tr": "Destructor de Héroe"
+ },
+ {
+  "en": "Officer Buster",
+  "max": 49,
+  "tr": "Destructor de Oficial"
+ },
+ {
+  "en": "Winchester",
+  "max": 49,
+  "tr": "Winchester"
+ },
+ {
+  "en": "Saurabi Blaster",
+  "max": 49,
+  "tr": "Bláster de Saurabi"
+ },
+ {
+  "en": "Challenger Buster",
+  "max": 49,
+  "tr": "Destructor de Retador"
+ },
+ {
+  "en": "Victorious Steel Gun",
+  "max": 49,
+  "tr": "Arma de acero victoriosa"
+ },
+ {
+  "en": "Raging Buster",
+  "max": 49,
+  "tr": "Destructor colérico"
+ },
+ {
+  "en": "Conviction Rifle",
+  "max": 49,
+  "tr": "Rifle de Convicción"
+ },
+ {
+  "en": "Champion Blaster",
+  "max": 49,
+  "tr": "Bláster de Campeón"
+ },
+ {
+  "en": "Emperor Buster",
+  "max": 49,
+  "tr": "Destructor de Emperador"
+ },
+ {
+  "en": "Conqueror Buster",
+  "max": 49,
+  "tr": "Destructor de Conquistador"
+ },
+ {
+  "en": "Sealed Staff",
+  "max": 49,
+  "tr": "Bastón sellado"
+ },
+ {
+  "en": "Lifeless Totem",
+  "max": 49,
+  "tr": "Tótem sin vida"
+ },
+ {
+  "en": "Rebirth Totem",
+  "max": 49,
+  "tr": "Tótem del Renacer"
+ },
+ {
+  "en": "Resistance Totem",
+  "max": 49,
+  "tr": "Tótem de la Resistencia"
+ },
+ {
+  "en": "Blessed Totem",
+  "max": 49,
+  "tr": "Tótem bendito"
+ },
+ {
+  "en": "Ravenous Staff",
+  "max": 49,
+  "tr": "Bastón voraz"
+ },
+ {
+  "en": "Destiny Totem",
+  "max": 49,
+  "tr": "Tótem del Destino"
+ },
+ {
+  "en": "Expedition Totem",
+  "max": 49,
+  "tr": "Tótem de Expedición"
+ },
+ {
+  "en": "Head Chief Rod",
+  "max": 49,
+  "tr": "Vara de Gran jefe"
+ },
+ {
+  "en": "Gryphon Staff",
+  "max": 49,
+  "tr": "Bastón de grifo"
+ },
+ {
+  "en": "Dragon Staff",
+  "max": 49,
+  "tr": "Bastón de dragón"
+ },
+ {
+  "en": "Dreadful Totem",
+  "max": 49,
+  "tr": "Tótem temible"
+ },
+ {
+  "en": "Infinity Staff",
+  "max": 49,
+  "tr": "Bastón del Infinito"
+ },
+ {
+  "en": "Soul Totem",
+  "max": 49,
+  "tr": "Tótem del Alma"
+ },
+ {
+  "en": "Sage Staff",
+  "max": 49,
+  "tr": "Bastón de Sabio"
+ },
+ {
+  "en": "Honored Staff",
+  "max": 49,
+  "tr": "Bastón honorable"
+ },
+ {
+  "en": "Imbued Staff",
+  "max": 49,
+  "tr": "Bastón imbuido"
+ },
+ {
+  "en": "Heavenly Staff",
+  "max": 49,
+  "tr": "Bastón celestial"
+ },
+ {
+  "en": "Devilish Totem",
+  "max": 49,
+  "tr": "Tótem diabólico"
+ },
+ {
+  "en": "Transcendent Staff",
+  "max": 49,
+  "tr": "Bastón trascendente"
+ },
+ {
+  "en": "Hero Scepter",
+  "max": 49,
+  "tr": "Cetro de Héroe"
+ },
+ {
+  "en": "Dawn Scepter",
+  "max": 49,
+  "tr": "Cetro del Alba"
+ },
+ {
+  "en": "Dusk Totem",
+  "max": 49,
+  "tr": "Tótem del Ocaso"
+ },
+ {
+  "en": "Luminous Staff",
+  "max": 49,
+  "tr": "Bastón luminoso"
+ },
+ {
+  "en": "Construct Totem",
+  "max": 49,
+  "tr": "Tótem de Constructo"
+ },
+ {
+  "en": "Dimensional Magic Rod",
+  "max": 49,
+  "tr": "Vara mágica dimensional"
+ },
+ {
+  "en": "Mark of the Master",
+  "max": 49,
+  "tr": "Marca del Maestro"
+ },
+ {
+  "en": "Artisan Totem",
+  "max": 49,
+  "tr": "Tótem de Artesano"
+ },
+ {
+  "en": "Truth Totem",
+  "max": 49,
+  "tr": "Tótem de la Verdad"
+ },
+ {
+  "en": "Guardian Staff",
+  "max": 49,
+  "tr": "Bastón de Guardián"
+ },
+ {
+  "en": "Hero Magic Rod",
+  "max": 49,
+  "tr": "Vara mágica de Héroe"
+ },
+ {
+  "en": "Officer Magic Rod",
+  "max": 49,
+  "tr": "Vara mágica de Oficial"
+ },
+ {
+  "en": "Morpice Totem",
+  "max": 49,
+  "tr": "Tótem de Morpice"
+ },
+ {
+  "en": "Saurabi Totem",
+  "max": 49,
+  "tr": "Tótem de Saurabi"
+ },
+ {
+  "en": "Challenger Staff",
+  "max": 49,
+  "tr": "Bastón de Retador"
+ },
+ {
+  "en": "Victorious Magic Rod",
+  "max": 49,
+  "tr": "Vara mágica victoriosa"
+ },
+ {
+  "en": "Druid Totem",
+  "max": 49,
+  "tr": "Tótem de Druida"
+ },
+ {
+  "en": "Conviction Totem",
+  "max": 49,
+  "tr": "Tótem de Convicción"
+ },
+ {
+  "en": "Harmonious Staff",
+  "max": 49,
+  "tr": "Bastón armonioso"
+ },
+ {
+  "en": "Emperor Totem",
+  "max": 49,
+  "tr": "Tótem de Emperador"
+ },
+ {
+  "en": "Meditation Staff",
+  "max": 49,
+  "tr": "Bastón de Meditación"
+ },
+ {
+  "en": "Sealed Helm",
+  "max": 49,
+  "tr": "Casco sellado"
+ },
+ {
+  "en": "Lifeless Helm",
+  "max": 49,
+  "tr": "Casco sin vida"
+ },
+ {
+  "en": "Rebirth Helm",
+  "max": 49,
+  "tr": "Casco del Renacer"
+ },
+ {
+  "en": "Rebel Helm",
+  "max": 49,
+  "tr": "Casco rebelde"
+ },
+ {
+  "en": "Knight Helm",
+  "max": 49,
+  "tr": "Casco de Caballero"
+ },
+ {
+  "en": "Ravenous Helm",
+  "max": 49,
+  "tr": "Casco voraz"
+ },
+ {
+  "en": "Destiny Helm",
+  "max": 49,
+  "tr": "Casco del Destino"
+ },
+ {
+  "en": "Expedition Helm",
+  "max": 49,
+  "tr": "Casco de Expedición"
+ },
+ {
+  "en": "Head Chief Helm",
+  "max": 49,
+  "tr": "Casco de Gran jefe"
+ },
+ {
+  "en": "Orihalcon Helm",
+  "max": 49,
+  "tr": "Casco de Oricalco"
+ },
+ {
+  "en": "Amatium Helm",
+  "max": 49,
+  "tr": "Casco de Amantium"
+ },
+ {
+  "en": "Despair Helm",
+  "max": 49,
+  "tr": "Casco de la Desesperación"
+ },
+ {
+  "en": "Infinity Helm",
+  "max": 49,
+  "tr": "Casco del Infinito"
+ },
+ {
+  "en": "Soul Helm",
+  "max": 49,
+  "tr": "Casco del Alma"
+ },
+ {
+  "en": "Ancient Helm",
+  "max": 49,
+  "tr": "Casco antiguo"
+ },
+ {
+  "en": "Honored Helm",
+  "max": 49,
+  "tr": "Casco honorable"
+ },
+ {
+  "en": "Paladin Helm",
+  "max": 49,
+  "tr": "Casco de Paladín"
+ },
+ {
+  "en": "Heavenly Helm",
+  "max": 49,
+  "tr": "Casco celestial"
+ },
+ {
+  "en": "Endurance Helm",
+  "max": 49,
+  "tr": "Casco de Vigor"
+ },
+ {
+  "en": "Transcendent Helm",
+  "max": 49,
+  "tr": "Casco trascendente"
+ },
+ {
+  "en": "Glorious Helm",
+  "max": 49,
+  "tr": "Casco glorioso"
+ },
+ {
+  "en": "Dawn Helm",
+  "max": 49,
+  "tr": "Casco del Alba"
+ },
+ {
+  "en": "Dusk Plate Helm",
+  "max": 49,
+  "tr": "Casco de placas del Ocaso"
+ },
+ {
+  "en": "Luminous Helm",
+  "max": 49,
+  "tr": "Casco luminoso"
+ },
+ {
+  "en": "Construct Helm",
+  "max": 49,
+  "tr": "Casco de Constructo"
+ },
+ {
+  "en": "Dimensional Plate Helm",
+  "max": 49,
+  "tr": "Casco de placas dimensional"
+ },
+ {
+  "en": "Master Helm",
+  "max": 49,
+  "tr": "Casco de Maestro"
+ },
+ {
+  "en": "Artisan Helm",
+  "max": 49,
+  "tr": "Casco de Artesano"
+ },
+ {
+  "en": "Truth Helm",
+  "max": 49,
+  "tr": "Casco de la Verdad"
+ },
+ {
+  "en": "Guardian Helm",
+  "max": 49,
+  "tr": "Casco de Guardián"
+ },
+ {
+  "en": "Hero Plate Helm",
+  "max": 49,
+  "tr": "Casco de placas de Héroe"
+ },
+ {
+  "en": "Officer Plate Helm",
+  "max": 49,
+  "tr": "Casco de placas de Oficial"
+ },
+ {
+  "en": "Dupre Helm",
+  "max": 49,
+  "tr": "Casco de Dupre"
+ },
+ {
+  "en": "Saurabi Helm",
+  "max": 49,
+  "tr": "Casco de Saurabi"
+ },
+ {
+  "en": "Challenger Helm",
+  "max": 49,
+  "tr": "Casco de Retador"
+ },
+ {
+  "en": "Victorious Helm",
+  "max": 49,
+  "tr": "Casco victorioso"
+ },
+ {
+  "en": "Warrior Helm",
+  "max": 49,
+  "tr": "Casco de Guerrero"
+ },
+ {
+  "en": "Conviction Helm",
+  "max": 49,
+  "tr": "Casco de Convicción"
+ },
+ {
+  "en": "Champion Helm",
+  "max": 49,
+  "tr": "Casco de Campeón"
+ },
+ {
+  "en": "Emperor Helm",
+  "max": 49,
+  "tr": "Casco de Emperador"
+ },
+ {
+  "en": "Conqueror Helm",
+  "max": 49,
+  "tr": "Casco de Conquistador"
+ },
+ {
+  "en": "Sealed Hood",
+  "max": 49,
+  "tr": "Capucha sellada"
+ },
+ {
+  "en": "Lifeless Hood",
+  "max": 49,
+  "tr": "Capucha sin vida"
+ },
+ {
+  "en": "Rebirth Hood",
+  "max": 49,
+  "tr": "Capucha del Renacer"
+ },
+ {
+  "en": "Rebel Hood",
+  "max": 49,
+  "tr": "Capucha rebelde"
+ },
+ {
+  "en": "Protection Hood",
+  "max": 49,
+  "tr": "Capucha de Protección"
+ },
+ {
+  "en": "Ravenous Hood",
+  "max": 49,
+  "tr": "Capucha voraz"
+ },
+ {
+  "en": "Hood of Fate",
+  "max": 49,
+  "tr": "Capucha del Destino"
+ },
+ {
+  "en": "Deadly Hood",
+  "max": 49,
+  "tr": "Capucha mortal"
+ },
+ {
+  "en": "Head Chief Hood",
+  "max": 49,
+  "tr": "Capucha de Gran jefe"
+ },
+ {
+  "en": "Burning Hood",
+  "max": 49,
+  "tr": "Capucha ardiente"
+ },
+ {
+  "en": "Storm Hood",
+  "max": 49,
+  "tr": "Capucha de la Tormenta"
+ },
+ {
+  "en": "Warrior Hood",
+  "max": 49,
+  "tr": "Capucha de Guerrero"
+ },
+ {
+  "en": "Infinity Hood",
+  "max": 49,
+  "tr": "Capucha del Infinito"
+ },
+ {
+  "en": "Shadow Hood",
+  "max": 49,
+  "tr": "Capucha de Sombra"
+ },
+ {
+  "en": "Ancient Hood",
+  "max": 49,
+  "tr": "Capucha antigua"
+ },
+ {
+  "en": "Honored Hood",
+  "max": 49,
+  "tr": "Capucha honorable"
+ },
+ {
+  "en": "Furious Hood",
+  "max": 49,
+  "tr": "Capucha furiosa"
+ },
+ {
+  "en": "Heavenly Hood",
+  "max": 49,
+  "tr": "Capucha celestial"
+ },
+ {
+  "en": "Fortuitous Hood",
+  "max": 49,
+  "tr": "Capucha fortuita"
+ },
+ {
+  "en": "Transcendent Hood",
+  "max": 49,
+  "tr": "Capucha trascendente"
+ },
+ {
+  "en": "Glorious Hood",
+  "max": 49,
+  "tr": "Capucha gloriosa"
+ },
+ {
+  "en": "Spirit Hood",
+  "max": 49,
+  "tr": "Capucha del Espíritu"
+ },
+ {
+  "en": "Dusk Hood",
+  "max": 49,
+  "tr": "Capucha del Ocaso"
+ },
+ {
+  "en": "Luminous Hood",
+  "max": 49,
+  "tr": "Capucha luminosa"
+ },
+ {
+  "en": "Construct Hood",
+  "max": 49,
+  "tr": "Capucha de Constructo"
+ },
+ {
+  "en": "Dimensional Hood",
+  "max": 49,
+  "tr": "Capucha dimensional"
+ },
+ {
+  "en": "Master Hood",
+  "max": 49,
+  "tr": "Capucha de Maestro"
+ },
+ {
+  "en": "Artisan Hood",
+  "max": 49,
+  "tr": "Capucha de Artesano"
+ },
+ {
+  "en": "Truth Hood",
+  "max": 49,
+  "tr": "Capucha de la Verdad"
+ },
+ {
+  "en": "Guardian Hood",
+  "max": 49,
+  "tr": "Capucha de Guardián"
+ },
+ {
+  "en": "Hero Hood",
+  "max": 49,
+  "tr": "Capucha de Héroe"
+ },
+ {
+  "en": "Officer Hood",
+  "max": 49,
+  "tr": "Capucha de Oficial"
+ },
+ {
+  "en": "Blessed Hood",
+  "max": 49,
+  "tr": "Capucha bendita"
+ },
+ {
+  "en": "Saurabi Hood",
+  "max": 49,
+  "tr": "Capucha de Saurabi"
+ },
+ {
+  "en": "Challenger Hood",
+  "max": 49,
+  "tr": "Capucha de Retador"
+ },
+ {
+  "en": "Victorious Hood",
+  "max": 49,
+  "tr": "Capucha victoriosa"
+ },
+ {
+  "en": "Acrobatic Hood",
+  "max": 49,
+  "tr": "Capucha acrobática"
+ },
+ {
+  "en": "Conviction Hood",
+  "max": 49,
+  "tr": "Capucha de Convicción"
+ },
+ {
+  "en": "Gladiator Hood",
+  "max": 49,
+  "tr": "Capucha de Gladiador"
+ },
+ {
+  "en": "Emperor Hood",
+  "max": 49,
+  "tr": "Capucha de Emperador"
+ },
+ {
+  "en": "Conqueror Hood",
+  "max": 49,
+  "tr": "Capucha de Conquistador"
+ },
+ {
+  "en": "Sealed Scarf",
+  "max": 49,
+  "tr": "Bufanda sellada"
+ },
+ {
+  "en": "Lifeless Scarf",
+  "max": 49,
+  "tr": "Bufanda sin vida"
+ },
+ {
+  "en": "Rebirth Scarf",
+  "max": 49,
+  "tr": "Bufanda del Renacer"
+ },
+ {
+  "en": "Scarf of Resistance",
+  "max": 49,
+  "tr": "Bufanda de la Resistencia"
+ },
+ {
+  "en": "Templar Scarf",
+  "max": 49,
+  "tr": "Bufanda templaria"
+ },
+ {
+  "en": "Ravenous Scarf",
+  "max": 49,
+  "tr": "Bufanda voraz"
+ },
+ {
+  "en": "Destiny Scarf",
+  "max": 49,
+  "tr": "Bufanda del Destino"
+ },
+ {
+  "en": "Expedition Scarf",
+  "max": 49,
+  "tr": "Bufanda de Expedición"
+ },
+ {
+  "en": "Head Chief Scarf",
+  "max": 49,
+  "tr": "Bufanda de Gran jefe"
+ },
+ {
+  "en": "Scarf of Accuracy",
+  "max": 49,
+  "tr": "Bufanda de Precisión"
+ },
+ {
+  "en": "Scarf of Light",
+  "max": 49,
+  "tr": "Bufanda de Luz"
+ },
+ {
+  "en": "Blazing Scarf",
+  "max": 49,
+  "tr": "Bufanda llameante"
+ },
+ {
+  "en": "Infinity Scarf",
+  "max": 49,
+  "tr": "Bufanda del Infinito"
+ },
+ {
+  "en": "Lively Scarf",
+  "max": 49,
+  "tr": "Bufanda vivaz"
+ },
+ {
+  "en": "Origin Scarf",
+  "max": 49,
+  "tr": "Bufanda del Origen"
+ },
+ {
+  "en": "Honored Scarf",
+  "max": 49,
+  "tr": "Bufanda honorable"
+ },
+ {
+  "en": "Swift Scarf",
+  "max": 49,
+  "tr": "Bufanda veloz"
+ },
+ {
+  "en": "Heavenly Scarf",
+  "max": 49,
+  "tr": "Bufanda celestial"
+ },
+ {
+  "en": "Devilish Scarf",
+  "max": 49,
+  "tr": "Bufanda diabólica"
+ },
+ {
+  "en": "Transcendent Scarf",
+  "max": 49,
+  "tr": "Bufanda trascendente"
+ },
+ {
+  "en": "Glorious Scarf",
+  "max": 49,
+  "tr": "Bufanda gloriosa"
+ },
+ {
+  "en": "Destruction Scarf",
+  "max": 49,
+  "tr": "Bufanda de la Destrucción"
+ },
+ {
+  "en": "Dusk Scarf",
+  "max": 49,
+  "tr": "Bufanda del Ocaso"
+ },
+ {
+  "en": "Luminous Scarf",
+  "max": 49,
+  "tr": "Bufanda luminosa"
+ },
+ {
+  "en": "Construct Scarf",
+  "max": 49,
+  "tr": "Bufanda de Constructo"
+ },
+ {
+  "en": "Dimensional Scarf",
+  "max": 49,
+  "tr": "Bufanda dimensional"
+ },
+ {
+  "en": "Master Scarf",
+  "max": 49,
+  "tr": "Bufanda de Maestro"
+ },
+ {
+  "en": "Artisan Scarf",
+  "max": 49,
+  "tr": "Bufanda de Artesano"
+ },
+ {
+  "en": "Truth Scarf",
+  "max": 49,
+  "tr": "Bufanda de la Verdad"
+ },
+ {
+  "en": "Guardian Scarf",
+  "max": 49,
+  "tr": "Bufanda de Guardián"
+ },
+ {
+  "en": "Hero Scarf",
+  "max": 49,
+  "tr": "Bufanda de Héroe"
+ },
+ {
+  "en": "Officer Scarf",
+  "max": 49,
+  "tr": "Bufanda de Oficial"
+ },
+ {
+  "en": "Winchester Scarf",
+  "max": 49,
+  "tr": "Bufanda Winchester"
+ },
+ {
+  "en": "Saurabi Scarf",
+  "max": 49,
+  "tr": "Bufanda de Saurabi"
+ },
+ {
+  "en": "Challenger Scarf",
+  "max": 49,
+  "tr": "Bufanda de Retador"
+ },
+ {
+  "en": "Victorious Scarf",
+  "max": 49,
+  "tr": "Bufanda victoriosa"
+ },
+ {
+  "en": "Furious Scarf",
+  "max": 49,
+  "tr": "Bufanda furiosa"
+ },
+ {
+  "en": "Conviction Scarf",
+  "max": 49,
+  "tr": "Bufanda de Convicción"
+ },
+ {
+  "en": "Champion Scarf",
+  "max": 49,
+  "tr": "Bufanda de Campeón"
+ },
+ {
+  "en": "Emperor Scarf",
+  "max": 49,
+  "tr": "Bufanda de Emperador"
+ },
+ {
+  "en": "Conqueror Scarf",
+  "max": 49,
+  "tr": "Bufanda de Conquistador"
+ },
+ {
+  "en": "Sealed Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso sellado"
+ },
+ {
+  "en": "Lifeless Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso sin vida"
+ },
+ {
+  "en": "Rebirth Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso del Renacer"
+ },
+ {
+  "en": "Resistance Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de la Resistencia"
+ },
+ {
+  "en": "Blessed Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso bendito"
+ },
+ {
+  "en": "Ravenous Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso voraz"
+ },
+ {
+  "en": "Destiny Leather Helm",
+  "max": 49,
+  "tr": "Casco de cuero del Destino"
+ },
+ {
+  "en": "Explorer's Leather Helm",
+  "max": 49,
+  "tr": "Casco de cuero de Explorador"
+ },
+ {
+  "en": "Head Chief Leather Helm",
+  "max": 49,
+  "tr": "Casco de cuero de Gran jefe"
+ },
+ {
+  "en": "Gryphon Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de grifo"
+ },
+ {
+  "en": "Dragon Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de dragón"
+ },
+ {
+  "en": "Dreadful Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso temible"
+ },
+ {
+  "en": "Infinity Adorned Helm",
+  "max": 49,
+  "tr": "Casco adornado del Infinito"
+ },
+ {
+  "en": "Soul Leather Helm",
+  "max": 49,
+  "tr": "Casco de cuero del Alma"
+ },
+ {
+  "en": "Witch Doctor Hat",
+  "max": 49,
+  "tr": "Sombrero de Chamán"
+ },
+ {
+  "en": "Honored Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso honorable"
+ },
+ {
+  "en": "Imbued Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso imbuido"
+ },
+ {
+  "en": "Heavenly Adorned Helm",
+  "max": 49,
+  "tr": "Casco adornado celestial"
+ },
+ {
+  "en": "Demon Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Demonio"
+ },
+ {
+  "en": "Transcendent Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico trascendente"
+ },
+ {
+  "en": "Hero Adorned Helm",
+  "max": 49,
+  "tr": "Casco adornado de Héroe"
+ },
+ {
+  "en": "Dawn Leather Helm",
+  "max": 49,
+  "tr": "Casco de cuero del Alba"
+ },
+ {
+  "en": "Dusk Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso del Ocaso"
+ },
+ {
+  "en": "Luminous Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso luminoso"
+ },
+ {
+  "en": "Construct Pointed Hat",
+  "max": 49,
+  "tr": "Sombrero puntiagudo de Constructo"
+ },
+ {
+  "en": "Dimensional Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico dimensional"
+ },
+ {
+  "en": "Master Mind Helm",
+  "max": 49,
+  "tr": "Casco de Mente maestra"
+ },
+ {
+  "en": "Artisan Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Artesano"
+ },
+ {
+  "en": "Observer Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Observador"
+ },
+ {
+  "en": "Guardian Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Guardián"
+ },
+ {
+  "en": "Hero Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico de Héroe"
+ },
+ {
+  "en": "Officer Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico de Oficial"
+ },
+ {
+  "en": "Morpice Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Morpice"
+ },
+ {
+  "en": "Saurabi Hat",
+  "max": 49,
+  "tr": "Sombrero de Saurabi"
+ },
+ {
+  "en": "Challenger Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Retador"
+ },
+ {
+  "en": "Victorious Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico victorioso"
+ },
+ {
+  "en": "Druid Helm",
+  "max": 49,
+  "tr": "Casco de Druida"
+ },
+ {
+  "en": "Conviction Bone Helm",
+  "max": 49,
+  "tr": "Casco de hueso de Convicción"
+ },
+ {
+  "en": "Harmonious Helm",
+  "max": 49,
+  "tr": "Casco armonioso"
+ },
+ {
+  "en": "Emperor Mystic Helm",
+  "max": 49,
+  "tr": "Casco místico de Emperador"
+ },
+ {
+  "en": "Meditation Helm",
+  "max": 49,
+  "tr": "Casco de Meditación"
+ },
+ {
+  "en": "Sealed Chain Armor",
+  "max": 49,
+  "tr": "Cota de malla sellada"
+ },
+ {
+  "en": "Lifeless Chain Armor",
+  "max": 49,
+  "tr": "Cota de malla sin vida"
+ },
+ {
+  "en": "Rebirth Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas del Renacer"
+ },
+ {
+  "en": "Rebel Chain Armor",
+  "max": 49,
+  "tr": "Cota de malla rebelde"
+ },
+ {
+  "en": "Templar Armor",
+  "max": 49,
+  "tr": "Armadura templaria"
+ },
+ {
+  "en": "Ravenous Chain Armor",
+  "max": 49,
+  "tr": "Cota de malla voraz"
+ },
+ {
+  "en": "Destiny Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas del Destino"
+ },
+ {
+  "en": "Explorer's Chain Armor",
+  "max": 49,
+  "tr": "Cota de malla de Explorador"
+ },
+ {
+  "en": "Head Chief Armor",
+  "max": 49,
+  "tr": "Armadura de Gran jefe"
+ },
+ {
+  "en": "Orihalcon Armor",
+  "max": 49,
+  "tr": "Armadura de Oricalco"
+ },
+ {
+  "en": "Amantium Armor",
+  "max": 49,
+  "tr": "Armadura de Amantium"
+ },
+ {
+  "en": "Armor of Despair",
+  "max": 49,
+  "tr": "Armadura de la Desesperación"
+ },
+ {
+  "en": "Infinity Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas del Infinito"
+ },
+ {
+  "en": "Soul Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas del Alma"
+ },
+ {
+  "en": "Ancient Armor",
+  "max": 49,
+  "tr": "Armadura antigua"
+ },
+ {
+  "en": "Honored Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas honorable"
+ },
+ {
+  "en": "Knight Templar Armor",
+  "max": 49,
+  "tr": "Armadura de Caballero templario"
+ },
+ {
+  "en": "Heavenly Armor",
+  "max": 49,
+  "tr": "Armadura celestial"
+ },
+ {
+  "en": "Fortuitous Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas fortuita"
+ },
+ {
+  "en": "Transcendent Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas trascendente"
+ },
+ {
+  "en": "Glorious Armor",
+  "max": 49,
+  "tr": "Armadura gloriosa"
+ },
+ {
+  "en": "Dawn Armor",
+  "max": 49,
+  "tr": "Armadura del Alba"
+ },
+ {
+  "en": "Dusk Armor",
+  "max": 49,
+  "tr": "Armadura del Ocaso"
+ },
+ {
+  "en": "Luminous Armor",
+  "max": 49,
+  "tr": "Armadura luminosa"
+ },
+ {
+  "en": "Construct Armor",
+  "max": 49,
+  "tr": "Armadura de Constructo"
+ },
+ {
+  "en": "Dimensional Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas dimensional"
+ },
+ {
+  "en": "Master Armor",
+  "max": 49,
+  "tr": "Armadura de Maestro"
+ },
+ {
+  "en": "Artisan Armor",
+  "max": 49,
+  "tr": "Armadura de Artesano"
+ },
+ {
+  "en": "Truth Armor",
+  "max": 49,
+  "tr": "Armadura de la Verdad"
+ },
+ {
+  "en": "Guardian Armor",
+  "max": 49,
+  "tr": "Armadura de Guardián"
+ },
+ {
+  "en": "Hero Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas de Héroe"
+ },
+ {
+  "en": "Officer Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas de Oficial"
+ },
+ {
+  "en": "Dupre Armor",
+  "max": 49,
+  "tr": "Armadura de Dupre"
+ },
+ {
+  "en": "Saurabi Armor",
+  "max": 49,
+  "tr": "Armadura de Saurabi"
+ },
+ {
+  "en": "Challenger Plate Armor",
+  "max": 49,
+  "tr": "Armadura de placas de Retador"
+ },
+ {
+  "en": "Victorious Armor",
+  "max": 49,
+  "tr": "Armadura victoriosa"
+ },
+ {
+  "en": "Warrior Armor",
+  "max": 49,
+  "tr": "Armadura de Guerrero"
+ },
+ {
+  "en": "Conviction Armor",
+  "max": 49,
+  "tr": "Armadura de Convicción"
+ },
+ {
+  "en": "Champion Armor",
+  "max": 49,
+  "tr": "Armadura de Campeón"
+ },
+ {
+  "en": "Emperor Armor",
+  "max": 49,
+  "tr": "Armadura de Emperador"
+ },
+ {
+  "en": "Conqueror Armor",
+  "max": 49,
+  "tr": "Armadura de Conquistador"
+ },
+ {
+  "en": "Sealed Vest",
+  "max": 49,
+  "tr": "Chaleco sellado"
+ },
+ {
+  "en": "Lifeless Vest",
+  "max": 49,
+  "tr": "Chaleco sin vida"
+ },
+ {
+  "en": "Rebirth Vest",
+  "max": 49,
+  "tr": "Chaleco del Renacer"
+ },
+ {
+  "en": "Vest of Resistance",
+  "max": 49,
+  "tr": "Chaleco de la Resistencia"
+ },
+ {
+  "en": "Protection Vest",
+  "max": 49,
+  "tr": "Chaleco de Protección"
+ },
+ {
+  "en": "Ravenous Vest",
+  "max": 49,
+  "tr": "Chaleco voraz"
+ },
+ {
+  "en": "Vest of Destiny",
+  "max": 49,
+  "tr": "Chaleco del Destino"
+ },
+ {
+  "en": "Deadly Vest",
+  "max": 49,
+  "tr": "Chaleco mortal"
+ },
+ {
+  "en": "Head Chief Vest",
+  "max": 49,
+  "tr": "Chaleco de Gran jefe"
+ },
+ {
+  "en": "Blazing Vest",
+  "max": 49,
+  "tr": "Chaleco llameante"
+ },
+ {
+  "en": "Storm Vest",
+  "max": 49,
+  "tr": "Chaleco de la Tormenta"
+ },
+ {
+  "en": "Unmatched Vest",
+  "max": 49,
+  "tr": "Chaleco inigualable"
+ },
+ {
+  "en": "Infinity Vest",
+  "max": 49,
+  "tr": "Chaleco del Infinito"
+ },
+ {
+  "en": "Shadow Vest",
+  "max": 49,
+  "tr": "Chaleco de Sombra"
+ },
+ {
+  "en": "Ancient Vest",
+  "max": 49,
+  "tr": "Chaleco antiguo"
+ },
+ {
+  "en": "Honored Vest",
+  "max": 49,
+  "tr": "Chaleco honorable"
+ },
+ {
+  "en": "Furious Vest",
+  "max": 49,
+  "tr": "Chaleco furioso"
+ },
+ {
+  "en": "Celestial Vest",
+  "max": 49,
+  "tr": "Chaleco celestial"
+ },
+ {
+  "en": "Fortuitous Vest",
+  "max": 49,
+  "tr": "Chaleco fortuito"
+ },
+ {
+  "en": "Transcendent Vest",
+  "max": 49,
+  "tr": "Chaleco trascendente"
+ },
+ {
+  "en": "Glorious Vest",
+  "max": 49,
+  "tr": "Chaleco glorioso"
+ },
+ {
+  "en": "Accurate Vest",
+  "max": 49,
+  "tr": "Chaleco preciso"
+ },
+ {
+  "en": "Dusk Vest",
+  "max": 49,
+  "tr": "Chaleco del Ocaso"
+ },
+ {
+  "en": "Luminous Vest",
+  "max": 49,
+  "tr": "Chaleco luminoso"
+ },
+ {
+  "en": "Construct Vest",
+  "max": 49,
+  "tr": "Chaleco de Constructo"
+ },
+ {
+  "en": "Dimensional Vest",
+  "max": 49,
+  "tr": "Chaleco dimensional"
+ },
+ {
+  "en": "Master Vest",
+  "max": 49,
+  "tr": "Chaleco de Maestro"
+ },
+ {
+  "en": "Artisan Vest",
+  "max": 49,
+  "tr": "Chaleco de Artesano"
+ },
+ {
+  "en": "Truth Vest",
+  "max": 49,
+  "tr": "Chaleco de la Verdad"
+ },
+ {
+  "en": "Guardian Vest",
+  "max": 49,
+  "tr": "Chaleco de Guardián"
+ },
+ {
+  "en": "Hero Vest",
+  "max": 49,
+  "tr": "Chaleco de Héroe"
+ },
+ {
+  "en": "Officer Vest",
+  "max": 49,
+  "tr": "Chaleco de Oficial"
+ },
+ {
+  "en": "Blessed Vest",
+  "max": 49,
+  "tr": "Chaleco bendito"
+ },
+ {
+  "en": "Saurabi Vest",
+  "max": 49,
+  "tr": "Chaleco de Saurabi"
+ },
+ {
+  "en": "Challenger Vest",
+  "max": 49,
+  "tr": "Chaleco de Retador"
+ },
+ {
+  "en": "Victorious Vest",
+  "max": 49,
+  "tr": "Chaleco victorioso"
+ },
+ {
+  "en": "Acrobatic Vest",
+  "max": 49,
+  "tr": "Chaleco acrobático"
+ },
+ {
+  "en": "Blood Vest",
+  "max": 49,
+  "tr": "Chaleco de Sangre"
+ },
+ {
+  "en": "Gladiator Vest",
+  "max": 49,
+  "tr": "Chaleco de Gladiador"
+ },
+ {
+  "en": "Emperor Vest",
+  "max": 49,
+  "tr": "Chaleco de Emperador"
+ },
+ {
+  "en": "Conqueror Vest",
+  "max": 49,
+  "tr": "Chaleco de Conquistador"
+ },
+ {
+  "en": "Sealed Coat",
+  "max": 49,
+  "tr": "Abrigo sellado"
+ },
+ {
+  "en": "Lifeless Coat",
+  "max": 49,
+  "tr": "Abrigo sin vida"
+ },
+ {
+  "en": "Rebirth Coat",
+  "max": 49,
+  "tr": "Abrigo del Renacer"
+ },
+ {
+  "en": "Coat of Resistance",
+  "max": 49,
+  "tr": "Abrigo de la Resistencia"
+ },
+ {
+  "en": "Templar Coat",
+  "max": 49,
+  "tr": "Abrigo templario"
+ },
+ {
+  "en": "Ravenous Coat",
+  "max": 49,
+  "tr": "Abrigo voraz"
+ },
+ {
+  "en": "Destiny Coat",
+  "max": 49,
+  "tr": "Abrigo del Destino"
+ },
+ {
+  "en": "Expedition Coat",
+  "max": 49,
+  "tr": "Abrigo de Expedición"
+ },
+ {
+  "en": "Head Chief Coat",
+  "max": 49,
+  "tr": "Abrigo de Gran jefe"
+ },
+ {
+  "en": "Coat of Accuracy",
+  "max": 49,
+  "tr": "Abrigo de Precisión"
+ },
+ {
+  "en": "Coat of Light",
+  "max": 49,
+  "tr": "Abrigo de Luz"
+ },
+ {
+  "en": "Blazing Coat",
+  "max": 49,
+  "tr": "Abrigo llameante"
+ },
+ {
+  "en": "Infinity Coat",
+  "max": 49,
+  "tr": "Abrigo del Infinito"
+ },
+ {
+  "en": "Soul Coat",
+  "max": 49,
+  "tr": "Abrigo del Alma"
+ },
+ {
+  "en": "Origin Coat",
+  "max": 49,
+  "tr": "Abrigo del Origen"
+ },
+ {
+  "en": "Honored Coat",
+  "max": 49,
+  "tr": "Abrigo honorable"
+ },
+ {
+  "en": "Swift Coat",
+  "max": 49,
+  "tr": "Abrigo veloz"
+ },
+ {
+  "en": "Heavenly Coat",
+  "max": 49,
+  "tr": "Abrigo celestial"
+ },
+ {
+  "en": "Devilish Coat",
+  "max": 49,
+  "tr": "Abrigo diabólico"
+ },
+ {
+  "en": "Transcendent Coat",
+  "max": 49,
+  "tr": "Abrigo trascendente"
+ },
+ {
+  "en": "Glorious Coat",
+  "max": 49,
+  "tr": "Abrigo glorioso"
+ },
+ {
+  "en": "Coat of Destruction",
+  "max": 49,
+  "tr": "Abrigo de la Destrucción"
+ },
+ {
+  "en": "Dusk Coat",
+  "max": 49,
+  "tr": "Abrigo del Ocaso"
+ },
+ {
+  "en": "Luminous Coat",
+  "max": 49,
+  "tr": "Abrigo luminoso"
+ },
+ {
+  "en": "Construct Coat",
+  "max": 49,
+  "tr": "Abrigo de Constructo"
+ },
+ {
+  "en": "Dimensional Coat",
+  "max": 49,
+  "tr": "Abrigo dimensional"
+ },
+ {
+  "en": "Master Coat",
+  "max": 49,
+  "tr": "Abrigo de Maestro"
+ },
+ {
+  "en": "Artisan Coat",
+  "max": 49,
+  "tr": "Abrigo de Artesano"
+ },
+ {
+  "en": "Truth Coat",
+  "max": 49,
+  "tr": "Abrigo de la Verdad"
+ },
+ {
+  "en": "Guardian Coat",
+  "max": 49,
+  "tr": "Abrigo de Guardián"
+ },
+ {
+  "en": "Hero Coat",
+  "max": 49,
+  "tr": "Abrigo de Héroe"
+ },
+ {
+  "en": "Officer Coat",
+  "max": 49,
+  "tr": "Abrigo de Oficial"
+ },
+ {
+  "en": "Winchester Coat",
+  "max": 49,
+  "tr": "Abrigo Winchester"
+ },
+ {
+  "en": "Saurabi Coat",
+  "max": 49,
+  "tr": "Abrigo de Saurabi"
+ },
+ {
+  "en": "Challenger Coat",
+  "max": 49,
+  "tr": "Abrigo de Retador"
+ },
+ {
+  "en": "Victorious Coat",
+  "max": 49,
+  "tr": "Abrigo victorioso"
+ },
+ {
+  "en": "Furious Coat",
+  "max": 49,
+  "tr": "Abrigo furioso"
+ },
+ {
+  "en": "Conviction Coat",
+  "max": 49,
+  "tr": "Abrigo de Convicción"
+ },
+ {
+  "en": "Champion Coat",
+  "max": 49,
+  "tr": "Abrigo de Campeón"
+ },
+ {
+  "en": "Emperor Coat",
+  "max": 49,
+  "tr": "Abrigo de Emperador"
+ },
+ {
+  "en": "Conqueror Coat",
+  "max": 49,
+  "tr": "Abrigo de Conquistador"
+ },
+ {
+  "en": "Sealed Robe",
+  "max": 49,
+  "tr": "Túnica sellada"
+ },
+ {
+  "en": "Lifeless Robe",
+  "max": 49,
+  "tr": "Túnica sin vida"
+ },
+ {
+  "en": "Rebirth Robe",
+  "max": 49,
+  "tr": "Túnica del Renacer"
+ },
+ {
+  "en": "Robe of Resistance",
+  "max": 49,
+  "tr": "Túnica de la Resistencia"
+ },
+ {
+  "en": "Blessed Robe",
+  "max": 49,
+  "tr": "Túnica bendita"
+ },
+ {
+  "en": "Ravenous Robe",
+  "max": 49,
+  "tr": "Túnica voraz"
+ },
+ {
+  "en": "Destiny Robe",
+  "max": 49,
+  "tr": "Túnica del Destino"
+ },
+ {
+  "en": "Expedition Robe",
+  "max": 49,
+  "tr": "Túnica de Expedición"
+ },
+ {
+  "en": "Head Chief Robe",
+  "max": 49,
+  "tr": "Túnica de Gran jefe"
+ },
+ {
+  "en": "Gryphon Feather Robe",
+  "max": 49,
+  "tr": "Túnica de plumas de grifo"
+ },
+ {
+  "en": "Dragon Leather Robe",
+  "max": 49,
+  "tr": "Túnica de cuero de dragón"
+ },
+ {
+  "en": "Dreadful Robe",
+  "max": 49,
+  "tr": "Túnica temible"
+ },
+ {
+  "en": "Infinity Robe",
+  "max": 49,
+  "tr": "Túnica del Infinito"
+ },
+ {
+  "en": "Soul Robe",
+  "max": 49,
+  "tr": "Túnica del Alma"
+ },
+ {
+  "en": "Witch Doctor Robe",
+  "max": 49,
+  "tr": "Túnica de Chamán"
+ },
+ {
+  "en": "Honored Robe",
+  "max": 49,
+  "tr": "Túnica honorable"
+ },
+ {
+  "en": "Imbued Robe",
+  "max": 49,
+  "tr": "Túnica imbuida"
+ },
+ {
+  "en": "Heavenly Robe",
+  "max": 49,
+  "tr": "Túnica celestial"
+ },
+ {
+  "en": "Devilish Robe",
+  "max": 49,
+  "tr": "Túnica diabólica"
+ },
+ {
+  "en": "Transcendent Robe",
+  "max": 49,
+  "tr": "Túnica trascendente"
+ },
+ {
+  "en": "Hero Robe",
+  "max": 49,
+  "tr": "Túnica de Héroe"
+ },
+ {
+  "en": "Dawn Robe",
+  "max": 49,
+  "tr": "Túnica del Alba"
+ },
+ {
+  "en": "Dusk Robe",
+  "max": 49,
+  "tr": "Túnica del Ocaso"
+ },
+ {
+  "en": "Luminous Robe",
+  "max": 49,
+  "tr": "Túnica luminosa"
+ },
+ {
+  "en": "Construct Robe",
+  "max": 49,
+  "tr": "Túnica de Constructo"
+ },
+ {
+  "en": "Dimensional Robe",
+  "max": 49,
+  "tr": "Túnica dimensional"
+ },
+ {
+  "en": "Master Robe",
+  "max": 49,
+  "tr": "Túnica de Maestro"
+ },
+ {
+  "en": "Artisan Robe",
+  "max": 49,
+  "tr": "Túnica de Artesano"
+ },
+ {
+  "en": "Truth Robe",
+  "max": 49,
+  "tr": "Túnica de la Verdad"
+ },
+ {
+  "en": "Guardian Robe",
+  "max": 49,
+  "tr": "Túnica de Guardián"
+ },
+ {
+  "en": "Heroic Robe",
+  "max": 49,
+  "tr": "Túnica heroica"
+ },
+ {
+  "en": "Officer Robe",
+  "max": 49,
+  "tr": "Túnica de Oficial"
+ },
+ {
+  "en": "Morpice Robe",
+  "max": 49,
+  "tr": "Túnica de Morpice"
+ },
+ {
+  "en": "Saurabi Robe",
+  "max": 49,
+  "tr": "Túnica de Saurabi"
+ },
+ {
+  "en": "Challenger Robe",
+  "max": 49,
+  "tr": "Túnica de Retador"
+ },
+ {
+  "en": "Victorious Robe",
+  "max": 49,
+  "tr": "Túnica victoriosa"
+ },
+ {
+  "en": "Druid Robe",
+  "max": 49,
+  "tr": "Túnica de Druida"
+ },
+ {
+  "en": "Conviction Robe",
+  "max": 49,
+  "tr": "Túnica de Convicción"
+ },
+ {
+  "en": "Harmonious Robe",
+  "max": 49,
+  "tr": "Túnica armoniosa"
+ },
+ {
+  "en": "Emperor Robe",
+  "max": 49,
+  "tr": "Túnica de Emperador"
+ },
+ {
+  "en": "Meditation Robe",
+  "max": 49,
+  "tr": "Túnica de Meditación"
+ },
+ {
+  "en": "Lifeless Gauntlet",
+  "max": 49,
+  "tr": "Guantelete sin vida"
+ },
+ {
+  "en": "Rebirth Gauntlet",
+  "max": 49,
+  "tr": "Guantelete del Renacer"
+ },
+ {
+  "en": "Gauntlet of Resistance",
+  "max": 49,
+  "tr": "Guantelete de la Resistencia"
+ },
+ {
+  "en": "Templar Gauntlet",
+  "max": 49,
+  "tr": "Guantelete templario"
+ },
+ {
+  "en": "Ravenous Gauntlet",
+  "max": 49,
+  "tr": "Guantelete voraz"
+ },
+ {
+  "en": "Destiny Gauntlet",
+  "max": 49,
+  "tr": "Guantelete del Destino"
+ },
+ {
+  "en": "Expedition Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Expedición"
+ },
+ {
+  "en": "Captain's Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Capitán"
+ },
+ {
+  "en": "Orihalcon Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Oricalco"
+ },
+ {
+  "en": "Amantium Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Amantium"
+ },
+ {
+  "en": "Gauntlet of Despair",
+  "max": 49,
+  "tr": "Guantelete de la Desesperación"
+ },
+ {
+  "en": "Infinity Gauntlet",
+  "max": 49,
+  "tr": "Guantelete del Infinito"
+ },
+ {
+  "en": "Soul Gauntlet",
+  "max": 49,
+  "tr": "Guantelete del Alma"
+ },
+ {
+  "en": "Ancient Gauntlet",
+  "max": 49,
+  "tr": "Guantelete antiguo"
+ },
+ {
+  "en": "Honored Gauntlet",
+  "max": 49,
+  "tr": "Guantelete honorable"
+ },
+ {
+  "en": "Paladin Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Paladín"
+ },
+ {
+  "en": "Heavenly Gauntlet",
+  "max": 49,
+  "tr": "Guantelete celestial"
+ },
+ {
+  "en": "Fortuitous Gauntlet",
+  "max": 49,
+  "tr": "Guantelete fortuito"
+ },
+ {
+  "en": "Transcendent Gauntlet",
+  "max": 49,
+  "tr": "Guantelete trascendente"
+ },
+ {
+  "en": "Construct Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Constructo"
+ },
+ {
+  "en": "Dimensional Gauntlet",
+  "max": 49,
+  "tr": "Guantelete dimensional"
+ },
+ {
+  "en": "Master Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Maestro"
+ },
+ {
+  "en": "Truth Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de la Verdad"
+ },
+ {
+  "en": "Hero Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Héroe"
+ },
+ {
+  "en": "Dupre Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Dupre"
+ },
+ {
+  "en": "Challenger Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Retador"
+ },
+ {
+  "en": "Warrior Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Guerrero"
+ },
+ {
+  "en": "Champion Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Campeón"
+ },
+ {
+  "en": "Conqueror Gauntlet",
+  "max": 49,
+  "tr": "Guantelete de Conquistador"
+ },
+ {
+  "en": "Lifeless Cuffs",
+  "max": 49,
+  "tr": "Brazales sin vida"
+ },
+ {
+  "en": "Rebirth Cuffs",
+  "max": 49,
+  "tr": "Brazales del Renacer"
+ },
+ {
+  "en": "Cuffs of Resistance",
+  "max": 49,
+  "tr": "Brazales de la Resistencia"
+ },
+ {
+  "en": "Protection Cuffs",
+  "max": 49,
+  "tr": "Brazales de Protección"
+ },
+ {
+  "en": "Ravenous Cuffs",
+  "max": 49,
+  "tr": "Brazales voraces"
+ },
+ {
+  "en": "Destiny Cuffs",
+  "max": 49,
+  "tr": "Brazales del Destino"
+ },
+ {
+  "en": "Deadly Cuffs",
+  "max": 49,
+  "tr": "Brazales mortales"
+ },
+ {
+  "en": "Head Chief Cuffs",
+  "max": 49,
+  "tr": "Brazales de Gran jefe"
+ },
+ {
+  "en": "Burning Cuffs",
+  "max": 49,
+  "tr": "Brazales ardientes"
+ },
+ {
+  "en": "Storm Cuffs",
+  "max": 49,
+  "tr": "Brazales de la Tormenta"
+ },
+ {
+  "en": "Unmatched Cuffs",
+  "max": 49,
+  "tr": "Brazales inigualables"
+ },
+ {
+  "en": "Infinity Cuffs",
+  "max": 49,
+  "tr": "Brazales del Infinito"
+ },
+ {
+  "en": "Shadow Cuffs",
+  "max": 49,
+  "tr": "Brazales de Sombra"
+ },
+ {
+  "en": "Ancient Cuffs",
+  "max": 49,
+  "tr": "Brazales antiguos"
+ },
+ {
+  "en": "Cuffs of Light",
+  "max": 49,
+  "tr": "Brazales de Luz"
+ },
+ {
+  "en": "Furious Cuffs",
+  "max": 49,
+  "tr": "Brazales furiosos"
+ },
+ {
+  "en": "Celestial Cuffs",
+  "max": 49,
+  "tr": "Brazales celestiales"
+ },
+ {
+  "en": "Fortuitous Cuffs",
+  "max": 49,
+  "tr": "Brazales fortuitos"
+ },
+ {
+  "en": "Transcendent Cuffs",
+  "max": 49,
+  "tr": "Brazales trascendentes"
+ },
+ {
+  "en": "Construct Cuffs",
+  "max": 49,
+  "tr": "Brazales de Constructo"
+ },
+ {
+  "en": "Dimensional Cuffs",
+  "max": 49,
+  "tr": "Brazales dimensionales"
+ },
+ {
+  "en": "Master Cuffs",
+  "max": 49,
+  "tr": "Brazales de Maestro"
+ },
+ {
+  "en": "Truth Cuffs",
+  "max": 49,
+  "tr": "Brazales de la Verdad"
+ },
+ {
+  "en": "Heroic Cuffs",
+  "max": 49,
+  "tr": "Brazales heroicos"
+ },
+ {
+  "en": "Hanzo Cuffs",
+  "max": 49,
+  "tr": "Brazales de Hanzo"
+ },
+ {
+  "en": "Challenger Cuffs",
+  "max": 49,
+  "tr": "Brazales de Retador"
+ },
+ {
+  "en": "Acrobatic Cuffs",
+  "max": 49,
+  "tr": "Brazales acrobáticos"
+ },
+ {
+  "en": "Gladiator Cuffs",
+  "max": 49,
+  "tr": "Brazales de Gladiador"
+ },
+ {
+  "en": "Conqueror Cuffs",
+  "max": 49,
+  "tr": "Brazales de Conquistador"
+ },
+ {
+  "en": "Lifeless Gloves",
+  "max": 49,
+  "tr": "Guantes sin vida"
+ },
+ {
+  "en": "Rebirth Gloves",
+  "max": 49,
+  "tr": "Guantes del Renacer"
+ },
+ {
+  "en": "Gloves of Resistance",
+  "max": 49,
+  "tr": "Guantes de la Resistencia"
+ },
+ {
+  "en": "Templar Gloves",
+  "max": 49,
+  "tr": "Guantes templarios"
+ },
+ {
+  "en": "Ravenous Gloves",
+  "max": 49,
+  "tr": "Guantes voraces"
+ },
+ {
+  "en": "Destiny Gloves",
+  "max": 49,
+  "tr": "Guantes del Destino"
+ },
+ {
+  "en": "Expedition Gloves",
+  "max": 49,
+  "tr": "Guantes de Expedición"
+ },
+ {
+  "en": "Captain Gloves",
+  "max": 49,
+  "tr": "Guantes de Capitán"
+ },
+ {
+  "en": "Gloves of Accuracy",
+  "max": 49,
+  "tr": "Guantes de Precisión"
+ },
+ {
+  "en": "Gloves of Light",
+  "max": 49,
+  "tr": "Guantes de Luz"
+ },
+ {
+  "en": "Blazing Gloves",
+  "max": 49,
+  "tr": "Guantes llameantes"
+ },
+ {
+  "en": "Infinity Gloves",
+  "max": 49,
+  "tr": "Guantes del Infinito"
+ },
+ {
+  "en": "Soul Gloves",
+  "max": 49,
+  "tr": "Guantes del Alma"
+ },
+ {
+  "en": "Honored Gloves",
+  "max": 49,
+  "tr": "Guantes honorables"
+ },
+ {
+  "en": "Swift Gloves",
+  "max": 49,
+  "tr": "Guantes veloces"
+ },
+ {
+  "en": "Heavenly Gloves",
+  "max": 49,
+  "tr": "Guantes celestiales"
+ },
+ {
+  "en": "Devilish Gloves",
+  "max": 49,
+  "tr": "Guantes diabólicos"
+ },
+ {
+  "en": "Transcendent Gloves",
+  "max": 49,
+  "tr": "Guantes trascendentes"
+ },
+ {
+  "en": "Glorious Gloves",
+  "max": 49,
+  "tr": "Guantes gloriosos"
+ },
+ {
+  "en": "Construct Gloves",
+  "max": 49,
+  "tr": "Guantes de Constructo"
+ },
+ {
+  "en": "Dimensional Gloves",
+  "max": 49,
+  "tr": "Guantes dimensionales"
+ },
+ {
+  "en": "Master Gloves",
+  "max": 49,
+  "tr": "Guantes de Maestro"
+ },
+ {
+  "en": "Truth Gloves",
+  "max": 49,
+  "tr": "Guantes de la Verdad"
+ },
+ {
+  "en": "Hero Gloves",
+  "max": 49,
+  "tr": "Guantes de Héroe"
+ },
+ {
+  "en": "Winchester Gloves",
+  "max": 49,
+  "tr": "Guantes Winchester"
+ },
+ {
+  "en": "Challenger Gloves",
+  "max": 49,
+  "tr": "Guantes de Retador"
+ },
+ {
+  "en": "Furious Gloves",
+  "max": 49,
+  "tr": "Guantes furiosos"
+ },
+ {
+  "en": "Champion Gloves",
+  "max": 49,
+  "tr": "Guantes de Campeón"
+ },
+ {
+  "en": "Conqueror Gloves",
+  "max": 49,
+  "tr": "Guantes de Conquistador"
+ },
+ {
+  "en": "Lifeless Bracelet",
+  "max": 49,
+  "tr": "Brazalete sin vida"
+ },
+ {
+  "en": "Rebirth Bracelet",
+  "max": 49,
+  "tr": "Brazalete del Renacer"
+ },
+ {
+  "en": "Bracelet of Resistance",
+  "max": 49,
+  "tr": "Brazalete de la Resistencia"
+ },
+ {
+  "en": "Blessed Bracelet",
+  "max": 49,
+  "tr": "Brazalete bendito"
+ },
+ {
+  "en": "Ravenous Bracelet",
+  "max": 49,
+  "tr": "Brazalete voraz"
+ },
+ {
+  "en": "Bracelet of Destiny",
+  "max": 49,
+  "tr": "Brazalete del Destino"
+ },
+ {
+  "en": "Expedition Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Expedición"
+ },
+ {
+  "en": "Captain's Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Capitán"
+ },
+ {
+  "en": "Gryphon Bone Bracelet",
+  "max": 49,
+  "tr": "Brazalete de hueso de grifo"
+ },
+ {
+  "en": "Dragon Bone Bracelet",
+  "max": 49,
+  "tr": "Brazalete de hueso de dragón"
+ },
+ {
+  "en": "Dreadful Bracelet",
+  "max": 49,
+  "tr": "Brazalete temible"
+ },
+ {
+  "en": "Infinity Bracelet",
+  "max": 49,
+  "tr": "Brazalete del Infinito"
+ },
+ {
+  "en": "Soul Bracelet",
+  "max": 49,
+  "tr": "Brazalete del Alma"
+ },
+ {
+  "en": "Witch Doctor Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Chamán"
+ },
+ {
+  "en": "Honored Bracelet",
+  "max": 49,
+  "tr": "Brazalete honorable"
+ },
+ {
+  "en": "Imbued Bracelet",
+  "max": 49,
+  "tr": "Brazalete imbuido"
+ },
+ {
+  "en": "Heavenly Bracelet",
+  "max": 49,
+  "tr": "Brazalete celestial"
+ },
+ {
+  "en": "Devilish Bracelet",
+  "max": 49,
+  "tr": "Brazalete diabólico"
+ },
+ {
+  "en": "Transcendent Bracelet",
+  "max": 49,
+  "tr": "Brazalete trascendente"
+ },
+ {
+  "en": "Construct Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Constructo"
+ },
+ {
+  "en": "Dimensional Bracelet",
+  "max": 49,
+  "tr": "Brazalete dimensional"
+ },
+ {
+  "en": "Master Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Maestro"
+ },
+ {
+  "en": "Truth Bracelet",
+  "max": 49,
+  "tr": "Brazalete de la Verdad"
+ },
+ {
+  "en": "Hero Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Héroe"
+ },
+ {
+  "en": "Morpice Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Morpice"
+ },
+ {
+  "en": "Challenger Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Retador"
+ },
+ {
+  "en": "Druid Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Druida"
+ },
+ {
+  "en": "Harmonious Bracelet",
+  "max": 49,
+  "tr": "Brazalete armonioso"
+ },
+ {
+  "en": "Meditation Bracelet",
+  "max": 49,
+  "tr": "Brazalete de Meditación"
+ },
+ {
+  "en": "Lifeless Chain Boots",
+  "max": 49,
+  "tr": "Botas de malla sin vida"
+ },
+ {
+  "en": "Rebirth Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas del Renacer"
+ },
+ {
+  "en": "Chain Boots of Resistance",
+  "max": 49,
+  "tr": "Botas de malla de la Resistencia"
+ },
+ {
+  "en": "Templar Boots",
+  "max": 49,
+  "tr": "Botas templarias"
+ },
+ {
+  "en": "Ravenous Chain Boots",
+  "max": 49,
+  "tr": "Botas de malla voraces"
+ },
+ {
+  "en": "Plate Boots of Destiny",
+  "max": 49,
+  "tr": "Botas de placas del Destino"
+ },
+ {
+  "en": "Adventure Chain Boots",
+  "max": 49,
+  "tr": "Botas de malla de Aventura"
+ },
+ {
+  "en": "Captain Boots",
+  "max": 49,
+  "tr": "Botas de Capitán"
+ },
+ {
+  "en": "Orihalcon Boots",
+  "max": 49,
+  "tr": "Botas de Oricalco"
+ },
+ {
+  "en": "Amantium Boots",
+  "max": 49,
+  "tr": "Botas de Amantium"
+ },
+ {
+  "en": "Boots of Despair",
+  "max": 49,
+  "tr": "Botas de la Desesperación"
+ },
+ {
+  "en": "Infinity Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas del Infinito"
+ },
+ {
+  "en": "Soul Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas del Alma"
+ },
+ {
+  "en": "Ancient Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas antiguas"
+ },
+ {
+  "en": "Honored Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas honorables"
+ },
+ {
+  "en": "Paladin Boots",
+  "max": 49,
+  "tr": "Botas de Paladín"
+ },
+ {
+  "en": "Heavenly Boots",
+  "max": 49,
+  "tr": "Botas celestiales"
+ },
+ {
+  "en": "Fortuitous Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas fortuitas"
+ },
+ {
+  "en": "Transcendent Boots",
+  "max": 49,
+  "tr": "Botas trascendentes"
+ },
+ {
+  "en": "Construct Boots",
+  "max": 49,
+  "tr": "Botas de Constructo"
+ },
+ {
+  "en": "Dimensional Boots",
+  "max": 49,
+  "tr": "Botas dimensionales"
+ },
+ {
+  "en": "Master Boots",
+  "max": 49,
+  "tr": "Botas de Maestro"
+ },
+ {
+  "en": "Truth Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas de la Verdad"
+ },
+ {
+  "en": "Hero Plate Boots",
+  "max": 49,
+  "tr": "Botas de placas de Héroe"
+ },
+ {
+  "en": "Dupre Boots",
+  "max": 49,
+  "tr": "Botas de Dupre"
+ },
+ {
+  "en": "Challenger Boots",
+  "max": 49,
+  "tr": "Botas de Retador"
+ },
+ {
+  "en": "Warrior Boots",
+  "max": 49,
+  "tr": "Botas de Guerrero"
+ },
+ {
+  "en": "Champion Boots",
+  "max": 49,
+  "tr": "Botas de Campeón"
+ },
+ {
+  "en": "Conqueror Boots",
+  "max": 49,
+  "tr": "Botas de Conquistador"
+ },
+ {
+  "en": "Lifeless Footwrap",
+  "max": 49,
+  "tr": "Polainas sin vida"
+ },
+ {
+  "en": "Rebirth Footwrap",
+  "max": 49,
+  "tr": "Polainas del Renacer"
+ },
+ {
+  "en": "Footwrap of Resistance",
+  "max": 49,
+  "tr": "Polainas de la Resistencia"
+ },
+ {
+  "en": "Protection Footwrap",
+  "max": 49,
+  "tr": "Polainas de Protección"
+ },
+ {
+  "en": "Ravenous Footwrap",
+  "max": 49,
+  "tr": "Polainas voraces"
+ },
+ {
+  "en": "Destiny Footwrap",
+  "max": 49,
+  "tr": "Polainas del Destino"
+ },
+ {
+  "en": "Deadly Footwrap",
+  "max": 49,
+  "tr": "Polainas mortales"
+ },
+ {
+  "en": "Head Chief Footwrap",
+  "max": 49,
+  "tr": "Polainas de Gran jefe"
+ },
+ {
+  "en": "Blazing Footwrap",
+  "max": 49,
+  "tr": "Polainas llameantes"
+ },
+ {
+  "en": "Storm Footwrap",
+  "max": 49,
+  "tr": "Polainas de la Tormenta"
+ },
+ {
+  "en": "Unmatched Footwrap",
+  "max": 49,
+  "tr": "Polainas inigualables"
+ },
+ {
+  "en": "Infinity Footwrap",
+  "max": 49,
+  "tr": "Polainas del Infinito"
+ },
+ {
+  "en": "Shadow Footwrap",
+  "max": 49,
+  "tr": "Polainas de Sombra"
+ },
+ {
+  "en": "Ancient Footwrap",
+  "max": 49,
+  "tr": "Polainas antiguas"
+ },
+ {
+  "en": "Footwrap of Light",
+  "max": 49,
+  "tr": "Polainas de Luz"
+ },
+ {
+  "en": "Furious Footwrap",
+  "max": 49,
+  "tr": "Polainas furiosas"
+ },
+ {
+  "en": "Heavenly Footwrap",
+  "max": 49,
+  "tr": "Polainas celestiales"
+ },
+ {
+  "en": "Fortuitous Footwrap",
+  "max": 49,
+  "tr": "Polainas fortuitas"
+ },
+ {
+  "en": "Transcendent Footwrap",
+  "max": 49,
+  "tr": "Polainas trascendentes"
+ },
+ {
+  "en": "Construct Footwrap",
+  "max": 49,
+  "tr": "Polainas de Constructo"
+ },
+ {
+  "en": "Dimensional Footwrap",
+  "max": 49,
+  "tr": "Polainas dimensionales"
+ },
+ {
+  "en": "Master Footwrap",
+  "max": 49,
+  "tr": "Polainas de Maestro"
+ },
+ {
+  "en": "Truth Footwrap",
+  "max": 49,
+  "tr": "Polainas de la Verdad"
+ },
+ {
+  "en": "Heroic Footwrap",
+  "max": 49,
+  "tr": "Polainas heroicas"
+ },
+ {
+  "en": "Hanzo Footwrap",
+  "max": 49,
+  "tr": "Polainas de Hanzo"
+ },
+ {
+  "en": "Challenger Footwrap",
+  "max": 49,
+  "tr": "Polainas de Retador"
+ },
+ {
+  "en": "Acrobatic Footwrap",
+  "max": 49,
+  "tr": "Polainas acrobáticas"
+ },
+ {
+  "en": "Gladiator Footwrap",
+  "max": 49,
+  "tr": "Polainas de Gladiador"
+ },
+ {
+  "en": "Conqueror Footwrap",
+  "max": 49,
+  "tr": "Polainas de Conquistador"
+ },
+ {
+  "en": "Lifeless Shoes",
+  "max": 49,
+  "tr": "Zapatos sin vida"
+ },
+ {
+  "en": "Rebirth Shoes",
+  "max": 49,
+  "tr": "Zapatos del Renacer"
+ },
+ {
+  "en": "Shoes of Resistance",
+  "max": 49,
+  "tr": "Zapatos de la Resistencia"
+ },
+ {
+  "en": "Templar Shoes",
+  "max": 49,
+  "tr": "Zapatos templarios"
+ },
+ {
+  "en": "Ravenous Shoes",
+  "max": 49,
+  "tr": "Zapatos voraces"
+ },
+ {
+  "en": "Destiny Shoes",
+  "max": 49,
+  "tr": "Zapatos del Destino"
+ },
+ {
+  "en": "Expedition Shoes",
+  "max": 49,
+  "tr": "Zapatos de Expedición"
+ },
+ {
+  "en": "Captain Shoes",
+  "max": 49,
+  "tr": "Zapatos de Capitán"
+ },
+ {
+  "en": "Shoes of Accuracy",
+  "max": 49,
+  "tr": "Zapatos de Precisión"
+ },
+ {
+  "en": "Shoes of Light",
+  "max": 49,
+  "tr": "Zapatos de Luz"
+ },
+ {
+  "en": "Blazing Shoes",
+  "max": 49,
+  "tr": "Zapatos llameantes"
+ },
+ {
+  "en": "Infinity Shoes",
+  "max": 49,
+  "tr": "Zapatos del Infinito"
+ },
+ {
+  "en": "Lively Shoes",
+  "max": 49,
+  "tr": "Zapatos vivaces"
+ },
+ {
+  "en": "Honored Shoes",
+  "max": 49,
+  "tr": "Zapatos honorables"
+ },
+ {
+  "en": "Swift Shoes",
+  "max": 49,
+  "tr": "Zapatos veloces"
+ },
+ {
+  "en": "Heavenly Shoes",
+  "max": 49,
+  "tr": "Zapatos celestiales"
+ },
+ {
+  "en": "Devilish Shoes",
+  "max": 49,
+  "tr": "Zapatos diabólicos"
+ },
+ {
+  "en": "Transcendent Shoes",
+  "max": 49,
+  "tr": "Zapatos trascendentes"
+ },
+ {
+  "en": "Glorious Shoes",
+  "max": 49,
+  "tr": "Zapatos gloriosos"
+ },
+ {
+  "en": "Construct Shoes",
+  "max": 49,
+  "tr": "Zapatos de Constructo"
+ },
+ {
+  "en": "Dimensional Shoes",
+  "max": 49,
+  "tr": "Zapatos dimensionales"
+ },
+ {
+  "en": "Master Shoes",
+  "max": 49,
+  "tr": "Zapatos de Maestro"
+ },
+ {
+  "en": "Truth Shoes",
+  "max": 49,
+  "tr": "Zapatos de la Verdad"
+ },
+ {
+  "en": "Hero Shoes",
+  "max": 49,
+  "tr": "Zapatos de Héroe"
+ },
+ {
+  "en": "Winchester Shoes",
+  "max": 49,
+  "tr": "Zapatos Winchester"
+ },
+ {
+  "en": "Challenger Shoes",
+  "max": 49,
+  "tr": "Zapatos de Retador"
+ },
+ {
+  "en": "Furious Shoes",
+  "max": 49,
+  "tr": "Zapatos furiosos"
+ },
+ {
+  "en": "Champion Shoes",
+  "max": 49,
+  "tr": "Zapatos de Campeón"
+ },
+ {
+  "en": "Conqueror Shoes",
+  "max": 49,
+  "tr": "Zapatos de Conquistador"
+ },
+ {
+  "en": "Lifeless Moccasins",
+  "max": 49,
+  "tr": "Mocasines sin vida"
+ },
+ {
+  "en": "Rebirth Moccasins",
+  "max": 49,
+  "tr": "Mocasines del Renacer"
+ },
+ {
+  "en": "Moccasins of Resistance",
+  "max": 49,
+  "tr": "Mocasines de la Resistencia"
+ },
+ {
+  "en": "Blessed Moccasins",
+  "max": 49,
+  "tr": "Mocasines benditos"
+ },
+ {
+  "en": "Ravenous Moccasins",
+  "max": 49,
+  "tr": "Mocasines voraces"
+ },
+ {
+  "en": "Destiny Moccasins",
+  "max": 49,
+  "tr": "Mocasines del Destino"
+ },
+ {
+  "en": "Expedition Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Expedición"
+ },
+ {
+  "en": "Captain's Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Capitán"
+ },
+ {
+  "en": "Gryphon Feather Moccasins",
+  "max": 49,
+  "tr": "Mocasines de plumas de grifo"
+ },
+ {
+  "en": "Dragon Leather Moccasins",
+  "max": 49,
+  "tr": "Mocasines de cuero de dragón"
+ },
+ {
+  "en": "Dreadful Moccasins",
+  "max": 49,
+  "tr": "Mocasines temibles"
+ },
+ {
+  "en": "Infinity Moccasins",
+  "max": 49,
+  "tr": "Mocasines del Infinito"
+ },
+ {
+  "en": "Soul Moccasins",
+  "max": 49,
+  "tr": "Mocasines del Alma"
+ },
+ {
+  "en": "Witch Doctor Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Chamán"
+ },
+ {
+  "en": "Honored Moccasins",
+  "max": 49,
+  "tr": "Mocasines honorables"
+ },
+ {
+  "en": "Imbued Moccasins",
+  "max": 49,
+  "tr": "Mocasines imbuidos"
+ },
+ {
+  "en": "Heavenly Moccasins",
+  "max": 49,
+  "tr": "Mocasines celestiales"
+ },
+ {
+  "en": "Devilish Moccasins",
+  "max": 49,
+  "tr": "Mocasines diabólicos"
+ },
+ {
+  "en": "Transcendent Moccasins",
+  "max": 49,
+  "tr": "Mocasines trascendentes"
+ },
+ {
+  "en": "Construct Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Constructo"
+ },
+ {
+  "en": "Dimensional Moccasins",
+  "max": 49,
+  "tr": "Mocasines dimensionales"
+ },
+ {
+  "en": "Master Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Maestro"
+ },
+ {
+  "en": "Truth Moccasins",
+  "max": 49,
+  "tr": "Mocasines de la Verdad"
+ },
+ {
+  "en": "Hero Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Héroe"
+ },
+ {
+  "en": "Morpice Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Morpice"
+ },
+ {
+  "en": "Challenger Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Retador"
+ },
+ {
+  "en": "Druid Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Druida"
+ },
+ {
+  "en": "Harmonious Moccasins",
+  "max": 49,
+  "tr": "Mocasines armoniosos"
+ },
+ {
+  "en": "Meditation Moccasins",
+  "max": 49,
+  "tr": "Mocasines de Meditación"
+ },
+ {
+  "en": "Chain of Bravery",
+  "max": 49,
+  "tr": "Cadena del Valor"
+ },
+ {
+  "en": "Blessed Chain",
+  "max": 49,
+  "tr": "Cadena bendita"
+ },
+ {
+  "en": "Chain of Destiny",
+  "max": 49,
+  "tr": "Cadena del Destino"
+ },
+ {
+  "en": "Chain of Honor",
+  "max": 49,
+  "tr": "Cadena de Honor"
+ },
+ {
+  "en": "White Necklace",
+  "max": 49,
+  "tr": "Collar blanco"
+ },
+ {
+  "en": "Pendant of Chaos",
+  "max": 49,
+  "tr": "Colgante del Caos"
+ },
+ {
+  "en": "Infinity Necklace",
+  "max": 49,
+  "tr": "Collar del Infinito"
+ },
+ {
+  "en": "Chain of Immortality",
+  "max": 49,
+  "tr": "Cadena de la Inmortalidad"
+ },
+ {
+  "en": "Transcendent Pendant",
+  "max": 49,
+  "tr": "Colgante trascendente"
+ },
+ {
+  "en": "Luminous Chain",
+  "max": 49,
+  "tr": "Cadena luminosa"
+ },
+ {
+  "en": "Construct Pendant",
+  "max": 49,
+  "tr": "Colgante de Constructo"
+ },
+ {
+  "en": "Dimensional Chain",
+  "max": 49,
+  "tr": "Cadena dimensional"
+ },
+ {
+  "en": "Master Necklace",
+  "max": 49,
+  "tr": "Collar de Maestro"
+ },
+ {
+  "en": "Prophet Pendant",
+  "max": 49,
+  "tr": "Colgante de Profeta"
+ },
+ {
+  "en": "Hero Necklace",
+  "max": 49,
+  "tr": "Collar de Héroe"
+ },
+ {
+  "en": "Heavenly Chain",
+  "max": 49,
+  "tr": "Cadena celestial"
+ },
+ {
+  "en": "Challenger Necklace",
+  "max": 49,
+  "tr": "Collar de Retador"
+ },
+ {
+  "en": "Warrior Chain",
+  "max": 49,
+  "tr": "Cadena de Guerrero"
+ },
+ {
+  "en": "Champion Pendant",
+  "max": 49,
+  "tr": "Colgante de Campeón"
+ },
+ {
+  "en": "Conqueror Necklace",
+  "max": 49,
+  "tr": "Collar de Conquistador"
+ },
+ {
+  "en": "Cape of Bravery",
+  "max": 49,
+  "tr": "Capa del Valor"
+ },
+ {
+  "en": "Blessed Cape",
+  "max": 49,
+  "tr": "Capa bendita"
+ },
+ {
+  "en": "Cape of Destiny",
+  "max": 49,
+  "tr": "Capa del Destino"
+ },
+ {
+  "en": "Cape of Honor",
+  "max": 49,
+  "tr": "Capa de Honor"
+ },
+ {
+  "en": "Cape of Purity",
+  "max": 49,
+  "tr": "Capa de la Pureza"
+ },
+ {
+  "en": "Cape of Chaos",
+  "max": 49,
+  "tr": "Capa del Caos"
+ },
+ {
+  "en": "Infinity Cape",
+  "max": 49,
+  "tr": "Capa del Infinito"
+ },
+ {
+  "en": "Cape of Immortality",
+  "max": 49,
+  "tr": "Capa de la Inmortalidad"
+ },
+ {
+  "en": "Transcendent Cape",
+  "max": 49,
+  "tr": "Capa trascendente"
+ },
+ {
+  "en": "Luminous Cape",
+  "max": 49,
+  "tr": "Capa luminosa"
+ },
+ {
+  "en": "Construct Cape",
+  "max": 49,
+  "tr": "Capa de Constructo"
+ },
+ {
+  "en": "Dimensional Cape",
+  "max": 49,
+  "tr": "Capa dimensional"
+ },
+ {
+  "en": "Master Cape",
+  "max": 49,
+  "tr": "Capa de Maestro"
+ },
+ {
+  "en": "Prophet Cape",
+  "max": 49,
+  "tr": "Capa de Profeta"
+ },
+ {
+  "en": "Hero Cape",
+  "max": 49,
+  "tr": "Capa de Héroe"
+ },
+ {
+  "en": "Heavenly Cape",
+  "max": 49,
+  "tr": "Capa celestial"
+ },
+ {
+  "en": "Challenger Cape",
+  "max": 49,
+  "tr": "Capa de Retador"
+ },
+ {
+  "en": "Warrior Cape",
+  "max": 49,
+  "tr": "Capa de Guerrero"
+ },
+ {
+  "en": "Champion Cape",
+  "max": 49,
+  "tr": "Capa de Campeón"
+ },
+ {
+  "en": "Conqueror Cape",
+  "max": 49,
+  "tr": "Capa de Conquistador"
+ },
+ {
+  "en": "Ring of Bravery",
+  "max": 49,
+  "tr": "Anillo del Valor"
+ },
+ {
+  "en": "Blessed Ring",
+  "max": 49,
+  "tr": "Anillo bendito"
+ },
+ {
+  "en": "Ring of Destiny",
+  "max": 49,
+  "tr": "Anillo del Destino"
+ },
+ {
+  "en": "Ring of Honor",
+  "max": 49,
+  "tr": "Anillo de Honor"
+ },
+ {
+  "en": "Ring of Purity",
+  "max": 49,
+  "tr": "Anillo de la Pureza"
+ },
+ {
+  "en": "Ring of Chaos",
+  "max": 49,
+  "tr": "Anillo del Caos"
+ },
+ {
+  "en": "Infinity Ring",
+  "max": 49,
+  "tr": "Anillo del Infinito"
+ },
+ {
+  "en": "Ring of Immortality",
+  "max": 49,
+  "tr": "Anillo de la Inmortalidad"
+ },
+ {
+  "en": "Transcendent Ring",
+  "max": 49,
+  "tr": "Anillo trascendente"
+ },
+ {
+  "en": "Luminous Ring",
+  "max": 49,
+  "tr": "Anillo luminoso"
+ },
+ {
+  "en": "Construct Ring",
+  "max": 49,
+  "tr": "Anillo de Constructo"
+ },
+ {
+  "en": "Dimensional Ring",
+  "max": 49,
+  "tr": "Anillo dimensional"
+ },
+ {
+  "en": "Master Ring",
+  "max": 49,
+  "tr": "Anillo de Maestro"
+ },
+ {
+  "en": "Prophet Ring",
+  "max": 49,
+  "tr": "Anillo de Profeta"
+ },
+ {
+  "en": "Hero Ring",
+  "max": 49,
+  "tr": "Anillo de Héroe"
+ },
+ {
+  "en": "Heavenly Ring",
+  "max": 49,
+  "tr": "Anillo celestial"
+ },
+ {
+  "en": "Challenger Ring",
+  "max": 49,
+  "tr": "Anillo de Retador"
+ },
+ {
+  "en": "Warrior Ring",
+  "max": 49,
+  "tr": "Anillo de Guerrero"
+ },
+ {
+  "en": "Champion Ring",
+  "max": 49,
+  "tr": "Anillo de Campeón"
+ },
+ {
+  "en": "Conqueror Ring",
+  "max": 49,
+  "tr": "Anillo de Conquistador"
+ },
+ {
+  "en": "Amulet of Bravery",
+  "max": 49,
+  "tr": "Amuleto del Valor"
+ },
+ {
+  "en": "Blessed Amulet",
+  "max": 49,
+  "tr": "Amuleto bendito"
+ },
+ {
+  "en": "Fragment of Destiny",
+  "max": 49,
+  "tr": "Fragmento del Destino"
+ },
+ {
+  "en": "Mark of Honor",
+  "max": 49,
+  "tr": "Marca de Honor"
+ },
+ {
+  "en": "Amulet of Purity",
+  "max": 49,
+  "tr": "Amuleto de la Pureza"
+ },
+ {
+  "en": "Book of Chaos",
+  "max": 49,
+  "tr": "Libro del Caos"
+ },
+ {
+  "en": "Infinity Fragment",
+  "max": 49,
+  "tr": "Fragmento del Infinito"
+ },
+ {
+  "en": "Origin of Immortality",
+  "max": 49,
+  "tr": "Origen de la Inmortalidad"
+ },
+ {
+  "en": "Transcendent Amulet",
+  "max": 49,
+  "tr": "Amuleto trascendente"
+ },
+ {
+  "en": "Luminous Amulet",
+  "max": 49,
+  "tr": "Amuleto luminoso"
+ },
+ {
+  "en": "Construct Key",
+  "max": 49,
+  "tr": "Llave de Constructo"
+ },
+ {
+  "en": "Dimensional Fragment",
+  "max": 49,
+  "tr": "Fragmento dimensional"
+ },
+ {
+  "en": "Relic of the Master",
+  "max": 49,
+  "tr": "Reliquia del Maestro"
+ },
+ {
+  "en": "Truth Tome",
+  "max": 49,
+  "tr": "Tomo de la Verdad"
+ },
+ {
+  "en": "Hero Saga",
+  "max": 49,
+  "tr": "Saga de Héroe"
+ },
+ {
+  "en": "Heavenly Tome",
+  "max": 49,
+  "tr": "Tomo celestial"
+ },
+ {
+  "en": "Challenger Amulet",
+  "max": 49,
+  "tr": "Amuleto de Retador"
+ },
+ {
+  "en": "Warrior Amulet",
+  "max": 49,
+  "tr": "Amuleto de Guerrero"
+ },
+ {
+  "en": "Mark of the Champion",
+  "max": 49,
+  "tr": "Marca del Campeón"
+ },
+ {
+  "en": "Mark of the Conqueror",
+  "max": 49,
+  "tr": "Marca del Conquistador"
+ },
+ {
+  "en": "Sheathe Stone",
+  "max": 49,
+  "tr": "Piedra de engaste"
+ },
+ {
+  "en": "My Eyes Are Open",
+  "max": 49,
+  "tr": "Mis ojos se abren"
+ },
+ {
+  "en": "Newbie Hero",
+  "max": 49,
+  "tr": "Héroe novato"
+ },
+ {
+  "en": "Relentless Hero",
+  "max": 49,
+  "tr": "Héroe implacable"
+ },
+ {
+  "en": "Specialized Hero",
+  "max": 49,
+  "tr": "Héroe especializado"
+ },
+ {
+  "en": "Legendary Hero",
+  "max": 49,
+  "tr": "Héroe legendario"
+ },
+ {
+  "en": "Apprentice Miner",
+  "max": 49,
+  "tr": "Minero aprendiz"
+ },
+ {
+  "en": "Expert Miner",
+  "max": 49,
+  "tr": "Minero experto"
+ },
+ {
+  "en": "Mining Maniac",
+  "max": 49,
+  "tr": "Maníaco de la minería"
+ },
+ {
+  "en": "Time Traveler",
+  "max": 49,
+  "tr": "Viajero del tiempo"
+ },
+ {
+  "en": "He Who Rises Again",
+  "max": 49,
+  "tr": "El que vuelve a levantarse"
+ },
+ {
+  "en": "Fairy Tales",
+  "max": 49,
+  "tr": "Cuentos de hadas"
+ },
+ {
+  "en": "Number One Customer",
+  "max": 49,
+  "tr": "Cliente número uno"
+ },
+ {
+  "en": "Excellent Customer",
+  "max": 49,
+  "tr": "Cliente excelente"
+ },
+ {
+  "en": "Lottery Maniac",
+  "max": 49,
+  "tr": "Maníaco de la lotería"
+ },
+ {
+  "en": "Troll Slayer",
+  "max": 49,
+  "tr": "Matador de trols"
+ },
+ {
+  "en": "Guard Slayer",
+  "max": 49,
+  "tr": "Matador de guardias"
+ },
+ {
+  "en": "Challenger of Fate",
+  "max": 49,
+  "tr": "Retador del Destino"
+ },
+ {
+  "en": "Turtle Hunter",
+  "max": 49,
+  "tr": "Cazador de tortugas"
+ },
+ {
+  "en": "Ogre Hunter",
+  "max": 49,
+  "tr": "Cazador de ogros"
+ },
+ {
+  "en": "Overcoming Obstacles",
+  "max": 49,
+  "tr": "Superando obstáculos"
+ },
+ {
+  "en": "Wisp Slayer",
+  "max": 49,
+  "tr": "Matador de fuegos fatuos"
+ },
+ {
+  "en": "Magic Tower Slayer",
+  "max": 49,
+  "tr": "Matador de la Torre mágica"
+ },
+ {
+  "en": "Destroyer of Worlds",
+  "max": 49,
+  "tr": "Destructor de mundos"
+ },
+ {
+  "en": "Regular Customer",
+  "max": 49,
+  "tr": "Cliente habitual"
+ },
+ {
+  "en": "Friends in Dark Places",
+  "max": 49,
+  "tr": "Amigos en lugares oscuros"
+ },
+ {
+  "en": "Execution Addiction",
+  "max": 49,
+  "tr": "Adicto a las ejecuciones"
+ },
+ {
+  "en": "Neverending Discipline",
+  "max": 49,
+  "tr": "Disciplina sin fin"
+ },
+ {
+  "en": "Slayer of Hours",
+  "max": 49,
+  "tr": "Matador de horas"
+ },
+ {
+  "en": "Time Transcender",
+  "max": 49,
+  "tr": "Trascendente del tiempo"
+ },
+ {
+  "en": "Challenger",
+  "max": 49,
+  "tr": "Retador"
+ },
+ {
+  "en": "Seasoned Gladiator",
+  "max": 49,
+  "tr": "Gladiador veterano"
+ },
+ {
+  "en": "Legendary Gladiator",
+  "max": 49,
+  "tr": "Gladiador legendario"
+ },
+ {
+  "en": "Rookie",
+  "max": 49,
+  "tr": "Novato"
+ },
+ {
+  "en": "Free Your Mind",
+  "max": 49,
+  "tr": "Libera tu mente"
+ },
+ {
+  "en": "Lucky Guy",
+  "max": 49,
+  "tr": "Tipo con suerte"
+ },
+ {
+  "en": "Bourgeoisie",
+  "max": 49,
+  "tr": "Burguesía"
+ },
+ {
+  "en": "Most Valuable Player",
+  "max": 49,
+  "tr": "Jugador más valioso"
+ },
+ {
+  "en": "Zenoniac",
+  "max": 49,
+  "tr": "Zenoníaco"
+ },
+ {
+  "en": "Apprentice Refiner",
+  "max": 49,
+  "tr": "Refinador aprendiz"
+ },
+ {
+  "en": "Expert Refiner",
+  "max": 49,
+  "tr": "Refinador experto"
+ },
+ {
+  "en": "Master Refiner",
+  "max": 49,
+  "tr": "Maestro refinador"
+ },
+ {
+  "en": "Combiner",
+  "max": 49,
+  "tr": "Combinador"
+ },
+ {
+  "en": "Master Combiner",
+  "max": 49,
+  "tr": "Maestro combinador"
+ },
+ {
+  "en": "Workhorse",
+  "max": 49,
+  "tr": "Burro de carga"
+ },
+ {
+  "en": "Legendary Workhorse",
+  "max": 49,
+  "tr": "Burro de carga legendario"
+ },
+ {
+  "en": "Random Treasure",
+  "max": 49,
+  "tr": "Tesoro aleatorio"
+ },
+ {
+  "en": "Basic Treasure",
+  "max": 49,
+  "tr": "Tesoro básico"
+ },
+ {
+  "en": "Standard Treasure",
+  "max": 49,
+  "tr": "Tesoro estándar"
+ },
+ {
+  "en": "Deluxe Treasure",
+  "max": 49,
+  "tr": "Tesoro de lujo"
+ },
+ {
+  "en": "Newbie Package",
+  "max": 49,
+  "tr": "Paquete de novato"
+ },
+ {
+  "en": "Expert Package",
+  "max": 49,
+  "tr": "Paquete de experto"
+ },
+ {
+  "en": "Dragon Breath",
+  "max": 49,
+  "tr": "Aliento de dragón"
+ },
+ {
+  "en": "Skill Reset Stone",
+  "max": 49,
+  "tr": "Piedra de reinicio de habilidades"
+ },
+ {
+  "en": "Stat Reset Stone",
+  "max": 49,
+  "tr": "Piedra de reinicio de atributos"
+ },
+ {
+  "en": "Stone of Aid",
+  "max": 49,
+  "tr": "Piedra de Ayuda"
+ },
+ {
+  "en": "Stone of Awakening",
+  "max": 49,
+  "tr": "Piedra del Despertar"
+ },
+ {
+  "en": "Deluxe Magic Dust",
+  "max": 49,
+  "tr": "Polvo mágico de lujo"
+ },
+ {
+  "en": "Travel Bag (5 slots)",
+  "max": 49,
+  "tr": "Bolsa de viaje (5 espacios)"
+ },
+ {
+  "en": "Adventure Bag (45 slots)",
+  "max": 49,
+  "tr": "Bolsa de aventura (45 espacios)"
+ },
+ {
+  "en": "Bag Expansion (5 slots)",
+  "max": 49,
+  "tr": "Ampliación de bolsa (5 espacios)"
+ },
+ {
+  "en": "Bag Expansion (25 slots)",
+  "max": 49,
+  "tr": "Ampliación de bolsa (25 espacios)"
+ },
+ {
+  "en": "Origin of Life",
+  "max": 49,
+  "tr": "Origen de la Vida"
+ },
+ {
+  "en": "Examine Scroll",
+  "max": 49,
+  "tr": "Pergamino de examen"
+ },
+ {
+  "en": "Restoration Scroll",
+  "max": 49,
+  "tr": "Pergamino de restauración"
+ },
+ {
+  "en": "Two Way Portal",
+  "max": 49,
+  "tr": "Portal de ida y vuelta"
+ },
+ {
+  "en": "Holy Medicine",
+  "max": 49,
+  "tr": "Medicina sagrada"
+ },
+ {
+  "en": "Auto Routing",
+  "max": 49,
+  "tr": "Ruta automática"
+ },
+ {
+  "en": "Magic Mining Pick",
+  "max": 49,
+  "tr": "Pico de minería mágico"
+ },
+ {
+  "en": "Portable Blacksmith Kit",
+  "max": 49,
+  "tr": "Kit de herrería portátil"
+ },
+ {
+  "en": "The ABYSS Entry Pass",
+  "max": 49,
+  "tr": "Pase de entrada al ABYSS"
+ },
+ {
+  "en": "The ABYSS Unlimited Entry Pass",
+  "max": 49,
+  "tr": "Pase ilimitado al ABYSS"
+ },
+ {
+  "en": "Enchant Stone (Standard)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Estándar)"
+ },
+ {
+  "en": "Enchant Stone (Magic)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Mágico)"
+ },
+ {
+  "en": "Enchant Stone (Rare)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Raro)"
+ },
+ {
+  "en": "Enchant Stone (Epic)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Épico)"
+ },
+ {
+  "en": "Enchant Stone (Unique)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Único)"
+ },
+ {
+  "en": "Enchant Stone (Legendary)",
+  "max": 49,
+  "tr": "Piedra de encantamiento (Legendario)"
+ },
+ {
+  "en": "Deluxe Random Treasure",
+  "max": 49,
+  "tr": "Tesoro aleatorio de lujo"
+ },
+ {
+  "en": "Health Potion (S)",
+  "max": 49,
+  "tr": "Poción de salud (P)"
+ },
+ {
+  "en": "Health Potion (M)",
+  "max": 49,
+  "tr": "Poción de salud (M)"
+ },
+ {
+  "en": "Health Potion (L)",
+  "max": 49,
+  "tr": "Poción de salud (G)"
+ },
+ {
+  "en": "Elixir of Health (S)",
+  "max": 49,
+  "tr": "Elixir de salud (P)"
+ },
+ {
+  "en": "Elixir of Health (M)",
+  "max": 49,
+  "tr": "Elixir de salud (M)"
+ },
+ {
+  "en": "Elixir of Health (L)",
+  "max": 49,
+  "tr": "Elixir de salud (G)"
+ },
+ {
+  "en": "Mana Potion (S)",
+  "max": 49,
+  "tr": "Poción de maná (P)"
+ },
+ {
+  "en": "Mana Potion (M)",
+  "max": 49,
+  "tr": "Poción de maná (M)"
+ },
+ {
+  "en": "Mana Potion (L)",
+  "max": 49,
+  "tr": "Poción de maná (G)"
+ },
+ {
+  "en": "Elixir of Mana (S)",
+  "max": 49,
+  "tr": "Elixir de maná (P)"
+ },
+ {
+  "en": "Elixir of Mana (M)",
+  "max": 49,
+  "tr": "Elixir de maná (M)"
+ },
+ {
+  "en": "Elixir of Mana (L)",
+  "max": 49,
+  "tr": "Elixir de maná (G)"
+ },
+ {
+  "en": "Status Healing Potion",
+  "max": 49,
+  "tr": "Poción curaestados"
+ },
+ {
+  "en": "Teleport Scroll",
+  "max": 49,
+  "tr": "Pergamino de teletransporte"
+ },
+ {
+  "en": "Magic Dust",
+  "max": 49,
+  "tr": "Polvo mágico"
+ },
+ {
+  "en": "Steak",
+  "max": 49,
+  "tr": "Filete"
+ },
+ {
+  "en": "Chef Steak",
+  "max": 49,
+  "tr": "Filete del chef"
+ },
+ {
+  "en": "Salad",
+  "max": 49,
+  "tr": "Ensalada"
+ },
+ {
+  "en": "Vegetable Soup",
+  "max": 49,
+  "tr": "Sopa de verduras"
+ },
+ {
+  "en": "Well Being Salad",
+  "max": 49,
+  "tr": "Ensalada saludable"
+ },
+ {
+  "en": "Sizzling Roast Beef",
+  "max": 49,
+  "tr": "Rosbif crepitante"
+ },
+ {
+  "en": "Steaming Dumplings",
+  "max": 49,
+  "tr": "Empanadillas humeantes"
+ },
+ {
+  "en": "Spicy Curry",
+  "max": 49,
+  "tr": "Curry picante"
+ },
+ {
+  "en": "Roasted Chicken",
+  "max": 49,
+  "tr": "Pollo asado"
+ },
+ {
+  "en": "Oatmeal",
+  "max": 49,
+  "tr": "Avena"
+ },
+ {
+  "en": "Steak Candy",
+  "max": 49,
+  "tr": "Caramelo de filete"
+ },
+ {
+  "en": "Salad Candy",
+  "max": 49,
+  "tr": "Caramelo de ensalada"
+ },
+ {
+  "en": "Omni Candy",
+  "max": 49,
+  "tr": "Caramelo omni"
+ },
+ {
+  "en": "Mining Pick",
+  "max": 49,
+  "tr": "Pico de minería"
+ },
+ {
+  "en": "Deluxe Mining Pick",
+  "max": 49,
+  "tr": "Pico de minería de lujo"
+ },
+ {
+  "en": "Supreme Mining Pick",
+  "max": 49,
+  "tr": "Pico de minería supremo"
+ },
+ {
+  "en": "Fire Rune",
+  "max": 49,
+  "tr": "Runa de fuego"
+ },
+ {
+  "en": "Frost Rune",
+  "max": 49,
+  "tr": "Runa de hielo"
+ },
+ {
+  "en": "Holy Rune",
+  "max": 49,
+  "tr": "Runa sagrada"
+ },
+ {
+  "en": "Darkness Rune",
+  "max": 49,
+  "tr": "Runa de oscuridad"
+ },
+ {
+  "en": "Skill Stone",
+  "max": 49,
+  "tr": "Piedra de habilidad"
+ },
+ {
+  "en": "Mysterious Chest",
+  "max": 49,
+  "tr": "Cofre misterioso"
+ },
+ {
+  "en": "Rice Cake",
+  "max": 49,
+  "tr": "Pastel de arroz"
+ },
+ {
+  "en": "Red Socks",
+  "max": 49,
+  "tr": "Calcetines rojos"
+ },
+ {
+  "en": "Pouch of Luck",
+  "max": 49,
+  "tr": "Bolsita de la suerte"
+ },
+ {
+  "en": "Event Coupon",
+  "max": 49,
+  "tr": "Cupón de evento"
+ },
+ {
+  "en": "Spirit Dust",
+  "max": 49,
+  "tr": "Polvo espiritual"
+ },
+ {
+  "en": "Liferoot",
+  "max": 49,
+  "tr": "Raíz de vida"
+ },
+ {
+  "en": "Hyacinth",
+  "max": 49,
+  "tr": "Jacinto"
+ },
+ {
+  "en": "Sage Stone",
+  "max": 49,
+  "tr": "Piedra de Sabio"
+ },
+ {
+  "en": "Kukuri",
+  "max": 49,
+  "tr": "Kukuri"
+ },
+ {
+  "en": "Letter of Recommendation",
+  "max": 49,
+  "tr": "Carta de recomendación"
+ },
+ {
+  "en": "Turtle Meat",
+  "max": 49,
+  "tr": "Carne de tortuga"
+ },
+ {
+  "en": "Cold Ice",
+  "max": 49,
+  "tr": "Hielo frío"
+ },
+ {
+  "en": "Girl's Letter",
+  "max": 49,
+  "tr": "Carta de la chica"
+ },
+ {
+  "en": "Man's Letter",
+  "max": 49,
+  "tr": "Carta del hombre"
+ },
+ {
+  "en": "Sasquatch Leather",
+  "max": 49,
+  "tr": "Cuero de sasquatch"
+ },
+ {
+  "en": "Cavebloom",
+  "max": 49,
+  "tr": "Flor de cueva"
+ },
+ {
+  "en": "Cyclops Leather",
+  "max": 49,
+  "tr": "Cuero de cíclope"
+ },
+ {
+  "en": "Random Necklace",
+  "max": 49,
+  "tr": "Collar aleatorio"
+ },
+ {
+  "en": "Hidden Dungeon Slab",
+  "max": 49,
+  "tr": "Losa de mazmorra oculta"
+ },
+ {
+  "en": "Tombstone",
+  "max": 49,
+  "tr": "Lápida"
+ },
+ {
+  "en": "Equipment Combine Scroll",
+  "max": 49,
+  "tr": "Pergamino de combinación de equipo"
+ },
+ {
+  "en": "Accessory Combine Scroll",
+  "max": 49,
+  "tr": "Pergamino de combinación de accesorios"
+ },
+ {
+  "en": "Item Combine Scroll",
+  "max": 49,
+  "tr": "Pergamino de combinación de objetos"
+ },
+ {
+  "en": "Ingredient Combine Scroll",
+  "max": 49,
+  "tr": "Pergamino de combinación de ingredientes"
+ },
+ {
+  "en": "Bronze",
+  "max": 49,
+  "tr": "Bronce"
+ },
+ {
+  "en": "Iron",
+  "max": 49,
+  "tr": "Hierro"
+ },
+ {
+  "en": "Mithril",
+  "max": 49,
+  "tr": "Mithril"
+ },
+ {
+  "en": "Thorium",
+  "max": 49,
+  "tr": "Torio"
+ },
+ {
+  "en": "Orihalcon",
+  "max": 49,
+  "tr": "Oricalco"
+ },
+ {
+  "en": "Tender Meat",
+  "max": 49,
+  "tr": "Carne tierna"
+ },
+ {
+  "en": "Tough Meat",
+  "max": 49,
+  "tr": "Carne dura"
+ },
+ {
+  "en": "Deluxe Meat",
+  "max": 49,
+  "tr": "Carne de lujo"
+ },
+ {
+  "en": "Store Veggies",
+  "max": 49,
+  "tr": "Verduras de tienda"
+ },
+ {
+  "en": "Fresh Veggies",
+  "max": 49,
+  "tr": "Verduras frescas"
+ },
+ {
+  "en": "Organic Veggies",
+  "max": 49,
+  "tr": "Verduras orgánicas"
+ },
+ {
+  "en": "Needle",
+  "max": 49,
+  "tr": "Aguja"
+ },
+ {
+  "en": "Leather Oil",
+  "max": 49,
+  "tr": "Aceite para cuero"
+ },
+ {
+  "en": "Smelting Hammer",
+  "max": 49,
+  "tr": "Martillo de fundición"
+ },
+ {
+  "en": "Chain",
+  "max": 49,
+  "tr": "Cadena"
+ },
+ {
+  "en": "Artifact",
+  "max": 49,
+  "tr": "Artefacto"
+ },
+ {
+  "en": "Herb Bottle",
+  "max": 49,
+  "tr": "Frasco de hierbas"
+ },
+ {
+  "en": "Cooking Salt",
+  "max": 49,
+  "tr": "Sal de cocina"
+ },
+ {
+  "en": "Spice Set",
+  "max": 49,
+  "tr": "Juego de especias"
+ },
+ {
+  "en": "Deluxe Spice Set",
+  "max": 49,
+  "tr": "Juego de especias de lujo"
+ },
+ {
+  "en": "Vitamin",
+  "max": 49,
+  "tr": "Vitamina"
+ },
+ {
+  "en": "Mandragora",
+  "max": 49,
+  "tr": "Mandrágora"
+ },
+ {
+  "en": "Elixir",
+  "max": 49,
+  "tr": "Elixir"
+ },
+ {
+  "en": "Dimensional Essence",
+  "max": 49,
+  "tr": "Esencia dimensional"
+ },
+ {
+  "en": "Space Essence",
+  "max": 49,
+  "tr": "Esencia espacial"
+ },
+ {
+  "en": "Magic Essence",
+  "max": 49,
+  "tr": "Esencia mágica"
+ },
+ {
+  "en": "Life Essence",
+  "max": 49,
+  "tr": "Esencia de vida"
+ },
+ {
+  "en": "Rune Dust",
+  "max": 49,
+  "tr": "Polvo rúnico"
+ },
+ {
+  "en": "Mystic Dust",
+  "max": 49,
+  "tr": "Polvo místico"
+ },
+ {
+  "en": "Star Dust",
+  "max": 49,
+  "tr": "Polvo de estrellas"
+ },
+ {
+  "en": "Iris",
+  "max": 49,
+  "tr": "Iris"
+ },
+ {
+  "en": "Beeplant",
+  "max": 49,
+  "tr": "Flor de abeja"
+ },
+ {
+  "en": "Wind Flower",
+  "max": 49,
+  "tr": "Flor del viento"
+ },
+ {
+  "en": "Shard of Darkness",
+  "max": 49,
+  "tr": "Esquirla de oscuridad"
+ },
+ {
+  "en": "Shard of Chaos",
+  "max": 49,
+  "tr": "Esquirla del caos"
+ },
+ {
+  "en": "Shard of Doom",
+  "max": 49,
+  "tr": "Esquirla de la perdición"
+ },
+ {
+  "en": "Shard of Immortal",
+  "max": 49,
+  "tr": "Esquirla inmortal"
+ },
+ {
+  "en": "Magic Stone",
+  "max": 49,
+  "tr": "Piedra mágica"
+ },
+ {
+  "en": "Mana Stone",
+  "max": 49,
+  "tr": "Piedra de maná"
+ },
+ {
+  "en": "Holy Stone",
+  "max": 49,
+  "tr": "Piedra sagrada"
+ },
+ {
+  "en": "Sword Arcana",
+  "max": 49,
+  "tr": "Arcano de espada"
+ },
+ {
+  "en": "Cup Arcana",
+  "max": 49,
+  "tr": "Arcano de copa"
+ },
+ {
+  "en": "Coin Arcana",
+  "max": 49,
+  "tr": "Arcano de moneda"
+ },
+ {
+  "en": "Wand Arcana",
+  "max": 49,
+  "tr": "Arcano de varita"
+ },
+ {
+  "en": "Mana Artifact",
+  "max": 49,
+  "tr": "Artefacto de maná"
+ },
+ {
+  "en": "Diamond",
+  "max": 49,
+  "tr": "Diamante"
+ },
+ {
+  "en": "Emerald",
+  "max": 49,
+  "tr": "Esmeralda"
+ },
+ {
+  "en": "Sapphire",
+  "max": 49,
+  "tr": "Zafiro"
+ },
+ {
+  "en": "Garnet",
+  "max": 49,
+  "tr": "Granate"
+ },
+ {
+  "en": "Jewel Hilt",
+  "max": 49,
+  "tr": "Empuñadura enjoyada"
+ },
+ {
+  "en": "Orihalcon Hilt",
+  "max": 49,
+  "tr": "Empuñadura de oricalco"
+ },
+ {
+  "en": "Divination Blade",
+  "max": 49,
+  "tr": "Hoja de adivinación"
+ },
+ {
+  "en": "Gun Blade",
+  "max": 49,
+  "tr": "Hoja-pistola"
+ },
+ {
+  "en": "P Barrel",
+  "max": 49,
+  "tr": "Cañón P"
+ },
+ {
+  "en": "S Barrel",
+  "max": 49,
+  "tr": "Cañón S"
+ },
+ {
+  "en": "Enchant L",
+  "max": 49,
+  "tr": "Encantamiento L"
+ },
+ {
+  "en": "Enchant N",
+  "max": 49,
+  "tr": "Encantamiento N"
+ },
+ {
+  "en": "200ZEN",
+  "max": 49,
+  "tr": "200ZEN"
+ },
+ {
+  "en": "1100ZEN",
+  "max": 49,
+  "tr": "1100ZEN"
+ },
+ {
+  "en": "5800ZEN",
+  "max": 49,
+  "tr": "5800ZEN"
+ },
+ {
+  "en": "12000ZEN",
+  "max": 49,
+  "tr": "12000ZEN"
+ },
+ {
+  "en": "39000ZEN",
+  "max": 49,
+  "tr": "39000ZEN"
+ },
+ {
+  "en": "70000ZEN",
+  "max": 49,
+  "tr": "70000ZEN"
+ },
+ {
+  "en": "50000GOLD",
+  "max": 49,
+  "tr": "50000 ORO"
+ },
+ {
+  "en": "150000GOLD",
+  "max": 49,
+  "tr": "150000 ORO"
+ },
+ {
+  "en": "500000GOLD",
+  "max": 49,
+  "tr": "500000 ORO"
+ },
+ {
+  "en": "160000ZEN",
+  "max": 49,
+  "tr": "160000ZEN"
+ },
+ {
+  "en": "Special Hot Dog",
+  "max": 49,
+  "tr": "Perro caliente especial"
+ }
+]

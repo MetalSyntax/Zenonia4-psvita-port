@@ -1,0 +1,236 @@
+[
+ {
+  "i": 2,
+  "en": "Reapers and Spirit Rays should be carrying the spirit dust needed to remove the seal.",
+  "max": 127,
+  "tr": "Los Segadores y las Rayas espirituales deberían llevar el Polvo espiritual para quitar el sello."
+ },
+ {
+  "i": 3,
+  "en": "This is the last line of defense against the Dark army.",
+  "max": 82,
+  "tr": "Esta es la última línea de defensa contra el ejército oscuro."
+ },
+ {
+  "i": 4,
+  "en": "Seeing you brings back memories I'd rather forget.",
+  "max": 75,
+  "tr": "Verte me trae recuerdos que preferiría olvidar."
+ },
+ {
+  "i": 5,
+  "en": "You possess an extraordinary ability at such a young age.",
+  "max": 85,
+  "tr": "Tienes una habilidad extraordinaria para alguien tan joven."
+ },
+ {
+  "i": 6,
+  "en": "I wish this war would end... I'm getting tired of it.",
+  "max": 79,
+  "tr": "Ojalá terminara esta guerra... ya me estoy cansando."
+ },
+ {
+  "i": 9,
+  "en": "Only if Sir Regret were still here... Oh, sorry. You reminded me of someone.",
+  "max": 114,
+  "tr": "Si tan solo Sir Regret siguiera aquí... Ah, perdón. Me recordaste a alguien."
+ },
+ {
+  "i": 10,
+  "en": "In times like this, a skilled recruit is a blessing! Hehehe",
+  "max": 88,
+  "tr": "En tiempos así, ¡un recluta hábil es una bendición! Jejeje"
+ },
+ {
+  "i": 11,
+  "en": "Only if I was stronger..",
+  "max": 36,
+  "tr": "Si tan solo fuera más fuerte.."
+ },
+ {
+  "i": 13,
+  "en": "What brings you here?",
+  "max": 33,
+  "tr": "¿Qué te trae por aquí?"
+ },
+ {
+  "i": 16,
+  "en": "Don't ever ask me to teach you again.",
+  "max": 55,
+  "tr": "Nunca vuelvas a pedirme que te enseñe."
+ },
+ {
+  "i": 22,
+  "en": "(Wounds look bad, could be hard to save.)",
+  "max": 61,
+  "tr": "(Las heridas se ven mal, será difícil salvarlo.)"
+ },
+ {
+  "i": 23,
+  "en": "Please rescue my child and husband.",
+  "max": 52,
+  "tr": "Por favor, rescata a mi hijo y a mi esposo."
+ },
+ {
+  "i": 24,
+  "en": "I only stole from those who hurt the weak. That was my way of setting things right.",
+  "max": 124,
+  "tr": "Solo robaba a quienes lastimaban a los débiles. Era mi forma de hacer justicia."
+ },
+ {
+  "i": 26,
+  "en": "Thank you for helping me.",
+  "max": 37,
+  "tr": "Gracias por ayudarme."
+ },
+ {
+  "i": 28,
+  "en": "Welcome to the town of Adonis!",
+  "max": 45,
+  "tr": "¡Bienvenido al Town of Adonis!"
+ },
+ {
+  "i": 30,
+  "en": "Have you seen a cute chicken running around?",
+  "max": 66,
+  "tr": "¿Has visto una gallina linda corriendo por ahí?"
+ },
+ {
+  "i": 43,
+  "en": "Bandit Luke doesn't seem to steal from poor people.",
+  "max": 76,
+  "tr": "El bandido Luke no parece robarles a los pobres."
+ },
+ {
+  "i": 62,
+  "en": "Busy at the moment, come back later.",
+  "max": 54,
+  "tr": "Estoy ocupado, vuelve más tarde."
+ },
+ {
+  "i": 70,
+  "en": "Have you been to the arena?",
+  "max": 40,
+  "tr": "¿Has ido a la arena?"
+ },
+ {
+  "i": 109,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "El camino se divide en dos, pero solo uno es cierto."
+ },
+ {
+  "i": 110,
+  "en": "Go back if you wish to live.",
+  "max": 42,
+  "tr": "Regresa si quieres vivir."
+ },
+ {
+  "i": 112,
+  "en": "(A fallen soldier.)",
+  "max": 31,
+  "tr": "(Un soldado caído.)"
+ },
+ {
+  "i": 113,
+  "en": "I'm seeing strange happenings around town.",
+  "max": 63,
+  "tr": "Veo cosas extrañas pasando en el pueblo."
+ },
+ {
+  "i": 115,
+  "en": "The best weapons can only be obtained from the Arena, Den of Trials or the The ABYSS.",
+  "max": 127,
+  "tr": "Las mejores armas solo se obtienen en la Arena, el Den of Trials o The ABYSS."
+ },
+ {
+  "i": 116,
+  "en": "The Arena can be reached via PVP button on the Status menu.",
+  "max": 88,
+  "tr": "Se llega a la Arena con el botón PVP del menú Estado."
+ },
+ {
+  "i": 117,
+  "en": "It used to be a peaceful to...",
+  "max": 45,
+  "tr": "Antes era un pueblo pacíf..."
+ },
+ {
+  "i": 121,
+  "en": "Deva Castle must be defended at all costs.",
+  "max": 63,
+  "tr": "Hay que defender Deva Castle a toda costa."
+ },
+ {
+  "i": 122,
+  "en": "The Den of Trials is an excellent training ground.",
+  "max": 75,
+  "tr": "El Den of Trials es un excelente lugar para entrenar."
+ },
+ {
+  "i": 125,
+  "en": "A refreshing beverage will give tired citizens hope.",
+  "max": 78,
+  "tr": "Una bebida refrescante dará esperanza a la gente cansada."
+ },
+ {
+  "i": 127,
+  "en": "Sigh... I wonder if my husband is staying healthy.",
+  "max": 75,
+  "tr": "Ay... me pregunto si mi esposo estará sano."
+ },
+ {
+  "i": 128,
+  "en": "I wish this war would be over.. so I can return to her.",
+  "max": 82,
+  "tr": "Ojalá acabara esta guerra.. para volver con ella."
+ },
+ {
+  "i": 130,
+  "en": "Do you know anything about the Cavebloom?",
+  "max": 61,
+  "tr": "¿Sabes algo sobre la Flor de cueva?"
+ },
+ {
+  "i": 132,
+  "en": "My son is such a troublemaker.. drives me crazy.",
+  "max": 72,
+  "tr": "Mi hijo es tan travieso.. me vuelve loca."
+ },
+ {
+  "i": 135,
+  "en": "High quality leather is what makes a good shoe.",
+  "max": 70,
+  "tr": "El cuero de calidad es lo que hace un buen zapato."
+ },
+ {
+  "i": 136,
+  "en": "(An old necklace. I wonder who dropped it?)",
+  "max": 64,
+  "tr": "(Un collar viejo. ¿Quién lo habrá dejado caer?)"
+ },
+ {
+  "i": 145,
+  "en": "Dark forces invaded, and Coelraum fell.",
+  "max": 58,
+  "tr": "Las fuerzas oscuras invadieron y Coelraum cayó."
+ },
+ {
+  "i": 146,
+  "en": "Modern weapons not only look better but are much more durable.",
+  "max": 93,
+  "tr": "Las armas modernas no solo se ven mejor, también duran mucho más."
+ },
+ {
+  "i": 147,
+  "en": "Monster don't know this, but there's an exit behind the prison.",
+  "max": 94,
+  "tr": "Los monstruos no lo saben, pero hay una salida tras la prisión."
+ },
+ {
+  "i": 148,
+  "en": "To use the portal, activate the lever next to it!",
+  "max": 73,
+  "tr": "Para usar el portal, ¡activa la palanca de al lado!"
+ }
+]

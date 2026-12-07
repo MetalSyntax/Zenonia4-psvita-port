@@ -1,0 +1,314 @@
+[
+ {
+  "i": 1,
+  "en": "You do know that Mrs. Tender lives on the South side of town?",
+  "max": 91,
+  "tr": "Você sabe que a Sra. Tender mora no lado sul da vila?"
+ },
+ {
+  "i": 2,
+  "en": "Regret, can you hurry and bring me 5 Bronze Ore?",
+  "max": 72,
+  "tr": "Regret, pode me trazer logo 5 Minérios de bronze?"
+ },
+ {
+  "i": 6,
+  "en": "Are you done collecting Spirit Dust? Hurry up!",
+  "max": 69,
+  "tr": "Já coletou o Pó espiritual? Depressa!"
+ },
+ {
+  "i": 10,
+  "en": "The fairy is in critical condition. Please bring me the Liferoot.",
+  "max": 97,
+  "tr": "A fada está em estado grave. Por favor, traga a Raiz da vida."
+ },
+ {
+  "i": 11,
+  "en": "The kidnapping happened south of town. Please hurry in finding them.",
+  "max": 102,
+  "tr": "O sequestro aconteceu ao sul da vila. Por favor, encontre-os logo."
+ },
+ {
+  "i": 28,
+  "en": "If you could help us Sir Regret, it would be an honor.",
+  "max": 81,
+  "tr": "Se puder nos ajudar, Sir Regret, seria uma honra."
+ },
+ {
+  "i": 30,
+  "en": "Don't be late to the celebration! Hyacinth grow deep within Adoram Forest.",
+  "max": 111,
+  "tr": "Não se atrase para a festa! Os Jacintos crescem no fundo de Adoram Forest."
+ },
+ {
+  "i": 35,
+  "en": "Adas, Elisa and Ruira are growing tired... please hurry.",
+  "max": 84,
+  "tr": "Adas, Elisa e Ruira estão se cansando... depressa."
+ },
+ {
+  "i": 36,
+  "en": "Another energy source? Since one was to the East, the other is probably to the west.",
+  "max": 126,
+  "tr": "Outra fonte de energia? Se uma estava a leste, a outra deve estar a oeste."
+ },
+ {
+  "i": 45,
+  "en": "Morpice can't be dead... there's a cave to the East, please hurry.",
+  "max": 99,
+  "tr": "Morpice não pode estar morto... há uma caverna a leste, depressa."
+ },
+ {
+  "i": 56,
+  "en": "First, we have to clear the monsters in the Northwest Wing.",
+  "max": 88,
+  "tr": "Primeiro, temos que limpar os monstros da Ala Noroeste."
+ },
+ {
+  "i": 57,
+  "en": "The Northeast Wing seems to have more monsters... be careful, Sir Regret.",
+  "max": 109,
+  "tr": "A Ala Nordeste parece ter mais monstros... cuidado, Sir Regret."
+ },
+ {
+  "i": 77,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "A estrada se divide em duas, mas só uma é verdadeira."
+ },
+ {
+  "i": 78,
+  "en": "If you wish to pass, inspect the surrounding maps carefully.",
+  "max": 90,
+  "tr": "Se quer passar, examine bem os mapas ao redor."
+ },
+ {
+  "i": 79,
+  "en": "(This could be the end of humanity.)",
+  "max": 54,
+  "tr": "(Este pode ser o fim da humanidade.)"
+ },
+ {
+  "i": 80,
+  "en": "Must protect the people... monsters must be cleaned out.",
+  "max": 84,
+  "tr": "Preciso proteger o povo... os monstros devem ser eliminados."
+ },
+ {
+  "i": 81,
+  "en": "It's not enough, I'd appreciate it if you could help out more.",
+  "max": 93,
+  "tr": "Não é suficiente; eu agradeceria se ajudasse mais."
+ },
+ {
+  "i": 84,
+  "en": "Quickly bring me a Health Potion (L). My son... he's dying.",
+  "max": 88,
+  "tr": "Traga logo uma Poção de Vida (L). Meu filho... está morrendo."
+ },
+ {
+  "i": 85,
+  "en": "Visit Gladiator Jackson.",
+  "max": 36,
+  "tr": "Visite o gladiador Jackson."
+ },
+ {
+  "i": 86,
+  "en": "Kukuri disappeared to the East... Must find him.",
+  "max": 72,
+  "tr": "Kukuri sumiu para o leste... Preciso achá-lo."
+ },
+ {
+  "i": 87,
+  "en": "I heard the Dark Merchant appears between 22:00 and 03:00.",
+  "max": 87,
+  "tr": "Ouvi dizer que o Dark Merchant aparece entre 22:00 e 03:00."
+ },
+ {
+  "i": 88,
+  "en": "The Blacksmith will tell you all about Strenghthening and Combining.",
+  "max": 102,
+  "tr": "O Ferreiro vai explicar tudo sobre Reforçar e Combinar."
+ },
+ {
+  "i": 89,
+  "en": "Please avenge my parents! I promise to reward you.",
+  "max": 75,
+  "tr": "Por favor, vingue meus pais! Prometo recompensar você."
+ },
+ {
+  "i": 90,
+  "en": "I need a letter of recommendation to join the Royal Guard. Please help.",
+  "max": 106,
+  "tr": "Preciso de uma carta de recomendação para entrar na Guarda Real. Ajude-me."
+ },
+ {
+  "i": 91,
+  "en": "Salamanders live in the forest to the Southwest, please head there.",
+  "max": 100,
+  "tr": "As Salamandras vivem na floresta a sudoeste, vá para lá."
+ },
+ {
+  "i": 94,
+  "en": "Hard training is what protects our kingdom! Understood?",
+  "max": 82,
+  "tr": "Treino duro é o que protege nosso reino! Entendido?"
+ },
+ {
+  "i": 95,
+  "en": "The Den of Trials attendent will tell you everything you need to know about training.",
+  "max": 127,
+  "tr": "O atendente do Den of Trials vai explicar tudo que você precisa saber sobre o treino."
+ },
+ {
+  "i": 96,
+  "en": "Only if Giant Turtles still existed, I could cook my old turtle stew... Oh my back~",
+  "max": 124,
+  "tr": "Se ainda existissem Tartarugas gigantes, eu faria meu velho ensopado de tartaruga... Ai, minhas costas~"
+ },
+ {
+  "i": 97,
+  "en": "Frozen Knights will drop Cold Ice. Please get them for me.",
+  "max": 87,
+  "tr": "Os Cavaleiros congelados soltam Gelo frio. Por favor, consiga para mim."
+ },
+ {
+  "i": 98,
+  "en": "All this singing has me parched. Get me a Mana Potion (L) and I'll tell you more.",
+  "max": 121,
+  "tr": "Tanto cantar me deu sede. Traga uma Poção de Mana (L) e eu conto mais."
+ },
+ {
+  "i": 99,
+  "en": "Please deliver my letter to my husband once you get to Aria Castle.",
+  "max": 100,
+  "tr": "Por favor, entregue minha carta ao meu marido quando chegar a Aria Castle."
+ },
+ {
+  "i": 100,
+  "en": "I need time to respond to her letter. Please fight rhinotaurs in my stead.",
+  "max": 111,
+  "tr": "Preciso de tempo para responder a carta dela. Lute contra rinotauros por mim."
+ },
+ {
+  "i": 101,
+  "en": "Please tell him that... I will always be with him in spirit.",
+  "max": 90,
+  "tr": "Por favor, diga a ele que... sempre estarei com ele em espírito."
+ },
+ {
+  "i": 102,
+  "en": "Many troops are suffering from the cold. Please hurry.",
+  "max": 81,
+  "tr": "Muitas tropas sofrem com o frio. Por favor, depressa."
+ },
+ {
+  "i": 103,
+  "en": "This Cavebloom better be in here...",
+  "max": 52,
+  "tr": "Tomara que a Flor da caverna esteja aqui..."
+ },
+ {
+  "i": 104,
+  "en": "Restoring Adoram forest requires your help.",
+  "max": 64,
+  "tr": "Restaurar Adoram Forest requer sua ajuda."
+ },
+ {
+  "i": 105,
+  "en": "Please find that darn son of mine, Momo.",
+  "max": 60,
+  "tr": "Por favor, ache aquele meu filho, Momo."
+ },
+ {
+  "i": 107,
+  "en": "Monsters appearing can't be good... I wonder what's happening?",
+  "max": 93,
+  "tr": "Monstros aparecendo não é bom sinal... o que estará acontecendo?"
+ },
+ {
+  "i": 108,
+  "en": "It's Bandit Luke... I left no trace so no one would know.",
+  "max": 85,
+  "tr": "É o bandido Luke... Não deixei rastros para ninguém saber."
+ },
+ {
+  "i": 109,
+  "en": "If you bring me my old Adas shoes... I promise never to steal again.",
+  "max": 102,
+  "tr": "Se me trouxer meus velhos tênis Adas... prometo nunca mais roubar."
+ },
+ {
+  "i": 110,
+  "en": "Cyclops leather is impossible to get now. The past or future, however...",
+  "max": 108,
+  "tr": "Couro de Ciclope é impossível de achar agora. Mas no passado ou no futuro..."
+ },
+ {
+  "i": 111,
+  "en": "Come find me if you ever need shoes, I'll give you an awesome deal.",
+  "max": 100,
+  "tr": "Me procure se precisar de tênis, faço um preço incrível."
+ },
+ {
+  "i": 113,
+  "en": "Adoram Forest Restoration effort is underway.",
+  "max": 67,
+  "tr": "A restauração de Adoram Forest está em andamento."
+ },
+ {
+  "i": 114,
+  "en": "Adoram Forest will regain its former beauty someday.",
+  "max": 78,
+  "tr": "Adoram Forest vai recuperar sua beleza um dia."
+ },
+ {
+  "i": 115,
+  "en": "I wouldn't have to stand here all day if it weren't for those dang monsters.",
+  "max": 114,
+  "tr": "Eu não teria que ficar aqui o dia todo se não fosse por esses malditos monstros."
+ },
+ {
+  "i": 116,
+  "en": "There are still too many of them... It'd be nice if you could defeat more.",
+  "max": 111,
+  "tr": "Ainda são muitos... Seria bom se você derrotasse mais."
+ },
+ {
+  "i": 117,
+  "en": "If you wander around the Hidden Dungeon long enough, you should find the slab inside a box.",
+  "max": 136,
+  "tr": "Se andar pelo Hidden Dungeon por tempo suficiente, achará a laje dentro de uma caixa."
+ },
+ {
+  "i": 121,
+  "en": "High Necromancers are all around Coelraum. Thank you for your effort.",
+  "max": 103,
+  "tr": "Há Necromantes superiores por toda Coelraum. Obrigado pelo esforço."
+ },
+ {
+  "i": 122,
+  "en": "Defeating High Necromancers are the key to rebuilding Coelraum.",
+  "max": 94,
+  "tr": "Derrotar os Necromantes superiores é a chave para reconstruir Coelraum."
+ },
+ {
+  "i": 123,
+  "en": "The tombstones of the White Gargoyles are necessary in rebuilding Coelraum.",
+  "max": 112,
+  "tr": "As lápides das Gárgulas brancas são necessárias para reconstruir Coelraum."
+ },
+ {
+  "i": 124,
+  "en": "We need more tombstones than we thought. If you can bring more, it will be a great help.",
+  "max": 132,
+  "tr": "Precisamos de mais lápides do que pensávamos. Se trouxer mais, ajudará muito."
+ },
+ {
+  "i": 125,
+  "en": "The Dark Realm is a dangerous place. Take care.",
+  "max": 70,
+  "tr": "O Dark Realm é um lugar perigoso. Cuide-se."
+ }
+]

@@ -2,7 +2,7 @@
  * @file  config.c
  * @brief Port settings + button bindings, see config.h.
  *
- * config.txt:   fps = 23 | 30, virtual_buttons = 0 | 100
+ * config.txt:   fps = 23 | 30, virtual_buttons = 0 | 100, language = EN | ES | PT
  * controls.txt: ACTION = BUTTON[, BUTTON...]   (NONE = unbound)
  */
 
@@ -13,6 +13,7 @@
 #include <ctype.h>
 #include <stdio.h>
 #include <string.h>
+#include <strings.h>
 
 extern void game_log(const char *fmt, ...);
 
@@ -25,6 +26,15 @@ int cfg_fps = 23;
 int cfg_frameskip_off = 0;
 int cfg_vbuttons_opacity = 100;
 uint32_t cfg_binds[ACT_COUNT];
+int cfg_lang = 0;
+
+/* Translation packs (scripts/zt1_lang.py) live in assets/<dir>/data/, see java.c. */
+static const struct { const char *key, *label, *dir; } langs[LANG_COUNT] = {
+    { "EN", "ENGLISH", NULL }, { "ES", "ESPANOL", "spa" }, { "PT", "PORTUGUES", "por" },
+};
+
+const char *config_lang_label(int lang) { return langs[lang].label; }
+const char *config_lang_dir(int lang) { return langs[lang].dir; }
 
 /* Key codes: NexusHal.java MH_KEY_* (the engine also accepts them from its own touch buttons). */
 static const struct { const char *id, *label; int hal; uint32_t def; } actions[ACT_COUNT] = {
@@ -119,6 +129,9 @@ void config_load(void) {
             if (!strcmp(key, "FPS")) cfg_fps = n == 30 ? 30 : 23;
             else if (!strcmp(key, "FRAMESKIP")) cfg_frameskip_off = n == 0;
             else if (!strcmp(key, "VIRTUAL_BUTTONS")) cfg_vbuttons_opacity = n > 0 ? 100 : 0;
+            else if (!strcmp(key, "LANGUAGE"))
+                for (int l = 0; l < LANG_COUNT; l++)
+                    if (!strcasecmp(val, langs[l].key)) cfg_lang = l;
         }
         fclose(f);
     }
@@ -133,7 +146,7 @@ void config_load(void) {
         }
         fclose(f);
     }
-    game_log("[CONFIG] fps=%d virtual_buttons=%d%%\n", cfg_fps, cfg_vbuttons_opacity);
+    game_log("[CONFIG] fps=%d virtual_buttons=%d%% lang=%s\n", cfg_fps, cfg_vbuttons_opacity, langs[cfg_lang].key);
 }
 
 void config_save(void) {
@@ -143,6 +156,7 @@ void config_save(void) {
         fprintf(f, "# 1 = AUTO (skip drawing only when the game falls behind), 0 = OFF\nframeskip = %d\n", !cfg_frameskip_off);
         fprintf(f, "# On-screen D-pad/action buttons opacity: 0 (hidden, still touchable) or 100\n"
                    "virtual_buttons = %d\n", cfg_vbuttons_opacity);
+        fprintf(f, "# Text language: EN, ES or PT (needs the translation pack)\nlanguage = %s\n", langs[cfg_lang].key);
         fclose(f);
     }
     f = fopen(CONTROLS_PATH, "w");

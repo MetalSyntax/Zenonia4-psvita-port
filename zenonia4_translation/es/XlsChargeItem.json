@@ -1,0 +1,187 @@
+[
+ {
+  "en": "200 ZEN",
+  "max": 213,
+  "tr": "200 ZEN"
+ },
+ {
+  "en": "1100 ZEN!N(!cFFFF00100 ZEN !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "1100 ZEN!N(!cFFFF00100 ZEN !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "5800 ZEN!N(!cFFFF00800 ZEN !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "5800 ZEN!N(!cFFFF00800 ZEN !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "12000 ZEN!N(!cFFFF002000 ZEN !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "12000 ZEN!N(!cFFFF002000 ZEN !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "39000 ZEN!N(!cFFFF009000 ZEN !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "39000 ZEN!N(!cFFFF009000 ZEN !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "70000 ZEN!N(!cFFFF0020000 ZEN !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "70000 ZEN!N(!cFFFF0020000 ZEN !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "50000 GOLD",
+  "max": 213,
+  "tr": "50000 ORO"
+ },
+ {
+  "en": "150000 GOLD!N(!cFFFF0050000 GOLD !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "150000 ORO!N(!cFFFF0050000 ORO !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "Level appropriate item x1 (Minimum Magic Class)",
+  "max": 213,
+  "tr": "Objeto acorde a tu nivel x1 (Clase mínima: Mágico)"
+ },
+ {
+  "en": "[LVL.10] Challenger set (Weapon/Helmet/Armor)",
+  "max": 213,
+  "tr": "[LVL.10] Conjunto de Retador (Arma/Casco/Armadura)"
+ },
+ {
+  "en": "[LVL.50] Guardian Set (Weapon/Helmet/Armor)",
+  "max": 213,
+  "tr": "[LVL.50] Conjunto de Guardián (Arma/Casco/Armadura)"
+ },
+ {
+  "en": "[LVL.96] Absolute Set (Weapon/Helmet/Armor)",
+  "max": 213,
+  "tr": "[LVL.96] Conjunto Absoluto (Arma/Casco/Armadura)"
+ },
+ {
+  "en": "Origin of Life x20/Two Way Portal x20/Random Treasure x5/5 slot bag x1",
+  "max": 213,
+  "tr": "Origen de la Vida x20/Portal de ida y vuelta x20/Tesoro aleatorio x5/Bolsa de 5 espacios x1"
+ },
+ {
+  "en": "Restoration Scroll x5 /Deluxe Magic Dust x10",
+  "max": 213,
+  "tr": "Pergamino de restauración x5 /Polvo mágico de lujo x10"
+ },
+ {
+  "en": "Increase equipable item stat by 10%",
+  "max": 213,
+  "tr": "Aumenta los atributos del objeto equipable un 10%"
+ },
+ {
+  "en": "Resets skill point distribution.",
+  "max": 213,
+  "tr": "Reinicia la distribución de puntos de habilidad."
+ },
+ {
+  "en": "Resets stat point distribution.",
+  "max": 213,
+  "tr": "Reinicia la distribución de puntos de atributo."
+ },
+ {
+  "en": "Can add players of higher levels as partners.",
+  "max": 213,
+  "tr": "Permite agregar como compañeros a jugadores de mayor nivel."
+ },
+ {
+  "en": "Allows for extraction of Rune/Skillstones regardless of sync gauge.",
+  "max": 213,
+  "tr": "Permite extraer runas/piedras de habilidad sin importar la barra de sincronía."
+ },
+ {
+  "en": "Increases chances of successful Refine/Combine by 30%",
+  "max": 213,
+  "tr": "Aumenta la probabilidad de éxito al Refinar/Combinar un 30%"
+ },
+ {
+  "en": "Bag expansion (5 slots)",
+  "max": 213,
+  "tr": "Ampliación de bolsa (5 espacios)"
+ },
+ {
+  "en": "Bag expansion (45 slots)",
+  "max": 213,
+  "tr": "Ampliación de bolsa (45 espacios)"
+ },
+ {
+  "en": "Bank expansion (5 slots)",
+  "max": 213,
+  "tr": "Ampliación del banco (5 espacios)"
+ },
+ {
+  "en": "Bank expansion (25 slots)",
+  "max": 213,
+  "tr": "Ampliación del banco (25 espacios)"
+ },
+ {
+  "en": "Revive without penalty (HP&SP complete restore)",
+  "max": 213,
+  "tr": "Revive sin penalización (restaura HP&SP por completo)"
+ },
+ {
+  "en": "Identifies unknown items.",
+  "max": 213,
+  "tr": "Identifica objetos desconocidos."
+ },
+ {
+  "en": "Restores destroyed items.",
+  "max": 213,
+  "tr": "Restaura objetos destruidos."
+ },
+ {
+  "en": "Two way portal (Can goto saved area and return)",
+  "max": 213,
+  "tr": "Portal de ida y vuelta (ve al área guardada y regresa)"
+ },
+ {
+  "en": "50% increase in EXP gain (6 in-game days and nights)",
+  "max": 213,
+  "tr": "50% incremento de EXP obtenida (6 días y noches del juego)"
+ },
+ {
+  "en": "Fairy will pick up items for you. (Permanent)",
+  "max": 213,
+  "tr": "El hada recogerá objetos por ti. (Permanente)"
+ },
+ {
+  "en": "Neverending durability",
+  "max": 213,
+  "tr": "Durabilidad infinita"
+ },
+ {
+  "en": "Perform Blacksmith tasks anywhere. (Permanent)",
+  "max": 213,
+  "tr": "Usa la herrería en cualquier lugar. (Permanente)"
+ },
+ {
+  "en": "Allows entry into the ABYSS at allowed times.",
+  "max": 213,
+  "tr": "Permite entrar al ABYSS en los horarios permitidos."
+ },
+ {
+  "en": "Allows unlimited entry into the ABYSS when allowed.",
+  "max": 213,
+  "tr": "Permite entrar al ABYSS sin límite cuando esté abierto."
+ },
+ {
+  "en": "Increase an item refinement by 3.",
+  "max": 213,
+  "tr": "Aumenta en 3 el refinamiento de un objeto."
+ },
+ {
+  "en": "500000 GOLD!N(!cFFFF00250000 GOLD !cFFFFFFBonus included)",
+  "max": 213,
+  "tr": "500000 ORO!N(!cFFFF00250000 ORO !cFFFFFFde bono incluidos)"
+ },
+ {
+  "en": "Level appropriate item x1 (Minimum Epic Class)",
+  "max": 213,
+  "tr": "Objeto acorde a tu nivel x1 (Clase mínima: Épico)"
+ }
+]

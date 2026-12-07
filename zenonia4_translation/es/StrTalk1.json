@@ -1,0 +1,230 @@
+[
+ {
+  "i": 2,
+  "en": "Will you hurry it up? Every minute counts!",
+  "max": 63,
+  "tr": "¿Puedes darte prisa? ¡Cada minuto cuenta!"
+ },
+ {
+  "i": 3,
+  "en": "The Royal Guard isn't what it used to be... we need all the help we can get.",
+  "max": 114,
+  "tr": "La Guardia Real ya no es lo que era... necesitamos toda la ayuda posible."
+ },
+ {
+  "i": 4,
+  "en": "Better watch your back... I don't trust you at all.",
+  "max": 76,
+  "tr": "Mejor cuídate la espalda... No confío en ti para nada."
+ },
+ {
+  "i": 5,
+  "en": "This war feels strange... moreso than the others.",
+  "max": 73,
+  "tr": "Esta guerra se siente extraña... más que las otras."
+ },
+ {
+  "i": 9,
+  "en": "Don't let Chael get to you.",
+  "max": 40,
+  "tr": "No dejes que Chael te afecte."
+ },
+ {
+  "i": 10,
+  "en": "It's an honor to be a part of the Royal Guard.",
+  "max": 69,
+  "tr": "Es un honor ser parte de la Guardia Real."
+ },
+ {
+  "i": 11,
+  "en": "Respect will come with dedication.",
+  "max": 51,
+  "tr": "El respeto llega con la dedicación."
+ },
+ {
+  "i": 13,
+  "en": "Ol Morpice... I wonder how he's doing?",
+  "max": 57,
+  "tr": "El viejo Morpice... ¿cómo estará?"
+ },
+ {
+  "i": 16,
+  "en": "Don't ever go to the Eastern Forest.",
+  "max": 54,
+  "tr": "Nunca vayas al Bosque del Este."
+ },
+ {
+  "i": 22,
+  "en": "(He's badly hurt... it may be too late.)",
+  "max": 60,
+  "tr": "(Está muy herido... quizá sea tarde.)"
+ },
+ {
+  "i": 23,
+  "en": "Did you find the child?",
+  "max": 35,
+  "tr": "¿Encontraste al niño?"
+ },
+ {
+  "i": 24,
+  "en": "I can never forget the pain of my youth.",
+  "max": 60,
+  "tr": "Nunca olvidaré el dolor de mi juventud."
+ },
+ {
+  "i": 26,
+  "en": "Many guards are injured...",
+  "max": 39,
+  "tr": "Muchos guardias están heridos..."
+ },
+ {
+  "i": 28,
+  "en": "My son went out hunting... I hope he's okay!",
+  "max": 66,
+  "tr": "Mi hijo salió de caza... ¡espero que esté bien!"
+ },
+ {
+  "i": 30,
+  "en": "Kukuri ran off to the forest to the East...",
+  "max": 64,
+  "tr": "Kukuri huyó al bosque del este..."
+ },
+ {
+  "i": 43,
+  "en": "Thanks to the Heavenly Tribe, Deva Castle evolved into a major city.",
+  "max": 102,
+  "tr": "Gracias a la Tribu Celestial, Deva Castle se volvió una gran ciudad."
+ },
+ {
+  "i": 62,
+  "en": "Defeating the Dark forces is our mission.",
+  "max": 61,
+  "tr": "Derrotar a las fuerzas oscuras es nuestra misión."
+ },
+ {
+  "i": 70,
+  "en": "Test your might at the Arena.",
+  "max": 43,
+  "tr": "Pon a prueba tu fuerza en la Arena."
+ },
+ {
+  "i": 109,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "El camino se divide en dos, pero solo uno es cierto."
+ },
+ {
+  "i": 110,
+  "en": "Turn back if you fear death.",
+  "max": 42,
+  "tr": "Regresa si temes a la muerte."
+ },
+ {
+  "i": 112,
+  "en": "(A soldier is lying on the ground.)",
+  "max": 52,
+  "tr": "(Hay un soldado tendido en el suelo.)"
+ },
+ {
+  "i": 113,
+  "en": "Welcome to the peaceful town of Adonis.",
+  "max": 58,
+  "tr": "Bienvenido al pacífico Town of Adonis."
+ },
+ {
+  "i": 115,
+  "en": "Hunting diligently just may reward you with fine weapons.",
+  "max": 85,
+  "tr": "Cazar con empeño puede darte buenas armas."
+ },
+ {
+  "i": 116,
+  "en": "Victories at the Arena yield fine items.",
+  "max": 60,
+  "tr": "Las victorias en la Arena dan buenos objetos."
+ },
+ {
+  "i": 117,
+  "en": "Strange happenings have been occurring near the forest.",
+  "max": 82,
+  "tr": "Han pasado cosas extrañas cerca del bosque."
+ },
+ {
+  "i": 121,
+  "en": "It was thanks to the Holy Knights that we were able to survive this long.",
+  "max": 109,
+  "tr": "Gracias a los Caballeros Sagrados pudimos sobrevivir tanto tiempo."
+ },
+ {
+  "i": 122,
+  "en": "Protecting the kingdom is a task for every citizen.",
+  "max": 76,
+  "tr": "Proteger el reino es tarea de cada ciudadano."
+ },
+ {
+  "i": 125,
+  "en": "The first step of something great will soon be complete.",
+  "max": 84,
+  "tr": "El primer paso de algo grande pronto estará completo."
+ },
+ {
+  "i": 127,
+  "en": "I no longer receive notes from my husband at Aria castle.",
+  "max": 85,
+  "tr": "Ya no recibo notas de mi esposo en Aria Castle."
+ },
+ {
+  "i": 128,
+  "en": "I miss my family. Woosah....",
+  "max": 42,
+  "tr": "Extraño a mi familia. Uf...."
+ },
+ {
+  "i": 130,
+  "en": "The sudden attacks left many of our troops wounded and hurt.",
+  "max": 90,
+  "tr": "Los ataques repentinos dejaron muchas tropas heridas."
+ },
+ {
+  "i": 132,
+  "en": "Momo should be okay, right?",
+  "max": 40,
+  "tr": "Momo estará bien, ¿verdad?"
+ },
+ {
+  "i": 135,
+  "en": "I'm happy Adas shoes have been a huge hit.",
+  "max": 63,
+  "tr": "Me alegra que los zapatos Adas sean un gran éxito."
+ },
+ {
+  "i": 136,
+  "en": "(An old battered necklace. I wonder who it belongs to?)",
+  "max": 82,
+  "tr": "(Un collar viejo y gastado. ¿De quién será?)"
+ },
+ {
+  "i": 145,
+  "en": "I'll get my revenge once I grow up.",
+  "max": 52,
+  "tr": "Me vengaré cuando sea grande."
+ },
+ {
+  "i": 146,
+  "en": "The Blacksmith will tell you more about refining.",
+  "max": 73,
+  "tr": "El Herrero te contará más sobre el refinado."
+ },
+ {
+  "i": 147,
+  "en": "I can't wait to return to Coelraum.",
+  "max": 52,
+  "tr": "Ya quiero volver a Coelraum."
+ },
+ {
+  "i": 148,
+  "en": "To use the portal, activate the lever next to it!",
+  "max": 73,
+  "tr": "Para usar el portal, ¡activa la palanca de al lado!"
+ }
+]

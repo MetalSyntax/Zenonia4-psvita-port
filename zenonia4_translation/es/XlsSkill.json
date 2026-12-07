@@ -1,0 +1,757 @@
+[
+ {
+  "en": "Armor Break",
+  "max": 27,
+  "tr": "Rompearmaduras"
+ },
+ {
+  "en": "Line Drive",
+  "max": 27,
+  "tr": "Embestida lineal"
+ },
+ {
+  "en": "Sword Wave",
+  "max": 27,
+  "tr": "Onda de espada"
+ },
+ {
+  "en": "Battle Howl",
+  "max": 27,
+  "tr": "Grito de batalla"
+ },
+ {
+  "en": "Earth Break",
+  "max": 27,
+  "tr": "Quiebratierra"
+ },
+ {
+  "en": "Whirlwind",
+  "max": 27,
+  "tr": "Torbellino"
+ },
+ {
+  "en": "Blackhole Sting",
+  "max": 27,
+  "tr": "Aguijón agujero negro"
+ },
+ {
+  "en": "Avatar",
+  "max": 27,
+  "tr": "Avatar"
+ },
+ {
+  "en": "Defensive Stance",
+  "max": 27,
+  "tr": "Postura defensiva"
+ },
+ {
+  "en": "Wide Stance",
+  "max": 27,
+  "tr": "Postura amplia"
+ },
+ {
+  "en": "Sacrifice",
+  "max": 27,
+  "tr": "Sacrificio"
+ },
+ {
+  "en": "Scale Aura",
+  "max": 27,
+  "tr": "Aura de escamas"
+ },
+ {
+  "en": "Dragon Aura",
+  "max": 27,
+  "tr": "Aura de dragón"
+ },
+ {
+  "en": "Potion Plus",
+  "max": 27,
+  "tr": "Poción plus"
+ },
+ {
+  "en": "Concentration",
+  "max": 27,
+  "tr": "Concentración"
+ },
+ {
+  "en": "Sword Skill",
+  "max": 27,
+  "tr": "Maestría con espada"
+ },
+ {
+  "en": "Strerngthening",
+  "max": 27,
+  "tr": "Fortalecimiento"
+ },
+ {
+  "en": "Explosiveness",
+  "max": 27,
+  "tr": "Explosividad"
+ },
+ {
+  "en": "Furious Speed",
+  "max": 27,
+  "tr": "Velocidad furiosa"
+ },
+ {
+  "en": "Power Link",
+  "max": 27,
+  "tr": "Enlace de poder"
+ },
+ {
+  "en": "Defense Skill",
+  "max": 27,
+  "tr": "Maestría defensiva"
+ },
+ {
+  "en": "Area Zero",
+  "max": 27,
+  "tr": "Zona cero"
+ },
+ {
+  "en": "Shadowstep",
+  "max": 27,
+  "tr": "Paso sombrío"
+ },
+ {
+  "en": "Windcutter",
+  "max": 27,
+  "tr": "Cortaviento"
+ },
+ {
+  "en": "Exploding Sword",
+  "max": 27,
+  "tr": "Espada explosiva"
+ },
+ {
+  "en": "Dance of Wind",
+  "max": 27,
+  "tr": "Danza del viento"
+ },
+ {
+  "en": "Invisible Technique",
+  "max": 27,
+  "tr": "Técnica invisible"
+ },
+ {
+  "en": "Blade Windmill",
+  "max": 27,
+  "tr": "Molino de cuchillas"
+ },
+ {
+  "en": "Dance of Sura",
+  "max": 27,
+  "tr": "Danza de Sura"
+ },
+ {
+  "en": "Mysterious Shadow",
+  "max": 27,
+  "tr": "Sombra misteriosa"
+ },
+ {
+  "en": "Shadow Move",
+  "max": 27,
+  "tr": "Movimiento sombrío"
+ },
+ {
+  "en": "Cloak of Shadows",
+  "max": 27,
+  "tr": "Manto de sombras"
+ },
+ {
+  "en": "Quickness",
+  "max": 27,
+  "tr": "Rapidez"
+ },
+ {
+  "en": "Vampiric Aura",
+  "max": 27,
+  "tr": "Aura vampírica"
+ },
+ {
+  "en": "Evasion",
+  "max": 27,
+  "tr": "Evasión"
+ },
+ {
+  "en": "Malice",
+  "max": 27,
+  "tr": "Malicia"
+ },
+ {
+  "en": "Forged Edge",
+  "max": 27,
+  "tr": "Filo forjado"
+ },
+ {
+  "en": "Proficiency",
+  "max": 27,
+  "tr": "Pericia"
+ },
+ {
+  "en": "Dark Shadow",
+  "max": 27,
+  "tr": "Sombra oscura"
+ },
+ {
+  "en": "Conditioning",
+  "max": 27,
+  "tr": "Acondicionamiento"
+ },
+ {
+  "en": "Wrath",
+  "max": 27,
+  "tr": "Ira"
+ },
+ {
+  "en": "Slow Shot",
+  "max": 27,
+  "tr": "Disparo lento"
+ },
+ {
+  "en": "Activate TK-X2",
+  "max": 27,
+  "tr": "Activar TK-X2"
+ },
+ {
+  "en": "Reflect Shot",
+  "max": 27,
+  "tr": "Disparo reflejo"
+ },
+ {
+  "en": "Charge Shot",
+  "max": 27,
+  "tr": "Disparo cargado"
+ },
+ {
+  "en": "Extreme Kill",
+  "max": 27,
+  "tr": "Muerte extrema"
+ },
+ {
+  "en": "Lightning Bolt",
+  "max": 27,
+  "tr": "Relámpago"
+ },
+ {
+  "en": "Concentrated shot",
+  "max": 27,
+  "tr": "Disparo concentrado"
+ },
+ {
+  "en": "Temptation Explosion",
+  "max": 27,
+  "tr": "Explosión de tentación"
+ },
+ {
+  "en": "Cannon Booster",
+  "max": 27,
+  "tr": "Potenciador de cañón"
+ },
+ {
+  "en": "Sonic Wave",
+  "max": 27,
+  "tr": "Onda sónica"
+ },
+ {
+  "en": "Electric Shield",
+  "max": 27,
+  "tr": "Escudo eléctrico"
+ },
+ {
+  "en": "Thunderbolt",
+  "max": 27,
+  "tr": "Rayo fulminante"
+ },
+ {
+  "en": "Agility",
+  "max": 27,
+  "tr": "Agilidad"
+ },
+ {
+  "en": "Scope",
+  "max": 27,
+  "tr": "Mira"
+ },
+ {
+  "en": "Fast Skill",
+  "max": 27,
+  "tr": "Habilidad rápida"
+ },
+ {
+  "en": "Psychic Link",
+  "max": 27,
+  "tr": "Enlace psíquico"
+ },
+ {
+  "en": "Upgrade Weapon",
+  "max": 27,
+  "tr": "Mejorar arma"
+ },
+ {
+  "en": "Force Weapon",
+  "max": 27,
+  "tr": "Arma de fuerza"
+ },
+ {
+  "en": "Fatal Shot",
+  "max": 27,
+  "tr": "Disparo fatal"
+ },
+ {
+  "en": "Serpent Totem",
+  "max": 27,
+  "tr": "Tótem serpiente"
+ },
+ {
+  "en": "Spirit Bear",
+  "max": 27,
+  "tr": "Oso espiritual"
+ },
+ {
+  "en": "Entangling Roots",
+  "max": 27,
+  "tr": "Raíces enredadoras"
+ },
+ {
+  "en": "Lightning Chain",
+  "max": 27,
+  "tr": "Cadena de rayos"
+ },
+ {
+  "en": "Firewall",
+  "max": 27,
+  "tr": "Muro de fuego"
+ },
+ {
+  "en": "Spirit Crash",
+  "max": 27,
+  "tr": "Choque espiritual"
+ },
+ {
+  "en": "Hurricane Shot",
+  "max": 27,
+  "tr": "Disparo huracán"
+ },
+ {
+  "en": "Tree of Restoration",
+  "max": 27,
+  "tr": "Árbol de restauración"
+ },
+ {
+  "en": "Thorn Wall",
+  "max": 27,
+  "tr": "Muro de espinas"
+ },
+ {
+  "en": "Fire Step",
+  "max": 27,
+  "tr": "Paso de fuego"
+ },
+ {
+  "en": "Power Command",
+  "max": 27,
+  "tr": "Orden de poder"
+ },
+ {
+  "en": "Nature's Fury",
+  "max": 27,
+  "tr": "Furia natural"
+ },
+ {
+  "en": "Ancestral Wisdom",
+  "max": 27,
+  "tr": "Sabiduría ancestral"
+ },
+ {
+  "en": "Survival Instinct",
+  "max": 27,
+  "tr": "Instinto de supervivencia"
+ },
+ {
+  "en": "Feral Skin",
+  "max": 27,
+  "tr": "Piel salvaje"
+ },
+ {
+  "en": "Nature's Grace",
+  "max": 27,
+  "tr": "Gracia natural"
+ },
+ {
+  "en": "Untamed Recovery",
+  "max": 27,
+  "tr": "Recuperación salvaje"
+ },
+ {
+  "en": "Tenacity",
+  "max": 27,
+  "tr": "Tenacidad"
+ },
+ {
+  "en": "Heaven's Blessing",
+  "max": 27,
+  "tr": "Bendición celestial"
+ },
+ {
+  "en": "Wind Blessing",
+  "max": 27,
+  "tr": "Bendición del viento"
+ },
+ {
+  "en": "Earth's Blessing",
+  "max": 27,
+  "tr": "Bendición de la tierra"
+ },
+ {
+  "en": "Ocean's Blessing",
+  "max": 27,
+  "tr": "Bendición del océano"
+ },
+ {
+  "en": "Letter of Courage",
+  "max": 27,
+  "tr": "Carta de valor"
+ },
+ {
+  "en": "Letter of Brilliance",
+  "max": 27,
+  "tr": "Carta de brillantez"
+ },
+ {
+  "en": "Letter of Leadership",
+  "max": 27,
+  "tr": "Carta de liderazgo"
+ },
+ {
+  "en": "Guardian Light",
+  "max": 27,
+  "tr": "Luz guardiana"
+ },
+ {
+  "en": "Heavenly Light",
+  "max": 27,
+  "tr": "Luz celestial"
+ },
+ {
+  "en": "Absolute Light",
+  "max": 27,
+  "tr": "Luz absoluta"
+ },
+ {
+  "en": "Healing Flame",
+  "max": 27,
+  "tr": "Llama sanadora"
+ },
+ {
+  "en": "Vampiric Flame",
+  "max": 27,
+  "tr": "Llama vampírica"
+ },
+ {
+  "en": "Awakening Flame",
+  "max": 27,
+  "tr": "Llama del despertar"
+ },
+ {
+  "en": "Full (STR)",
+  "max": 27,
+  "tr": "Plena (FUE)"
+ },
+ {
+  "en": "Full (DEX)",
+  "max": 27,
+  "tr": "Plena (DES)"
+ },
+ {
+  "en": "Full (CON)",
+  "max": 27,
+  "tr": "Plena (CON)"
+ },
+ {
+  "en": "Full (INT)",
+  "max": 27,
+  "tr": "Plena (INT)"
+ },
+ {
+  "en": "Full (CRI)",
+  "max": 27,
+  "tr": "Plena (CRI)"
+ },
+ {
+  "en": "Full (EVA)",
+  "max": 27,
+  "tr": "Plena (EVA)"
+ },
+ {
+  "en": "Full (Cool Time)",
+  "max": 27,
+  "tr": "Plena (Enfriamiento)"
+ },
+ {
+  "en": "Full (Consume SP)",
+  "max": 27,
+  "tr": "Plena (Gasto de SP)"
+ },
+ {
+  "en": "Full (Protection)",
+  "max": 27,
+  "tr": "Plena (Protección)"
+ },
+ {
+  "en": "Full (Reflection)",
+  "max": 27,
+  "tr": "Plena (Reflejo)"
+ },
+ {
+  "en": "Full (HP Recovery)",
+  "max": 27,
+  "tr": "Plena (Recup. HP)"
+ },
+ {
+  "en": "Full (SP Recovery)",
+  "max": 27,
+  "tr": "Plena (Recup. SP)"
+ },
+ {
+  "en": "Full (All Stat)",
+  "max": 27,
+  "tr": "Plena (Todo atributo)"
+ },
+ {
+  "en": "Flamethrower",
+  "max": 27,
+  "tr": "Lanzallamas"
+ },
+ {
+  "en": "Negative Aura (Actual)",
+  "max": 27,
+  "tr": "Aura negativa (real)"
+ },
+ {
+  "en": "Hell Fireball Self Destruct",
+  "max": 27,
+  "tr": "Autodestrucción ígnea"
+ },
+ {
+  "en": "Flamethrower (Always)",
+  "max": 27,
+  "tr": "Lanzallamas (siempre)"
+ },
+ {
+  "en": "Cure Totem 1",
+  "max": 27,
+  "tr": "Tótem curativo 1"
+ },
+ {
+  "en": "Cure Totem 2",
+  "max": 27,
+  "tr": "Tótem curativo 2"
+ },
+ {
+  "en": "Cure Totem 3",
+  "max": 27,
+  "tr": "Tótem curativo 3"
+ },
+ {
+  "en": "Dark Healing",
+  "max": 27,
+  "tr": "Curación oscura"
+ },
+ {
+  "en": "Dark Summoning",
+  "max": 27,
+  "tr": "Invocación oscura"
+ },
+ {
+  "en": "Boss Quad Buff",
+  "max": 27,
+  "tr": "Mejora cuádruple jefe"
+ },
+ {
+  "en": "Leg Kick",
+  "max": 27,
+  "tr": "Patada"
+ },
+ {
+  "en": "Leg Restore",
+  "max": 27,
+  "tr": "Restaurar pierna"
+ },
+ {
+  "en": "Maggot Charge",
+  "max": 27,
+  "tr": "Carga de larva"
+ },
+ {
+  "en": "Lightning Chain 2",
+  "max": 27,
+  "tr": "Cadena de rayos 2"
+ },
+ {
+  "en": "Death Chain 2",
+  "max": 27,
+  "tr": "Cadena mortal 2"
+ },
+ {
+  "en": "Electric Prison",
+  "max": 27,
+  "tr": "Prisión eléctrica"
+ },
+ {
+  "en": "Dark Chamber",
+  "max": 27,
+  "tr": "Cámara oscura"
+ },
+ {
+  "en": "Dark Regeneration",
+  "max": 27,
+  "tr": "Regeneración oscura"
+ },
+ {
+  "en": "Power Axe",
+  "max": 27,
+  "tr": "Hacha poderosa"
+ },
+ {
+  "en": "Axe Stomp",
+  "max": 27,
+  "tr": "Pisotón de hacha"
+ },
+ {
+  "en": "Power up",
+  "max": 27,
+  "tr": "Potenciar"
+ },
+ {
+  "en": "Hellfire Ball",
+  "max": 27,
+  "tr": "Bola de fuego infernal"
+ },
+ {
+  "en": "Hellfire Wall",
+  "max": 27,
+  "tr": "Muro de fuego infernal"
+ },
+ {
+  "en": "Hell Meteor",
+  "max": 27,
+  "tr": "Meteoro infernal"
+ },
+ {
+  "en": "Death Charge",
+  "max": 27,
+  "tr": "Carga mortal"
+ },
+ {
+  "en": "Death Hook",
+  "max": 27,
+  "tr": "Gancho mortal"
+ },
+ {
+  "en": "Death Blaze",
+  "max": 27,
+  "tr": "Llamarada mortal"
+ },
+ {
+  "en": "Dark Door",
+  "max": 27,
+  "tr": "Puerta oscura"
+ },
+ {
+  "en": "Dark Pillar",
+  "max": 27,
+  "tr": "Pilar oscuro"
+ },
+ {
+  "en": "Erase",
+  "max": 27,
+  "tr": "Borrar"
+ },
+ {
+  "en": "Call Golem",
+  "max": 27,
+  "tr": "Llamar gólem"
+ },
+ {
+  "en": "Rockslide",
+  "max": 27,
+  "tr": "Derrumbe"
+ },
+ {
+  "en": "Ensnare Shot",
+  "max": 27,
+  "tr": "Disparo atrapante"
+ },
+ {
+  "en": "Flame Pillar",
+  "max": 27,
+  "tr": "Pilar de llamas"
+ },
+ {
+  "en": "Dark Swarm",
+  "max": 27,
+  "tr": "Enjambre oscuro"
+ },
+ {
+  "en": "Strange Escape",
+  "max": 27,
+  "tr": "Escape extraño"
+ },
+ {
+  "en": "Hiding Escape",
+  "max": 27,
+  "tr": "Escape oculto"
+ },
+ {
+  "en": "Fixed Recovery",
+  "max": 27,
+  "tr": "Recuperación fija"
+ },
+ {
+  "en": "Wide",
+  "max": 27,
+  "tr": "Amplio"
+ },
+ {
+  "en": "Explosion",
+  "max": 27,
+  "tr": "Explosión"
+ },
+ {
+  "en": "Quickness 2",
+  "max": 27,
+  "tr": "Rapidez 2"
+ },
+ {
+  "en": "Melee_Stun",
+  "max": 27,
+  "tr": "Cuerpo a cuerpo: aturdir"
+ },
+ {
+  "en": "Melee_Silence",
+  "max": 27,
+  "tr": "Cuerpo a cuerpo: silencio"
+ },
+ {
+  "en": "Melee_Ensnare",
+  "max": 27,
+  "tr": "Cuerpo a cuerpo: atrapar"
+ },
+ {
+  "en": "Melee_Addiction",
+  "max": 27,
+  "tr": "Cuerpo a cuerpo: adicción"
+ },
+ {
+  "en": "Melee_Attack Decrease",
+  "max": 27,
+  "tr": "C. a c.: ataque reducido"
+ },
+ {
+  "en": "Melee_Defense Decrease",
+  "max": 27,
+  "tr": "C. a c.: defensa reducida"
+ }
+]

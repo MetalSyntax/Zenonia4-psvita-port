@@ -1,0 +1,254 @@
+[
+ {
+  "i": 1,
+  "en": "Don’t ever goto the deep part of Eraes Forest!",
+  "max": 70,
+  "tr": "Nunca vá para o fundo de Eraes Forest!"
+ },
+ {
+  "i": 10,
+  "en": "Is the fairy.. healthy?",
+  "max": 35,
+  "tr": "A fada.. está bem?"
+ },
+ {
+  "i": 11,
+  "en": "What?! *Tear* My husband is dead, and... you haven't found the baby? *sniff* Please help... just the baby even...",
+  "max": 169,
+  "tr": "O quê?! *Choro* Meu marido morreu e... você não achou o bebê? *snif* Por favor, ajude... pelo menos o bebê..."
+ },
+ {
+  "i": 25,
+  "en": "If the situation gets hairy.. run away.",
+  "max": 58,
+  "tr": "Se a coisa ficar feia.. fuja."
+ },
+ {
+  "i": 29,
+  "en": "The area is secure.",
+  "max": 31,
+  "tr": "A área está segura."
+ },
+ {
+  "i": 30,
+  "en": "Just where have you been snooping around? ",
+  "max": 63,
+  "tr": "Onde você andou bisbilhotando?"
+ },
+ {
+  "i": 31,
+  "en": "Hey, you! Oh, never mind.. You looked familiar.",
+  "max": 70,
+  "tr": "Ei, você! Ah, deixa pra lá.. Você parecia familiar."
+ },
+ {
+  "i": 32,
+  "en": "Did you find Morpice? Hmm... not yet huh.",
+  "max": 61,
+  "tr": "Achou Morpice? Hmm... ainda não, né?"
+ },
+ {
+  "i": 41,
+  "en": "Seeing you reminds me of.. no, nevermind. That would be impossible.",
+  "max": 100,
+  "tr": "Ver você me lembra.. não, esquece. Seria impossível."
+ },
+ {
+  "i": 44,
+  "en": "I'll give you a great rate, rest a while!",
+  "max": 61,
+  "tr": "Faço um ótimo preço, descanse um pouco!"
+ },
+ {
+  "i": 45,
+  "en": "Change the future so we may save Morpice.",
+  "max": 61,
+  "tr": "Mude o futuro para salvarmos Morpice."
+ },
+ {
+  "i": 50,
+  "en": "What's the current situation?",
+  "max": 43,
+  "tr": "Qual é a situação atual?"
+ },
+ {
+  "i": 52,
+  "en": "Thanks to you, things are looking up.",
+  "max": 55,
+  "tr": "Graças a você, as coisas estão melhorando."
+ },
+ {
+  "i": 57,
+  "en": "Sir Regret, take care.",
+  "max": 34,
+  "tr": "Sir Regret, cuide-se."
+ },
+ {
+  "i": 62,
+  "en": "So nice to see a healthy face around. The Heavenly Realm will be fine.",
+  "max": 105,
+  "tr": "Que bom ver um rosto saudável por aqui. O Heavenly Realm ficará bem."
+ },
+ {
+  "i": 77,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "A estrada se divide em duas, mas só uma é verdadeira."
+ },
+ {
+  "i": 78,
+  "en": "If you wish to pass, inspect the surrounding maps carefully.",
+  "max": 90,
+  "tr": "Se quer passar, examine bem os mapas ao redor."
+ },
+ {
+  "i": 84,
+  "en": "My son is doing a lot better. Thanks.",
+  "max": 55,
+  "tr": "Meu filho está bem melhor. Obrigada."
+ },
+ {
+  "i": 85,
+  "en": "Only by securing a victory, do you receive rewards.",
+  "max": 76,
+  "tr": "Só com a vitória se ganham recompensas."
+ },
+ {
+  "i": 86,
+  "en": "Thank you for finding Kukuri.",
+  "max": 43,
+  "tr": "Obrigado por achar Kukuri."
+ },
+ {
+  "i": 87,
+  "en": "My husband is back to normal now. We are both grateful.",
+  "max": 82,
+  "tr": "Meu marido voltou ao normal. Nós dois agradecemos."
+ },
+ {
+  "i": 88,
+  "en": "High quality equipment will definitely be an asset in your travels.",
+  "max": 100,
+  "tr": "Equipamento de alta qualidade certamente ajudará em suas viagens."
+ },
+ {
+  "i": 89,
+  "en": "How can we wipe monsters from our kingdom?",
+  "max": 63,
+  "tr": "Como podemos varrer os monstros do reino?"
+ },
+ {
+  "i": 90,
+  "en": "I will repay your act of kindness someday, when I'm an adult.",
+  "max": 91,
+  "tr": "Um dia vou retribuir sua bondade, quando for adulto."
+ },
+ {
+  "i": 91,
+  "en": "You have been a great asset to the Royal Guard, you have our gratitude.",
+  "max": 106,
+  "tr": "Você foi de grande ajuda à Guarda Real, tem nossa gratidão."
+ },
+ {
+  "i": 95,
+  "en": "I congratulate you on safely completing your training.",
+  "max": 81,
+  "tr": "Parabéns por concluir seu treinamento em segurança."
+ },
+ {
+  "i": 96,
+  "en": "Ehgegeg - I feel like I added a good 10 years to my life...",
+  "max": 88,
+  "tr": "Hehehe - Sinto que ganhei uns bons 10 anos de vida..."
+ },
+ {
+  "i": 97,
+  "en": "Johnny Runner white will be an inspiration to all those wearied by the war.",
+  "max": 112,
+  "tr": "O Johnny Runner branco vai inspirar todos os cansados da guerra."
+ },
+ {
+  "i": 98,
+  "en": "What titles will you be given? I am sincerely curious as to what kind of hero you will become.",
+  "max": 141,
+  "tr": "Que títulos você receberá? Tenho real curiosidade em saber que tipo de herói você será."
+ },
+ {
+  "i": 99,
+  "en": "Is my husband doing well? ",
+  "max": 39,
+  "tr": "Meu marido está bem?"
+ },
+ {
+  "i": 101,
+  "en": "The second this war is over, I am running home to my wife.",
+  "max": 87,
+  "tr": "Assim que esta guerra acabar, vou correndo para casa ver minha esposa."
+ },
+ {
+  "i": 102,
+  "en": "We will no longer lose troops to this unrelenting cold. Thank you for your help.",
+  "max": 120,
+  "tr": "Não perderemos mais tropas para este frio implacável. Obrigado pela ajuda."
+ },
+ {
+  "i": 103,
+  "en": "Soon, our guards will be in good health and be able to guard the town.",
+  "max": 105,
+  "tr": "Logo nossos guardas estarão saudáveis e poderão proteger a vila."
+ },
+ {
+  "i": 105,
+  "en": "Thank you for rescuing Momo.",
+  "max": 42,
+  "tr": "Obrigado por resgatar Momo."
+ },
+ {
+  "i": 106,
+  "en": "Thanks for saving me. I seem to have lost my necklace in that dungeon however...",
+  "max": 120,
+  "tr": "Obrigado por me salvar. Mas parece que perdi meu colar naquela masmorra..."
+ },
+ {
+  "i": 107,
+  "en": "I hear there's a dungeon hidden somewhere in the forest...",
+  "max": 87,
+  "tr": "Dizem que há uma masmorra escondida em algum lugar da floresta..."
+ },
+ {
+  "i": 108,
+  "en": "Did you find Bandit Luke?",
+  "max": 37,
+  "tr": "Achou o bandido Luke?"
+ },
+ {
+  "i": 109,
+  "en": "If you bring me my old Adas shoes... I promise never to steal again.",
+  "max": 102,
+  "tr": "Se me trouxer meus velhos tênis Adas... prometo nunca mais roubar."
+ },
+ {
+  "i": 110,
+  "en": "Thanks for the rare leather... I appreciate it.",
+  "max": 70,
+  "tr": "Obrigado pelo couro raro... Agradeço muito."
+ },
+ {
+  "i": 111,
+  "en": "Come find me if you ever need shoes, I'll give you an awesome deal.",
+  "max": 100,
+  "tr": "Me procure se precisar de tênis, faço um preço incrível."
+ },
+ {
+  "i": 114,
+  "en": "Adoram Forest will regain its former beauty someday.",
+  "max": 78,
+  "tr": "Adoram Forest vai recuperar sua beleza um dia."
+ },
+ {
+  "i": 125,
+  "en": "I hear that the Dark Castle is a giant maze. Please take care.",
+  "max": 93,
+  "tr": "Dizem que o Dark Castle é um labirinto gigante. Tome cuidado."
+ }
+]

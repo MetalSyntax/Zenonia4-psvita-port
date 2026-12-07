@@ -1,0 +1,752 @@
+[
+ {
+  "i": 0,
+  "en": "Talk to Mrs. Tender.",
+  "max": 32,
+  "tr": "Habla con la Sra. Tender."
+ },
+ {
+  "i": 1,
+  "en": "Mine 5 Bronze Ore from the northern cliffs.",
+  "max": 64,
+  "tr": "Extrae 5 menas de bronce en los riscos del norte."
+ },
+ {
+  "i": 2,
+  "en": "Return to town.",
+  "max": 27,
+  "tr": "Vuelve al pueblo."
+ },
+ {
+  "i": 3,
+  "en": "Defeat 3 Rage Spirits.",
+  "max": 34,
+  "tr": "Derrota 3 Espíritus de ira."
+ },
+ {
+  "i": 4,
+  "en": "Find Dupre.",
+  "max": 23,
+  "tr": "Busca a Dupre."
+ },
+ {
+  "i": 5,
+  "en": "Gather 5 Spirit Dust.",
+  "max": 33,
+  "tr": "Reúne 5 Polvos de espíritu."
+ },
+ {
+  "i": 6,
+  "en": "Defeat the warden Azimet.",
+  "max": 37,
+  "tr": "Derrota al carcelero Azimet."
+ },
+ {
+  "i": 7,
+  "en": "Look for a town.",
+  "max": 28,
+  "tr": "Busca un pueblo."
+ },
+ {
+  "i": 8,
+  "en": "Look for an Elementalist.",
+  "max": 37,
+  "tr": "Busca a una Elementalista."
+ },
+ {
+  "i": 9,
+  "en": "Find 8 Liferoot.",
+  "max": 28,
+  "tr": "Busca 8 Raíces de vida."
+ },
+ {
+  "i": 10,
+  "en": "Talk to Ian.",
+  "max": 24,
+  "tr": "Habla con Ian."
+ },
+ {
+  "i": 11,
+  "en": "Look for the kidnapped kid.",
+  "max": 40,
+  "tr": "Busca a la niña raptada."
+ },
+ {
+  "i": 12,
+  "en": "Defeat Baki.",
+  "max": 24,
+  "tr": "Derrota a Baki."
+ },
+ {
+  "i": 13,
+  "en": "Return the baby to Jessica.",
+  "max": 40,
+  "tr": "Devuelve la bebé a Jessica."
+ },
+ {
+  "i": 14,
+  "en": "Find the thief boy.",
+  "max": 31,
+  "tr": "Busca al niño ladrón."
+ },
+ {
+  "i": 15,
+  "en": "Find the Mark of Ladon.",
+  "max": 35,
+  "tr": "Busca la Marca de Ladon."
+ },
+ {
+  "i": 16,
+  "en": "Defeat Frodo.",
+  "max": 25,
+  "tr": "Derrota a Frodo."
+ },
+ {
+  "i": 17,
+  "en": "Find the Elementalist of Deva castle.",
+  "max": 55,
+  "tr": "Busca a la Elementalista del castillo Deva."
+ },
+ {
+  "i": 18,
+  "en": "Seek the Northern guard outpost.",
+  "max": 48,
+  "tr": "Busca el puesto de guardia del norte."
+ },
+ {
+  "i": 19,
+  "en": "Search the Snowy Region.",
+  "max": 36,
+  "tr": "Explora la Región Nevada."
+ },
+ {
+  "i": 20,
+  "en": "Defeat the monsters and search the area.",
+  "max": 60,
+  "tr": "Derrota a los monstruos y explora la zona."
+ },
+ {
+  "i": 21,
+  "en": "Defeat the outpost commander Elruba.",
+  "max": 54,
+  "tr": "Derrota al comandante del puesto Elruba."
+ },
+ {
+  "i": 22,
+  "en": "Return to the guard base.",
+  "max": 37,
+  "tr": "Vuelve a la base de guardia."
+ },
+ {
+  "i": 23,
+  "en": "Assist your allies.",
+  "max": 31,
+  "tr": "Ayuda a tus aliados."
+ },
+ {
+  "i": 24,
+  "en": "Head to the underground cave and find Ladon's seal.",
+  "max": 76,
+  "tr": "Ve a la cueva subterránea y busca el sello de Ladon."
+ },
+ {
+  "i": 25,
+  "en": "Slay Dark General Leonard.",
+  "max": 39,
+  "tr": "Mata al general oscuro Leonard."
+ },
+ {
+  "i": 26,
+  "en": "Return to the Snowy Outpost.",
+  "max": 42,
+  "tr": "Vuelve al puesto nevado."
+ },
+ {
+  "i": 27,
+  "en": "Take care of 15 Golems in the area.",
+  "max": 52,
+  "tr": "Acaba con 15 Gólems de la zona."
+ },
+ {
+  "i": 28,
+  "en": "Head to the guard outpost.",
+  "max": 39,
+  "tr": "Ve al puesto de guardia."
+ },
+ {
+  "i": 29,
+  "en": "Find 10 Hyacinth flowers.",
+  "max": 37,
+  "tr": "Busca 10 flores de jacinto."
+ },
+ {
+  "i": 30,
+  "en": "Talk to Ecne.",
+  "max": 25,
+  "tr": "Habla con Ecne."
+ },
+ {
+  "i": 31,
+  "en": "Look for traces of Morpice.",
+  "max": 40,
+  "tr": "Busca rastros de Morpice."
+ },
+ {
+  "i": 32,
+  "en": "Squash Draca!",
+  "max": 25,
+  "tr": "¡Aplasta a Draca!"
+ },
+ {
+  "i": 33,
+  "en": "Find Morpice.",
+  "max": 25,
+  "tr": "Busca a Morpice."
+ },
+ {
+  "i": 34,
+  "en": "Destroy the first sealstone.",
+  "max": 42,
+  "tr": "Destruye la primera piedra sello."
+ },
+ {
+  "i": 35,
+  "en": "Destroy the second sealstone.",
+  "max": 43,
+  "tr": "Destruye la segunda piedra sello."
+ },
+ {
+  "i": 36,
+  "en": "Protect Elisa.",
+  "max": 26,
+  "tr": "Protege a Elisa."
+ },
+ {
+  "i": 37,
+  "en": "Enter the protected chamber.",
+  "max": 42,
+  "tr": "Entra en la cámara protegida."
+ },
+ {
+  "i": 38,
+  "en": "Defeat Morpice.",
+  "max": 27,
+  "tr": "Derrota a Morpice."
+ },
+ {
+  "i": 39,
+  "en": "Return to Deva Castle.",
+  "max": 34,
+  "tr": "Vuelve al castillo Deva."
+ },
+ {
+  "i": 40,
+  "en": "Head to the guard outpost.",
+  "max": 39,
+  "tr": "Ve al puesto de guardia."
+ },
+ {
+  "i": 41,
+  "en": "Talk to Anya.",
+  "max": 25,
+  "tr": "Habla con Anya."
+ },
+ {
+  "i": 42,
+  "en": "Look for a nearby town.",
+  "max": 35,
+  "tr": "Busca un pueblo cercano."
+ },
+ {
+  "i": 43,
+  "en": "Speak to Archmage Zelos.",
+  "max": 36,
+  "tr": "Habla con el Archimago Zelos."
+ },
+ {
+  "i": 44,
+  "en": "Head to the Hidden Dungeon.",
+  "max": 40,
+  "tr": "Ve a la mazmorra oculta."
+ },
+ {
+  "i": 45,
+  "en": "Find the room containing the Holy Gem.",
+  "max": 57,
+  "tr": "Busca la sala de la gema sagrada."
+ },
+ {
+  "i": 46,
+  "en": "Destroy Stoneface.",
+  "max": 30,
+  "tr": "Destruye a Stoneface."
+ },
+ {
+  "i": 47,
+  "en": "Escape the collapsing hidden chamber.",
+  "max": 55,
+  "tr": "Escapa de la cámara oculta que se derrumba."
+ },
+ {
+  "i": 48,
+  "en": "Head back to the guard outpost.",
+  "max": 46,
+  "tr": "Vuelve al puesto de guardia."
+ },
+ {
+  "i": 49,
+  "en": "Head to Deva Castle.",
+  "max": 32,
+  "tr": "Ve al castillo Deva."
+ },
+ {
+  "i": 50,
+  "en": "Head to Aria Castle outpost base.",
+  "max": 49,
+  "tr": "Ve a la base del puesto del castillo Aria."
+ },
+ {
+  "i": 51,
+  "en": "Head to the collapsed hidden chamber.",
+  "max": 55,
+  "tr": "Ve a la cámara oculta derrumbada."
+ },
+ {
+  "i": 52,
+  "en": "Slay Dark General Proneus.",
+  "max": 39,
+  "tr": "Mata al general oscuro Proneus."
+ },
+ {
+  "i": 53,
+  "en": "Return to Aria Castle Outpost.",
+  "max": 45,
+  "tr": "Vuelve al puesto del castillo Aria."
+ },
+ {
+  "i": 54,
+  "en": "Find Elisa.",
+  "max": 23,
+  "tr": "Busca a Elisa."
+ },
+ {
+  "i": 55,
+  "en": "Slay 5 Demon Soldiers.",
+  "max": 34,
+  "tr": "Mata 5 Soldados demonio."
+ },
+ {
+  "i": 56,
+  "en": "Slay 5 Demon Soldiers.",
+  "max": 34,
+  "tr": "Mata 5 Soldados demonio."
+ },
+ {
+  "i": 57,
+  "en": "Slay Necro.",
+  "max": 23,
+  "tr": "Mata a Necro."
+ },
+ {
+  "i": 58,
+  "en": "Head to the Sky Portal.",
+  "max": 35,
+  "tr": "Ve al Portal del cielo."
+ },
+ {
+  "i": 59,
+  "en": "Head to the Town of Coelraum in the Heavenly Realm.",
+  "max": 76,
+  "tr": "Ve al pueblo de Coelraum en el Reino Celestial."
+ },
+ {
+  "i": 60,
+  "en": "Head to the temporary camp.",
+  "max": 40,
+  "tr": "Ve al campamento temporal."
+ },
+ {
+  "i": 61,
+  "en": "Head to the Dark Portal.",
+  "max": 36,
+  "tr": "Ve al portal oscuro."
+ },
+ {
+  "i": 62,
+  "en": "Defeat Dark Keeper Keltura.",
+  "max": 40,
+  "tr": "Derrota al Guardián oscuro Keltura."
+ },
+ {
+  "i": 63,
+  "en": "Escape the prison.",
+  "max": 30,
+  "tr": "Escapa de la prisión."
+ },
+ {
+  "i": 64,
+  "en": "Defeat Dark General Leviathan.",
+  "max": 45,
+  "tr": "Derrota al general oscuro Leviathan."
+ },
+ {
+  "i": 65,
+  "en": "Find Elisa and speak to her.",
+  "max": 42,
+  "tr": "Busca a Elisa y habla con ella."
+ },
+ {
+  "i": 66,
+  "en": "Escape the prison.",
+  "max": 30,
+  "tr": "Escapa de la prisión."
+ },
+ {
+  "i": 67,
+  "en": "Protect Chael.",
+  "max": 26,
+  "tr": "Protege a Chael."
+ },
+ {
+  "i": 68,
+  "en": "Head to the Dark Castle.",
+  "max": 36,
+  "tr": "Ve al castillo oscuro."
+ },
+ {
+  "i": 69,
+  "en": "Destroy all that is in your way.",
+  "max": 48,
+  "tr": "Destruye todo lo que se interponga."
+ },
+ {
+  "i": 70,
+  "en": "Find Shaturu in the Dark Castle.",
+  "max": 48,
+  "tr": "Busca a Shaturu en el castillo oscuro."
+ },
+ {
+  "i": 71,
+  "en": "Find the Seal and disarm it.",
+  "max": 42,
+  "tr": "Busca el sello y desactívalo."
+ },
+ {
+  "i": 72,
+  "en": "Enter the unguarded room.",
+  "max": 37,
+  "tr": "Entra en la sala sin guardia."
+ },
+ {
+  "i": 73,
+  "en": "Defeat Shaturu, the Dark Lord.",
+  "max": 45,
+  "tr": "Derrota a Shaturu, el Señor oscuro."
+ },
+ {
+  "i": 74,
+  "en": "Defeat Shaturu, the Dark Lord.",
+  "max": 45,
+  "tr": "Derrota a Shaturu, el Señor oscuro."
+ },
+ {
+  "i": 75,
+  "en": "Slay 8 Slimes.",
+  "max": 26,
+  "tr": "Mata 8 Limos."
+ },
+ {
+  "i": 76,
+  "en": "Find the Exit.",
+  "max": 26,
+  "tr": "Busca la salida."
+ },
+ {
+  "i": 77,
+  "en": "Remove the obstacle.",
+  "max": 32,
+  "tr": "Quita el obstáculo."
+ },
+ {
+  "i": 78,
+  "en": "Relay the Fallen Soldier's Letter.",
+  "max": 51,
+  "tr": "Entrega la carta del soldado caído."
+ },
+ {
+  "i": 79,
+  "en": "Slay 8 Troll Warriors.",
+  "max": 34,
+  "tr": "Mata 8 Guerreros trol."
+ },
+ {
+  "i": 80,
+  "en": "Slay 15 Troll Warriors.",
+  "max": 35,
+  "tr": "Mata 15 Guerreros trol."
+ },
+ {
+  "i": 81,
+  "en": "Deliver 10 Bronze ore.",
+  "max": 34,
+  "tr": "Entrega 10 menas de bronce."
+ },
+ {
+  "i": 82,
+  "en": "Create and deliver a Magic Stone.",
+  "max": 49,
+  "tr": "Crea y entrega una Piedra mágica."
+ },
+ {
+  "i": 83,
+  "en": "Obtain and deliver a Health Potion (L).",
+  "max": 58,
+  "tr": "Consigue y entrega una Poción de salud (L)."
+ },
+ {
+  "i": 84,
+  "en": "Speak with Gladiator Jackson.",
+  "max": 43,
+  "tr": "Habla con el Gladiador Jackson."
+ },
+ {
+  "i": 85,
+  "en": "Find Sharon's chicken Kukuri.",
+  "max": 43,
+  "tr": "Busca a Kukuri, la gallina de Sharon."
+ },
+ {
+  "i": 86,
+  "en": "Deliver a Status Healing Potion to Mrs. Smith.",
+  "max": 69,
+  "tr": "Entrega una Poción de estado a la Sra. Smith."
+ },
+ {
+  "i": 87,
+  "en": "Speak to the Blacksmith.",
+  "max": 36,
+  "tr": "Habla con el herrero."
+ },
+ {
+  "i": 88,
+  "en": "Slay 10 Troll Priest.",
+  "max": 33,
+  "tr": "Mata 10 Sacerdotes trol."
+ },
+ {
+  "i": 89,
+  "en": "Get Kan the recommendation.",
+  "max": 40,
+  "tr": "Consigue la recomendación para Kan."
+ },
+ {
+  "i": 90,
+  "en": "Slay 10 Salamanders.",
+  "max": 32,
+  "tr": "Mata 10 Salamandras."
+ },
+ {
+  "i": 91,
+  "en": "Create and deliver a Mana Stone.",
+  "max": 48,
+  "tr": "Crea y entrega una Piedra de maná."
+ },
+ {
+  "i": 92,
+  "en": "Create and deliver 3 Mana Stones.",
+  "max": 49,
+  "tr": "Crea y entrega 3 Piedras de maná."
+ },
+ {
+  "i": 93,
+  "en": "Slay 10 Dark Lycans.",
+  "max": 32,
+  "tr": "Mata 10 Licántropos oscuros."
+ },
+ {
+  "i": 94,
+  "en": "Speak with the Den of Trials Attendant.",
+  "max": 58,
+  "tr": "Habla con el encargado de la Guarida de pruebas."
+ },
+ {
+  "i": 95,
+  "en": "Obtain 10 Turtle Meat.",
+  "max": 34,
+  "tr": "Consigue 10 Carnes de tortuga."
+ },
+ {
+  "i": 96,
+  "en": "Obtain 10 pieces of Cold Ice.",
+  "max": 43,
+  "tr": "Consigue 10 trozos de Hielo frío."
+ },
+ {
+  "i": 97,
+  "en": "Deliver a Mana Potion (L) to Eze.",
+  "max": 49,
+  "tr": "Entrega una Poción de maná (L) a Eze."
+ },
+ {
+  "i": 98,
+  "en": "Deliver Aria's letter to Leon of Aria Castle.",
+  "max": 67,
+  "tr": "Lleva la carta de Aria a Leon del castillo Aria."
+ },
+ {
+  "i": 99,
+  "en": "Slay 15 rhinotaurs.",
+  "max": 31,
+  "tr": "Mata 15 rinotauros."
+ },
+ {
+  "i": 100,
+  "en": "Deliver Leon's Letter to Aria at Deva Castle.",
+  "max": 67,
+  "tr": "Lleva la carta de Leon a Aria en el castillo Deva."
+ },
+ {
+  "i": 101,
+  "en": "Obtain 15 pieces of Sasquatch Leather.",
+  "max": 57,
+  "tr": "Consigue 15 trozos de Cuero de Sasquatch."
+ },
+ {
+  "i": 102,
+  "en": "Find a Cavebloom and give it to Nicky.",
+  "max": 57,
+  "tr": "Halla una Flor de cueva y dásela a Nicky."
+ },
+ {
+  "i": 103,
+  "en": "Defeat 15 Bone Soldiers.",
+  "max": 36,
+  "tr": "Derrota 15 Soldados de hueso."
+ },
+ {
+  "i": 104,
+  "en": "Find Momo inside the Hidden Dungeon.",
+  "max": 54,
+  "tr": "Busca a Momo en la mazmorra oculta."
+ },
+ {
+  "i": 105,
+  "en": "Protect Momo from danger.",
+  "max": 37,
+  "tr": "Protege a Momo del peligro."
+ },
+ {
+  "i": 106,
+  "en": "Slay 15 Angry Slimes.",
+  "max": 33,
+  "tr": "Mata 15 Limos furiosos."
+ },
+ {
+  "i": 107,
+  "en": "Catch the thief!",
+  "max": 28,
+  "tr": "¡Atrapa al ladrón!"
+ },
+ {
+  "i": 108,
+  "en": "Seek out Adas the Shoe Merchant from past Adoram.",
+  "max": 73,
+  "tr": "Busca a Adas, el zapatero del Adoram del pasado."
+ },
+ {
+  "i": 109,
+  "en": "Obtain 10 pieces of Cyclops Leather.",
+  "max": 54,
+  "tr": "Consigue 10 trozos de Cuero de cíclope."
+ },
+ {
+  "i": 110,
+  "en": "Deliver the shoes to Luke.",
+  "max": 39,
+  "tr": "Entrega los zapatos a Luke."
+ },
+ {
+  "i": 111,
+  "en": "Deliver the necklace to Momo.",
+  "max": 43,
+  "tr": "Entrega el collar a Momo."
+ },
+ {
+  "i": 112,
+  "en": "Defeat 20 Evil Flame.",
+  "max": 33,
+  "tr": "Derrota 20 Llamas malignas."
+ },
+ {
+  "i": 113,
+  "en": "Defeat 30 Evil Flame.",
+  "max": 33,
+  "tr": "Derrota 30 Llamas malignas."
+ },
+ {
+  "i": 114,
+  "en": "Slay 20 Ogre Sorcerers.",
+  "max": 35,
+  "tr": "Mata 20 Hechiceros ogro."
+ },
+ {
+  "i": 115,
+  "en": "Slay 30 Ogre Sorcerers.",
+  "max": 35,
+  "tr": "Mata 30 Hechiceros ogro."
+ },
+ {
+  "i": 116,
+  "en": "Find the Hidden Dungeon Tablet.",
+  "max": 46,
+  "tr": "Busca la tablilla de la mazmorra oculta."
+ },
+ {
+  "i": 117,
+  "en": "Deliver 10 Mithril Ore.",
+  "max": 35,
+  "tr": "Entrega 10 menas de mithril."
+ },
+ {
+  "i": 118,
+  "en": "Deliver 20 Mithril Ore.",
+  "max": 35,
+  "tr": "Entrega 20 menas de mithril."
+ },
+ {
+  "i": 119,
+  "en": "Defeat the Assassin.",
+  "max": 32,
+  "tr": "Derrota al asesino."
+ },
+ {
+  "i": 120,
+  "en": "Slay 20 King Necromancers.",
+  "max": 39,
+  "tr": "Mata 20 Reyes nigromantes."
+ },
+ {
+  "i": 121,
+  "en": "Slay 30 King Necromancers.",
+  "max": 39,
+  "tr": "Mata 30 Reyes nigromantes."
+ },
+ {
+  "i": 122,
+  "en": "Collect 20 Tombstones.",
+  "max": 34,
+  "tr": "Reúne 20 lápidas."
+ },
+ {
+  "i": 123,
+  "en": "Collect 30 Tombstones.",
+  "max": 34,
+  "tr": "Reúne 30 lápidas."
+ },
+ {
+  "i": 124,
+  "en": "Slay 30 Giant Worms.",
+  "max": 32,
+  "tr": "Mata 30 Gusanos gigantes."
+ }
+]

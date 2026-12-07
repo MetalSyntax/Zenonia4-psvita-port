@@ -1,0 +1,2582 @@
+[
+ {
+  "i": 863,
+  "en": "Something bad happened... I can feel it!",
+  "max": 60,
+  "tr": "Algo ruim aconteceu... eu sinto isso!"
+ },
+ {
+  "i": 864,
+  "en": "What are you talking about, Ruira? !NSomething bad... to Morpice?",
+  "max": 97,
+  "tr": "Do que você está falando, Ruira? !NAlgo ruim... com o Morpice?"
+ },
+ {
+  "i": 865,
+  "en": "He hasn't returned from his investigation of the cliff region.. and that was 3 days ago.  !NI thought maybe it was a secret mission among generals...but if General Ecne doesn't know about it...",
+  "max": 289,
+  "tr": "Ele não voltou da investigação na região dos penhascos... e isso foi há 3 dias. !NPensei que fosse uma missão secreta entre generais... mas se o General Ecne não sabe de nada..."
+ },
+ {
+  "i": 866,
+  "en": "Hmm.. he could take care of himself, but who knows.!NLet's talk to Lu and figure out what to do!",
+  "max": 144,
+  "tr": "Hmm... ele sabe se cuidar, mas quem sabe.!NVamos falar com o Lu e decidir o que fazer!"
+ },
+ {
+  "i": 867,
+  "en": "I don't know... I'm getting worried.!NI'll look for him myself.",
+  "max": 94,
+  "tr": "Não sei... estou ficando preocupada.!NVou procurá-lo eu mesma."
+ },
+ {
+  "i": 868,
+  "en": "Wait, no!!NIf something did indeed happen to him... !Nthen it isn't something you can handle alone.",
+  "max": 148,
+  "tr": "Espere, não!!NSe realmente aconteceu algo com ele... !Nentão não é algo que você consiga resolver sozinha."
+ },
+ {
+  "i": 869,
+  "en": "Then... I will go with her!",
+  "max": 40,
+  "tr": "Então... eu vou com ela!"
+ },
+ {
+  "i": 870,
+  "en": "What the heck, Haz?  Not you too?!",
+  "max": 51,
+  "tr": "Que isso, Haz? Você também?!"
+ },
+ {
+  "i": 871,
+  "en": "There's no stopping her...!NShe's been like this since the morning. !NAnd I can't let her go alone...",
+  "max": 151,
+  "tr": "Não tem como impedi-la...!NEla está assim desde de manhã. !NE eu não posso deixá-la ir sozinha..."
+ },
+ {
+  "i": 872,
+  "en": "I'll go too, then.!NAnd...  Sir Adas, please join us. !NThe 4 of us should be able to handle it.",
+  "max": 144,
+  "tr": "Então eu também vou.!NE... Sir Adas, junte-se a nós, por favor. !NNós 4 devemos dar conta."
+ },
+ {
+  "i": 873,
+  "en": "Elisa...",
+  "max": 20,
+  "tr": "Elisa..."
+ },
+ {
+  "i": 874,
+  "en": "Alright.  I'll join.",
+  "max": 32,
+  "tr": "Certo. Eu vou junto."
+ },
+ {
+  "i": 875,
+  "en": "You imbeciles!",
+  "max": 26,
+  "tr": "Seus imbecis!"
+ },
+ {
+  "i": 876,
+  "en": "Fine... Go.  I'll notify Lu... but be safe.!NIf anything happens, anything at all...  run back. !NIf ANYONE returns hurt, my fist will be waiting for your face!",
+  "max": 240,
+  "tr": "Tudo bem... vão. Eu aviso o Lu... mas tomem cuidado.!NSe acontecer algo, qualquer coisa... voltem correndo. !NSe ALGUÉM voltar ferido, meu punho vai estar esperando por vocês."
+ },
+ {
+  "i": 877,
+  "en": "OK!  Let's go!",
+  "max": 26,
+  "tr": "Certo! Vamos!"
+ },
+ {
+  "i": 878,
+  "en": "Wait... I have to get something!",
+  "max": 48,
+  "tr": "Esperem... preciso pegar uma coisa!"
+ },
+ {
+  "i": 879,
+  "en": "Alright.  We'll be waiting for you at the Eastern gate.  Get whatever it is you need and meet us there quick!",
+  "max": 163,
+  "tr": "Certo. Esperamos você no portão Leste. Pegue o que precisar e volte logo!"
+ },
+ {
+  "i": 880,
+  "en": "Sir Adas, please hurry.",
+  "max": 35,
+  "tr": "Sir Adas, ande logo, por favor."
+ },
+ {
+  "i": 881,
+  "en": "(Who knows what will happen there.. I need to go get Anya)!N(Sweating)!N(I hope they don't mind the wait..)",
+  "max": 160,
+  "tr": "(Quem sabe o que vai acontecer lá... preciso buscar a Anya)!N(Suando)!N(Espero que não se importem de esperar...)"
+ },
+ {
+  "i": 882,
+  "en": "What?!  You come find me 3 days later...!NOnly to ask me to help those meanie Commanders??",
+  "max": 135,
+  "tr": "O quê?! Você vem me procurar 3 dias depois...!NSó para me pedir para ajudar aqueles Comandantes malvados??"
+ },
+ {
+  "i": 883,
+  "en": "Look, the Magic Scroll isn't changing!  !NThis means with every passing minute, Shaturu is getting closer to this \"other source of power\"!",
+  "max": 207,
+  "tr": "Olha, o Pergaminho Mágico não está mudando!  !NIsso significa que a cada minuto, Shaturu fica mais perto dessa \"outra fonte de poder\"."
+ },
+ {
+  "i": 884,
+  "en": "And that's why we have to find Morpice!",
+  "max": 58,
+  "tr": "E é por isso que temos que encontrar o Morpice!"
+ },
+ {
+  "i": 885,
+  "en": "Morpice is one of the strongest warriors I know.!NFor him to be defeated... well something must be there, right?!",
+  "max": 169,
+  "tr": "Morpice é um dos guerreiros mais fortes que conheço.!NSe ele foi derrotado... deve ter algo lá, não é?"
+ },
+ {
+  "i": 886,
+  "en": "Are you suggesting Shaturu??",
+  "max": 42,
+  "tr": "Você está sugerindo que é o Shaturu?"
+ },
+ {
+  "i": 887,
+  "en": "Yeah... finding Morpice will lead us to Shaturu.!NNow, let's hurry and head to Iris Cliffs!",
+  "max": 136,
+  "tr": "Sim... encontrar o Morpice vai nos levar ao Shaturu.!NAgora, vamos rápido para Iris Cliffs!"
+ },
+ {
+  "i": 888,
+  "en": "Isn't this supposed to be Iris forest?!NIt's all burned up!",
+  "max": 88,
+  "tr": "Não era esta a floresta Iris?!NEstá tudo queimado!"
+ },
+ {
+  "i": 889,
+  "en": "The Dark Army did this, to strike fear in us.!NIt used to be such a lovely place...",
+  "max": 124,
+  "tr": "O Exército Sombrio fez isso para nos amedrontar.!NAntes era um lugar tão lindo..."
+ },
+ {
+  "i": 890,
+  "en": "....Despicable things..",
+  "max": 35,
+  "tr": "...Coisas desprezíveis..."
+ },
+ {
+  "i": 891,
+  "en": "Where are Commanders Haz and Ruira?",
+  "max": 52,
+  "tr": "Onde estão os Comandantes Haz e Ruira?"
+ },
+ {
+  "i": 892,
+  "en": "Ruira went ahead in a state of panic... and Haz followed.",
+  "max": 85,
+  "tr": "Ruira foi na frente em pânico... e o Haz foi atrás."
+ },
+ {
+  "i": 893,
+  "en": "Oh no... I was late again.",
+  "max": 39,
+  "tr": "Ai não... cheguei atrasada de novo."
+ },
+ {
+  "i": 894,
+  "en": "It was a short while ago, they shouldn't be too far ahead.!NSir Adas, let's move out!",
+  "max": 127,
+  "tr": "Foi há pouco, não devem estar muito longe.!NSir Adas, vamos nessa!"
+ },
+ {
+  "i": 895,
+  "en": "We're quite deep in the forest now...yet no traces of Morpice, or even Haz and Ruira!",
+  "max": 127,
+  "tr": "Já estamos bem fundo na floresta... e nem sinal do Morpice, nem do Haz e da Ruira!"
+ },
+ {
+  "i": 896,
+  "en": "Sir Adas!  Over there!",
+  "max": 34,
+  "tr": "Sir Adas! Ali!"
+ },
+ {
+  "i": 897,
+  "en": "Commanders!  Are you all right?",
+  "max": 46,
+  "tr": "Comandantes! Vocês estão bem?"
+ },
+ {
+  "i": 898,
+  "en": "Oh.. you're here!",
+  "max": 29,
+  "tr": "Ah... vocês estão aqui!"
+ },
+ {
+  "i": 899,
+  "en": "Are you... heading back??",
+  "max": 37,
+  "tr": "Vocês estão... voltando?"
+ },
+ {
+  "i": 900,
+  "en": "Nothing... We traveled to the edge of the cliffs but found nothing.!NI can feel my father's energy around, but I can't seem to find him!",
+  "max": 204,
+  "tr": "Nada... Fomos até a beira dos penhascos e não encontramos nada.!NSinto a energia do meu pai por perto, mas não consigo achá-lo!"
+ },
+ {
+  "i": 901,
+  "en": "Wait... let me have a look around.",
+  "max": 51,
+  "tr": "Esperem... deixem-me dar uma olhada."
+ },
+ {
+  "i": 902,
+  "en": "There!  Everyone, over there!",
+  "max": 43,
+  "tr": "Ali! Todos, olhem ali!"
+ },
+ {
+  "i": 903,
+  "en": "Master Draca!!NThe humans lingering in the area seem to be gone.",
+  "max": 96,
+  "tr": "Mestre Draca!!NOs humanos que rondavam a área parecem ter ido embora."
+ },
+ {
+  "i": 904,
+  "en": "(An entrance behind the waterfall...)",
+  "max": 55,
+  "tr": "(Uma entrada atrás da cachoeira...)"
+ },
+ {
+  "i": 905,
+  "en": "Kekeke.. stupid humans were tricked by my illusionary waterfall weren't they??!NReport this to our master!",
+  "max": 159,
+  "tr": "Kekeke... os humanos idiotas caíram na minha cachoeira ilusória, não foi?!NVou avisar nosso mestre!"
+ },
+ {
+  "i": 906,
+  "en": "Back inside the \"waterfall\" I go!",
+  "max": 49,
+  "tr": "De volta para dentro da \"cachoeira\" eu vou!"
+ },
+ {
+  "i": 907,
+  "en": "Stop right there!",
+  "max": 29,
+  "tr": "Pare aí!"
+ },
+ {
+  "i": 908,
+  "en": "Oh dear... a lowly rat speaks to me...!NSoon to meet his demise, no doubt!  Heeheehee!",
+  "max": 129,
+  "tr": "Ora, ora... um rato insignificante fala comigo...!NCom certeza logo encontrará seu fim! Hihihi!"
+ },
+ {
+  "i": 909,
+  "en": "How the...!NI'm a Dark Monster... how can I lose to... a stupid human...",
+  "max": 108,
+  "tr": "Como pode...!NSou um Monstro Sombrio... como posso perder para... um humano idiota...?"
+ },
+ {
+  "i": 910,
+  "en": "EEEEEAAAAARGGHH!!",
+  "max": 29,
+  "tr": "AAAAAARRRGGGH!!"
+ },
+ {
+  "i": 911,
+  "en": "Sir Adas!  Are you hurt?",
+  "max": 36,
+  "tr": "Sir Adas! Você está ferido?"
+ },
+ {
+  "i": 912,
+  "en": "No, I'll be ok.",
+  "max": 27,
+  "tr": "Não, vou ficar bem."
+ },
+ {
+  "i": 913,
+  "en": "Don't ever run off into battle by yourself like that again!!NIf you do... why, I'll beat you harder than the monsters ever could! ",
+  "max": 195,
+  "tr": "Nunca mais corra sozinho para a batalha desse jeito!!NSe fizer isso... eu vou te bater mais forte do que os monstros jamais poderiam. "
+ },
+ {
+  "i": 914,
+  "en": "Let's head inside!",
+  "max": 30,
+  "tr": "Vamos entrar!"
+ },
+ {
+  "i": 915,
+  "en": "Who would have guessed, a giant cave!",
+  "max": 55,
+  "tr": "Quem diria, uma caverna gigante!"
+ },
+ {
+  "i": 916,
+  "en": "(Is this the Dark Force home base?)",
+  "max": 52,
+  "tr": "(Será esta a base da Força Sombria?)"
+ },
+ {
+  "i": 917,
+  "en": "This is why we weren't able to find anything..!NShaturu might be here.  Be careful Regret! ",
+  "max": 136,
+  "tr": "Por isso não conseguíamos achar nada...!NO Shaturu pode estar aqui! Cuidado, Regret! "
+ },
+ {
+  "i": 918,
+  "en": "My father's energy is getting stronger!  !NLet's move quickly! ",
+  "max": 94,
+  "tr": "A energia do meu pai está ficando mais forte!  !NVamos nos mover rápido! "
+ },
+ {
+  "i": 919,
+  "en": "This will be my only warning...!NReturn to where you came, foolish humans!!NAt the end of this cave lies... a fate worse than.... death!",
+  "max": 204,
+  "tr": "Este será meu único aviso...!NVoltem por onde vieram, humanos tolos!!NNo fim desta caverna os espera... um destino pior que... a morte..."
+ },
+ {
+  "i": 920,
+  "en": "D...Dad's voice!?!?",
+  "max": 31,
+  "tr": "É... é a voz do papai?!?"
+ },
+ {
+  "i": 921,
+  "en": "A fate worse than death?  !NI'm sorry but if we were the type to be scared by such words, we wouldn't be here to begin with!  !NLet's head to the end!",
+  "max": 225,
+  "tr": "Um destino pior que a morte?  !NDesculpe, mas se tivéssemos medo dessas palavras, nem estaríamos aqui!  !NVamos até o fim."
+ },
+ {
+  "i": 922,
+  "en": "One second.!NA natural cave like this must have countless short nooks and passages... traveling as one group will take forever to explore.",
+  "max": 207,
+  "tr": "Um momento.!NUma caverna natural como esta deve ter inúmeros cantos e passagens... explorar em um só grupo vai levar uma eternidade."
+ },
+ {
+  "i": 923,
+  "en": "Hrmm... yeah you're right.!NHow about we split into two teams then!",
+  "max": 100,
+  "tr": "Hmm... é, você tem razão.!NQue tal nos dividirmos em duas equipes?"
+ },
+ {
+  "i": 924,
+  "en": "Sounds like a plan, I'll travel with Haz.!NSee you two at the end!",
+  "max": 99,
+  "tr": "Bom plano, eu vou com o Haz.!NNos vemos no final."
+ },
+ {
+  "i": 925,
+  "en": "Be safe!",
+  "max": 20,
+  "tr": "Cuidem-se!"
+ },
+ {
+  "i": 926,
+  "en": "Sir Adas!  Let's go!",
+  "max": 32,
+  "tr": "Sir Adas! Vamos!"
+ },
+ {
+  "i": 927,
+  "en": "This has to be the trickiest cave in the world.",
+  "max": 70,
+  "tr": "Esta deve ser a caverna mais complicada do mundo."
+ },
+ {
+  "i": 928,
+  "en": "The breeze from the inside seems to have stopped, we must be near the end.!NLet's look for Commander Ruira!",
+  "max": 160,
+  "tr": "A brisa do interior parece ter parado, devemos estar perto do fim.!NVamos procurar a Comandante Ruira."
+ },
+ {
+  "i": 929,
+  "en": "Commander Ruira!!NCommander Haz!",
+  "max": 48,
+  "tr": "Comandante Ruira!!NComandante Haz!"
+ },
+ {
+  "i": 930,
+  "en": "Glad to see everyone's safe.",
+  "max": 42,
+  "tr": "Que bom ver que todos estão a salvo."
+ },
+ {
+  "i": 931,
+  "en": "Did you find anything?",
+  "max": 34,
+  "tr": "Encontraram alguma coisa?"
+ },
+ {
+  "i": 932,
+  "en": "I can feel father's energies coming from that area... but this Sealed Gate is blocking the way!",
+  "max": 142,
+  "tr": "Sinto a energia do meu pai vindo daquela área... mas este Portão Selado bloqueia o caminho!"
+ },
+ {
+  "i": 933,
+  "en": "Let me have a look!",
+  "max": 31,
+  "tr": "Deixem-me ver!"
+ },
+ {
+  "i": 934,
+  "en": "This seal... !NI think I can get rid of it.",
+  "max": 64,
+  "tr": "Este selo... !NAcho que consigo removê-lo."
+ },
+ {
+  "i": 935,
+  "en": "Then do it!  Hurry Elisa!",
+  "max": 37,
+  "tr": "Então faça! Rápido, Elisa!"
+ },
+ {
+  "i": 936,
+  "en": "I'm going to require Commander Ruira's assistance. !NThis seal is powered by some kind of outer energy source, it can't be far away. !NIf this Seal Powering Source were to be destroyed...!NIt would make things a lot easier. ",
+  "max": 336,
+  "tr": "Vou precisar da ajuda da Comandante Ruira. !NEste selo é alimentado por algum tipo de fonte de energia externa, não deve estar longe. !NSe essa Fonte de Poder do Selo fosse destruída...!NTudo ficaria bem mais fácil."
+ },
+ {
+  "i": 937,
+  "en": "Alright!  !NAdas and I will take care of it!",
+  "max": 66,
+  "tr": "Certo! !NAdas e eu cuidaremos disso."
+ },
+ {
+  "i": 938,
+  "en": "However... once Commander Ruira enter our ethereal casting state, !NWe can't move until the spell casting is finished.!NSomeone will have to protect us until then.",
+  "max": 244,
+  "tr": "Porém... assim que a Comandante Ruira e eu entrarmos em estado etéreo, !Nnão poderemos nos mover até terminar o feitiço.!NAlguém terá que nos proteger enquanto isso."
+ },
+ {
+  "i": 939,
+  "en": "Commander Haz, please protect our lady commanders. !NI'll find and destroy the seal powering source. ",
+  "max": 151,
+  "tr": "Comandante Haz, proteja nossas comandantes, por favor. !NEu vou achar e destruir a fonte de poder do selo."
+ },
+ {
+  "i": 940,
+  "en": "Oh?  Alright... understood!",
+  "max": 40,
+  "tr": "Hã? Certo... entendido."
+ },
+ {
+  "i": 941,
+  "en": "Elisa!  Let's begin!",
+  "max": 32,
+  "tr": "Elisa! Vamos começar!"
+ },
+ {
+  "i": 942,
+  "en": "I'll take care of things here, you go ahead and get rid of the Seal Powering Source!",
+  "max": 126,
+  "tr": "Eu cuido de tudo aqui, vá e destrua a Fonte de Poder do Selo!"
+ },
+ {
+  "i": 943,
+  "en": "Okay!!NI've taken care of the source of the seal's energy, Elisa and Ruira should have no problem now.",
+  "max": 153,
+  "tr": "Pronto!!NDestruí a fonte de energia do selo, Elisa e Ruira não devem ter mais problemas."
+ },
+ {
+  "i": 944,
+  "en": "Wh... what's happening?!NIs this the sound of the seal going away?? ",
+  "max": 102,
+  "tr": "O... o que está acontecendo?!NEsse é o som do selo sumindo?"
+ },
+ {
+  "i": 945,
+  "en": "...You don't think...",
+  "max": 33,
+  "tr": "...Você não acha que..."
+ },
+ {
+  "i": 946,
+  "en": "A backup energy source??",
+  "max": 36,
+  "tr": "Uma fonte de energia reserva??"
+ },
+ {
+  "i": 947,
+  "en": "Backup energy source you say?  !NWhat do you mean?",
+  "max": 75,
+  "tr": "Fonte reserva, você diz?  !NO que quer dizer?"
+ },
+ {
+  "i": 948,
+  "en": "It means exactly that, a second energy source in case the first one malfunctions. !NLooks like that one must be destroyed as well.",
+  "max": 195,
+  "tr": "Exatamente isso, uma segunda fonte de energia caso a primeira falhe. !NParece que essa também precisa ser destruída."
+ },
+ {
+  "i": 949,
+  "en": "Silly monsters, they sure take evil seriously.!NWell, what's another energy source to bust!!NLet's go Anya!",
+  "max": 160,
+  "tr": "Monstros bobos, levam a maldade a sério mesmo.!NBem, mais uma fonte de energia para quebrar!!NVamos, Anya!"
+ },
+ {
+  "i": 950,
+  "en": "Done!!NThe seal should be powerless now.!NShall we head back?",
+  "max": 91,
+  "tr": "Pronto!!NO selo já deve estar sem poder.!NVoltamos?"
+ },
+ {
+  "i": 951,
+  "en": "I'm back!!NBoth primary and secondary sources have been destroyed.",
+  "max": 99,
+  "tr": "Voltei!!NAs fontes primária e secundária foram destruídas."
+ },
+ {
+  "i": 952,
+  "en": "Is the spell casting almost complete?",
+  "max": 55,
+  "tr": "O feitiço já está quase completo?"
+ },
+ {
+  "i": 953,
+  "en": "Not quite... going to need a bit more time.",
+  "max": 64,
+  "tr": "Ainda não... preciso de mais um pouco de tempo."
+ },
+ {
+  "i": 954,
+  "en": "Urgghh...!NI don't know how much longer I can...",
+  "max": 72,
+  "tr": "Urgghh...!NNão sei quanto tempo mais aguento..."
+ },
+ {
+  "i": 955,
+  "en": "Ruira!!!",
+  "max": 20,
+  "tr": "Ruira!!!"
+ },
+ {
+  "i": 956,
+  "en": "Uh oh, seems like the monsters caught on to our plan. !NCommander Haz, please take Commander Ruira to a safe place. ",
+  "max": 174,
+  "tr": "Opa, parece que os monstros descobriram nosso plano. !NComandante Haz, leve a Comandante Ruira para um lugar seguro. "
+ },
+ {
+  "i": 957,
+  "en": "I'm on it!",
+  "max": 22,
+  "tr": "Já vou!"
+ },
+ {
+  "i": 958,
+  "en": "Elisa... what are you doing?  Get away!",
+  "max": 58,
+  "tr": "Elisa... o que você está fazendo? Saia daí!"
+ },
+ {
+  "i": 959,
+  "en": "I'm so close... !NThe casting is almost complete!!NSir Adas, can you hold them off for a while?  Just a little while!",
+  "max": 175,
+  "tr": "Estou tão perto... !NO feitiço está quase completo!!NSir Adas, você pode segurá-los um pouco? Só um pouquinho!"
+ },
+ {
+  "i": 960,
+  "en": "Alright,!NDon't worry about monsters, you concentrate on casting!!NCommander Haz, hurry up and get Commander Ruira out of here!",
+  "max": 190,
+  "tr": "Certo,!Nnão se preocupe com os monstros, concentre-se no feitiço!!NComandante Haz, ande logo e tire a Comandante Ruira daqui!"
+ },
+ {
+  "i": 961,
+  "en": "Euk - getting out of here now!!NTake care of Elisa!  ",
+  "max": 79,
+  "tr": "Ugh! Estou saindo daqui!!NCuide da Elisa! "
+ },
+ {
+  "i": 962,
+  "en": "This time I'll be sure to protect you...",
+  "max": 60,
+  "tr": "Desta vez vou garantir que te protejo..."
+ },
+ {
+  "i": 963,
+  "en": "(That should do it..)",
+  "max": 33,
+  "tr": "(Isso deve bastar...)"
+ },
+ {
+  "i": 964,
+  "en": "The seal is broken!",
+  "max": 31,
+  "tr": "O selo está quebrado!"
+ },
+ {
+  "i": 965,
+  "en": "Commander Ruira!  How do you feel?",
+  "max": 51,
+  "tr": "Comandante Ruira! Como você está se sentindo?"
+ },
+ {
+  "i": 966,
+  "en": "Oooh my head... I feel better now, thanks.!NHow embarrassing~ ",
+  "max": 93,
+  "tr": "Ai, minha cabeça... já estou melhor, obrigada.!NQue vergonha~ "
+ },
+ {
+  "i": 967,
+  "en": "Are you guys okay?!NAnd what was that flash of light earlier?",
+  "max": 91,
+  "tr": "Vocês estão bem?!NE o que foi aquele clarão de luz de antes?"
+ },
+ {
+  "i": 968,
+  "en": "Everyone's safe.!NThe outburst of magic energy from the seal removal must have given off the light!!NNow that the gate is removed, we can enter.",
+  "max": 216,
+  "tr": "Estamos todos a salvo.!NA explosão de energia mágica ao remover o selo deve ter causado a luz!!NAgora que o portão foi removido, podemos entrar."
+ },
+ {
+  "i": 969,
+  "en": "Father!",
+  "max": 19,
+  "tr": "Pai!"
+ },
+ {
+  "i": 970,
+  "en": "Ruira, wait!!NThis isn't a place to be running around carelessly!",
+  "max": 97,
+  "tr": "Ruira, espere!!NEste não é lugar para sair correndo sem cuidado."
+ },
+ {
+  "i": 971,
+  "en": "Let's enter!",
+  "max": 24,
+  "tr": "Vamos entrar!"
+ },
+ {
+  "i": 972,
+  "en": "Regret, wait!",
+  "max": 25,
+  "tr": "Regret, espere!"
+ },
+ {
+  "i": 973,
+  "en": "This energy... I'm sure you've felt it too.!NWhoever is in there... possesses insane amounts of Dark Magic power!!NWhy I've never felt such surges in my life...!NBe careful.",
+  "max": 259,
+  "tr": "Essa energia... tenho certeza de que você também sentiu.!NQuem quer que esteja lá dentro... possui quantidades insanas de poder de Magia Sombria!!NNunca na vida senti tais ondas...!NTome cuidado."
+ },
+ {
+  "i": 974,
+  "en": "I don't care who's in there.!NI'm going to defeat it, and... save Morpice!",
+  "max": 111,
+  "tr": "Não me importa quem esteja lá dentro.!NVou derrotá-lo e... salvar o Morpice!"
+ },
+ {
+  "i": 975,
+  "en": "Wh..what is this?!",
+  "max": 30,
+  "tr": "O..o que é isso?"
+ },
+ {
+  "i": 976,
+  "en": "Gyyaaahhh!!",
+  "max": 23,
+  "tr": "Gyyaaahhh!!"
+ },
+ {
+  "i": 977,
+  "en": "General Morpice!!NPlease come to your senses!",
+  "max": 67,
+  "tr": "General Morpice!!NPor favor, recobre a razão!"
+ },
+ {
+  "i": 978,
+  "en": "Th...that guy...!N...is MORPICE??!?",
+  "max": 52,
+  "tr": "E...esse sujeito...!N...é o MORPICE?"
+ },
+ {
+  "i": 979,
+  "en": "No... that thing over there used to be Morpice...!NNow he's something else entirely! ",
+  "max": 127,
+  "tr": "Não... aquilo ali era o Morpice...!NAgora é algo totalmente diferente. "
+ },
+ {
+  "i": 980,
+  "en": "Dark energy swirls around him like an evil hurricane...!NHe didn't make a deal with the Dark Lord for power... did he??",
+  "max": 178,
+  "tr": "A energia sombria gira ao redor dele como um furacão maligno...!NSerá que ele não fez um pacto com o Senhor Sombrio por poder...?"
+ },
+ {
+  "i": 981,
+  "en": "General!!  Please!",
+  "max": 30,
+  "tr": "General!! Por favor!"
+ },
+ {
+  "i": 982,
+  "en": "I'll face him.!NCommander Haz, I'll entrust Ruira and Elisa in your hands. ",
+  "max": 112,
+  "tr": "Eu o enfrento.!NComandante Haz, confio Ruira e Elisa a você. "
+ },
+ {
+  "i": 983,
+  "en": "W...wait a sec...",
+  "max": 29,
+  "tr": "E...espere um segundo..."
+ },
+ {
+  "i": 984,
+  "en": "Soldiers in the military...!Ncan't attack their commanding officer now, can they?!NEven if he were to be possessed by Dark magic.!NI'll do everything I can to stop him!",
+  "max": 252,
+  "tr": "Soldados do exército...!Nnão podem atacar seu oficial comandante, podem?!NMesmo que ele esteja possuído por magia Sombria.!NVou fazer tudo que puder para detê-lo!"
+ },
+ {
+  "i": 985,
+  "en": "I...suppose....alright.",
+  "max": 35,
+  "tr": "Acho... que... tudo bem..."
+ },
+ {
+  "i": 986,
+  "en": "Elisa!!",
+  "max": 19,
+  "tr": "Elisa!"
+ },
+ {
+  "i": 987,
+  "en": "Then... good luck, brave warrior.!NThat guy over there can beat me up with his eyes closed...  you better have some tricks up your sleeve.",
+  "max": 207,
+  "tr": "Então... boa sorte, valente guerreiro.!NAquele ali pode me derrotar de olhos fechados... é melhor você ter algum truque na manga."
+ },
+ {
+  "i": 988,
+  "en": "I wish you well.",
+  "max": 28,
+  "tr": "Desejo-lhe o melhor."
+ },
+ {
+  "i": 989,
+  "en": "Here we go... Morpice...",
+  "max": 36,
+  "tr": "Aqui vamos nós... Morpice..."
+ },
+ {
+  "i": 990,
+  "en": "Please... regain your senses!",
+  "max": 43,
+  "tr": "Por favor... recobre os sentidos!"
+ },
+ {
+  "i": 991,
+  "en": "Ooorgggh.... Auuuuugh.",
+  "max": 34,
+  "tr": "Ooorgggh.... Auuuuugh."
+ },
+ {
+  "i": 992,
+  "en": "...It's no use!!NPossessed by Dark spirits, he has no memory of who he is!  ",
+  "max": 114,
+  "tr": "...É inútil!!NPossuído por espíritos Sombrios, ele não lembra quem é!"
+ },
+ {
+  "i": 993,
+  "en": "I can't wait any longer...!N(..I hope I don't have to kill him..)",
+  "max": 97,
+  "tr": "Não posso esperar mais...!N(..Espero não ter que matá-lo..)"
+ },
+ {
+  "i": 994,
+  "en": "NOO!!!",
+  "max": 18,
+  "tr": "NÃOO!!!"
+ },
+ {
+  "i": 995,
+  "en": "Father!!!!NFather, please wake up!! ",
+  "max": 54,
+  "tr": "Pai!!!!NPai, por favor, acorde!! "
+ },
+ {
+  "i": 996,
+  "en": "Rrrggh....Urrgh...",
+  "max": 30,
+  "tr": "Rrrggh....Urrgh..."
+ },
+ {
+  "i": 997,
+  "en": "General Morpice!!NWhy.... why did it have to be this way...",
+  "max": 88,
+  "tr": "General Morpice!!NPor que... por que tinha que ser assim...?"
+ },
+ {
+  "i": 998,
+  "en": "Haz, wait...!NLet me try something! ",
+  "max": 54,
+  "tr": "Haz, espere...!NDeixe-me tentar uma coisa! "
+ },
+ {
+  "i": 999,
+  "en": "Sancti pikae rurul nomen toom~!NSetioranio nos a malo!!!",
+  "max": 84,
+  "tr": "Sancti pikae rurul nomen toom~!NSetioranio nos a malo!!!"
+ },
+ {
+  "i": 1000,
+  "en": "Are you the Dark Force leader?",
+  "max": 45,
+  "tr": "Você é o líder da Força Sombria?"
+ },
+ {
+  "i": 1001,
+  "en": "Huhu.. a human in a place like this...",
+  "max": 57,
+  "tr": "Hehe... um humano num lugar como este..."
+ },
+ {
+  "i": 1002,
+  "en": "I don't know why you decided to come here but...",
+  "max": 72,
+  "tr": "Não sei por que você decidiu vir, mas..."
+ },
+ {
+  "i": 1003,
+  "en": "How gallant of you.!NEspecially all by yourself.",
+  "max": 72,
+  "tr": "Que galante da sua parte.!NPrincipalmente vindo sozinho."
+ },
+ {
+  "i": 1004,
+  "en": "...He's quick!!N(I didn't even realize he vanished...)",
+  "max": 81,
+  "tr": "...Ele é rápido!!N(Nem percebi que ele sumiu...)"
+ },
+ {
+  "i": 1005,
+  "en": "Your nervousness is written all over your face.!NYou didn't come all the way here just to sweat, did you?",
+  "max": 157,
+  "tr": "Seu nervosismo está escrito na sua cara.!NVocê não veio até aqui só para suar, veio?"
+ },
+ {
+  "i": 1006,
+  "en": "Huhuhuhu...!NI'm not even trying.!NMy real power... begins now!",
+  "max": 94,
+  "tr": "Huhuhuhu...!NNem estou me esforçando.!NMeu verdadeiro poder... começa agora!"
+ },
+ {
+  "i": 1007,
+  "en": "(W..what energy!! )!N(Even the air stinks of darkness.)",
+  "max": 82,
+  "tr": "(Q..que energia!! )!N(Até o ar fede a trevas.)"
+ },
+ {
+  "i": 1008,
+  "en": "Kekeke...!NYou've got courage, I'll give you that!  HAHAHAHA!",
+  "max": 91,
+  "tr": "Kekeke...!NVocê tem coragem, admito! HAHAHAHA!"
+ },
+ {
+  "i": 1009,
+  "en": "(I only have time to cast one spell, it'll have to finish him.)!N(Otherwise all my training... will have been for nothing.)",
+  "max": 184,
+  "tr": "(Só tenho tempo para um feitiço, ele terá que acabar com ele.)!N(Senão todo o meu treinamento... terá sido em vão.)"
+ },
+ {
+  "i": 1010,
+  "en": "Todo~Rin~Rafeaeri",
+  "max": 29,
+  "tr": "Todo~Rin~Rafeaeri"
+ },
+ {
+  "i": 1011,
+  "en": "Th..that spell.... it isn't...",
+  "max": 45,
+  "tr": "E..esse feitiço... não é..."
+ },
+ {
+  "i": 1012,
+  "en": "Ractor Koum~!",
+  "max": 25,
+  "tr": "Ractor Koum~!"
+ },
+ {
+  "i": 1013,
+  "en": "*Pant pant*",
+  "max": 23,
+  "tr": "*Ofega ofega*"
+ },
+ {
+  "i": 1014,
+  "en": "Hooo...!NDid... did it work?  ",
+  "max": 45,
+  "tr": "Hooo...!NFuncionou?  "
+ },
+ {
+  "i": 1015,
+  "en": "You silly fool...!NHow dare you use the Holy Gem's power...",
+  "max": 88,
+  "tr": "Tolo insensato...!NComo ousa usar o poder da Gema Sagrada...?"
+ },
+ {
+  "i": 1016,
+  "en": "(Drat... he lives.  Is this... the end?)",
+  "max": 60,
+  "tr": "(Droga... ele vive. É este... o fim?)"
+ },
+ {
+  "i": 1017,
+  "en": "Kekekek",
+  "max": 19,
+  "tr": "Kekekek"
+ },
+ {
+  "i": 1018,
+  "en": "I must say, quite deadly!  It would be a waste to end such a talented caster.!NWhy not join my forces?  You'll be infinitely more powerful! ",
+  "max": 210,
+  "tr": "Devo dizer, bem mortal! Seria um desperdício acabar com um mago tão talentoso.!NPor que não se une às minhas forças? Você será infinitamente mais poderoso! "
+ },
+ {
+  "i": 1019,
+  "en": "Will not yield I see...!NThen... how about this.",
+  "max": 72,
+  "tr": "Não cede, estou vendo...!NEntão... que tal isto?"
+ },
+ {
+  "i": 1020,
+  "en": "WUUAAAAGGGHH!",
+  "max": 25,
+  "tr": "WUUAAAAGGGHH!!"
+ },
+ {
+  "i": 1021,
+  "en": "Painful, isn't it?!NJust tell me where the Holy Gem is and it'll all go away.",
+  "max": 115,
+  "tr": "Dói, não é?!NDiga onde está a Gema Sagrada e tudo isso vai passar."
+ },
+ {
+  "i": 1022,
+  "en": "Just.... KILL ME!",
+  "max": 29,
+  "tr": "Apenas... ME MATE!"
+ },
+ {
+  "i": 1023,
+  "en": "Stubborn fool!!NVery soon you will lose consciousness... and become my faithful servant. !NWhen that happens, you'll be telling me everything... regardless of whether I ask for it! HAHAHAHA! ",
+  "max": 286,
+  "tr": "Tolo teimoso!!NEm breve você perderá a consciência... e se tornará meu fiel servo. !NQuando isso acontecer, você me contará tudo... mesmo sem eu pedir! HAHAHAHA! "
+ },
+ {
+  "i": 1024,
+  "en": "NOOO..OOOARARARAGGGHHH!",
+  "max": 35,
+  "tr": "NÃO..OOOARARARAGGGHHH!"
+ },
+ {
+  "i": 1025,
+  "en": "Kekeke.. with the power of darkness...!NYou'll be many times more powerful than now.  Why go through all this pain, just to stay weak? ",
+  "max": 202,
+  "tr": "Kekeke... com o poder das trevas...!NVocê será muitas vezes mais poderoso do que agora. Por que passar por toda essa dor só para continuar fraco? "
+ },
+ {
+  "i": 1026,
+  "en": "(If I accept his dark energy...)!N(I can defeat him with it.)!N",
+  "max": 94,
+  "tr": "(Se eu aceitar a energia sombria dele...)!N(posso derrotá-lo com ela.)!N"
+ },
+ {
+  "i": 1027,
+  "en": "Fine.. You win!!NI... accept your offer. !NThe Holy Gem is...",
+  "max": 91,
+  "tr": "Tá... você venceu!!NEu... aceito sua oferta. !NA Gema Sagrada está..."
+ },
+ {
+  "i": 1028,
+  "en": "!CHAHAHA  Thanks for the location, foolish human!!N!CI will keep my end of the bargain!!N!COh did I mention... you will lose your MEMORY?!? !N!CHAHAHAHAHA!!",
+  "max": 234,
+  "tr": "!CHAHAHA Obrigado pela localização, humano tolo!!N!CVou cumprir minha parte do trato!!N!CAh, mencionei que... você vai perder a MEMÓRIA?!? !N!CHAHAHAHAHA!!"
+ },
+ {
+  "i": 1029,
+  "en": "Commander Ruira!!NIs this a vision of his past memory? ",
+  "max": 82,
+  "tr": "Comandante Ruira!!NÉ uma visão das lembranças passadas dele?"
+ },
+ {
+  "i": 1030,
+  "en": "This means... General Morpice accepted the Dark power... to defeat Black Hood with it.",
+  "max": 129,
+  "tr": "Isso significa que... o General Morpice aceitou o poder Sombrio... para derrotar o Black Hood com ele."
+ },
+ {
+  "i": 1031,
+  "en": "When his Holy Magic failed to kill, he took a risky gamble.!NHe must not have realized the Dark Lord had a plan for his own safety. ",
+  "max": 198,
+  "tr": "Quando sua Magia Sagrada não conseguiu matar, ele fez uma aposta arriscada.!NEle não deve ter percebido que o Senhor Sombrio tinha um plano para a própria segurança. "
+ },
+ {
+  "i": 1032,
+  "en": "Rrrgghh....",
+  "max": 23,
+  "tr": "Rrrgghh...."
+ },
+ {
+  "i": 1033,
+  "en": "Father!",
+  "max": 19,
+  "tr": "Pai!"
+ },
+ {
+  "i": 1034,
+  "en": "General Morpice, please... come back!",
+  "max": 55,
+  "tr": "General Morpice, por favor... volte!"
+ },
+ {
+  "i": 1035,
+  "en": "Fell for a dumb trick... to that Dark idiot...",
+  "max": 69,
+  "tr": "Caí num truque bobo... daquele idiota Sombrio..."
+ },
+ {
+  "i": 1036,
+  "en": "HeuK!",
+  "max": 17,
+  "tr": "HeuK!"
+ },
+ {
+  "i": 1037,
+  "en": "We have no time to be wasting here!!NThere must be a cure for him back at Deva Castle!",
+  "max": 129,
+  "tr": "Não temos tempo a perder aqui!!NDeve haver uma cura para ele no Deva Castle!"
+ },
+ {
+  "i": 1038,
+  "en": "No.!NIt's too late..... for me.",
+  "max": 46,
+  "tr": "Não.!NÉ tarde demais... para mim."
+ },
+ {
+  "i": 1039,
+  "en": "I know myself better than anyone...!N..and this \"condition\"... isn't something that can be treated. ",
+  "max": 150,
+  "tr": "Conheço a mim mesmo melhor que ninguém...!N...e esta \"condição\"... não pode ser tratada. "
+ },
+ {
+  "i": 1040,
+  "en": "UGGHKK!",
+  "max": 19,
+  "tr": "UGGHKK!"
+ },
+ {
+  "i": 1041,
+  "en": "Father!  Don't say such things.!NI'm sure the Heavenly ones... can figure... something..",
+  "max": 132,
+  "tr": "Pai! Não diga essas coisas.!NTenho certeza de que os Celestiais... podem... fazer algo.."
+ },
+ {
+  "i": 1042,
+  "en": "I'm so sorry, Ruira.!NIt seems, I never treated you with warmth... or kindness. ",
+  "max": 120,
+  "tr": "Sinto muito, Ruira.!NParece que nunca te tratei com carinho... nem gentileza. "
+ },
+ {
+  "i": 1043,
+  "en": "I know!!NSo come with us, get treated, and... start treating me nicely!!!! ",
+  "max": 112,
+  "tr": "Eu sei!!NEntão venha conosco, se trate e... comece a me tratar bem!!!! "
+ },
+ {
+  "i": 1044,
+  "en": "To think, all that training, not spending time with family...was all for the fight against darkness...",
+  "max": 153,
+  "tr": "Pensar que todo aquele treinamento, sem passar tempo com a família... foi tudo para a luta contra as trevas..."
+ },
+ {
+  "i": 1045,
+  "en": "Holy Gem!!",
+  "max": 22,
+  "tr": "Gema Sagrada!!"
+ },
+ {
+  "i": 1046,
+  "en": "That Black hooded fool... is sure to be on his way towards the Holy Gem!!NIf he were to absorb its power... there is no stopping his conquest.",
+  "max": 213,
+  "tr": "Aquele tolo de capuz preto com certeza está a caminho da Gema Sagrada!!NSe ele absorver seu poder... nada vai deter sua conquista."
+ },
+ {
+  "i": 1047,
+  "en": "AGGHH!",
+  "max": 18,
+  "tr": "AGGHH!"
+ },
+ {
+  "i": 1048,
+  "en": "Well... it has been an honor.  It seems my time in this world is done.",
+  "max": 105,
+  "tr": "Bem... foi uma honra. Parece que meu tempo neste mundo acabou."
+ },
+ {
+  "i": 1049,
+  "en": "The Holy Gem... defend it with your life.!NDefeat the hooded injustice.. and bring... peace....to this....",
+  "max": 159,
+  "tr": "A Gema Sagrada... defenda-a com sua vida.!NDerrote a injustiça encapuzada.. e traga... paz... a este..."
+ },
+ {
+  "i": 1050,
+  "en": "NNGGHHAA!!",
+  "max": 22,
+  "tr": "NNGGHHAA!!"
+ },
+ {
+  "i": 1051,
+  "en": "FATHER!!!!!!!!",
+  "max": 26,
+  "tr": "PAI!!!!!!"
+ },
+ {
+  "i": 1052,
+  "en": "!cFFFF00Chapter 5. The Holy Gem!cFFFFFF",
+  "max": 58,
+  "tr": "!cFFFF00Capítulo 5. A Gema Sagrada!cFFFFFF"
+ },
+ {
+  "i": 1053,
+  "en": "Ruira!!!",
+  "max": 20,
+  "tr": "Ruira!!!"
+ },
+ {
+  "i": 1054,
+  "en": "Let's return to the war room.!NCommander Haz... please look after Ruira.",
+  "max": 108,
+  "tr": "Vamos voltar para a sala de guerra.!NComandante Haz... cuide da Ruira, por favor."
+ },
+ {
+  "i": 1055,
+  "en": "The way is packed full of monsters, no doubt.!NWith Ruira like this... making it back won't be easy.",
+  "max": 150,
+  "tr": "O caminho deve estar cheio de monstros.!NCom a Ruira assim... voltar não será fácil."
+ },
+ {
+  "i": 1056,
+  "en": "I'll pierce a path through the monsters straight to the castle.!NCommanders can follow closely through. ",
+  "max": 156,
+  "tr": "Vou abrir caminho entre os monstros direto até o castelo.!NOs Comandantes podem me seguir de perto. "
+ },
+ {
+  "i": 1057,
+  "en": "Looks like I'm here first?",
+  "max": 39,
+  "tr": "Cheguei primeiro?"
+ },
+ {
+  "i": 1058,
+  "en": "This is no time to be worrying about the others!!NIf the Holy Gem were to make it into Shaturu's hands...it's ALLL over!",
+  "max": 180,
+  "tr": "Não é hora de se preocupar com os outros!!NSe a Gema Sagrada cair nas mãos do Shaturu... ACABOU TUDO!"
+ },
+ {
+  "i": 1059,
+  "en": "I'm gonna ask miss Elementalist if she's heard anything.!NYou too, get off your butt and help me locate it!",
+  "max": 160,
+  "tr": "Vou perguntar à senhorita Elementalista se ela ouviu algo.!NVocê também, levante daí e me ajude a localizá-la!"
+ },
+ {
+  "i": 1060,
+  "en": "Glad to see everyone's safe!!NHow is Commander Ruira holding up?",
+  "max": 96,
+  "tr": "Que bom ver que todos estão a salvo!!NComo está a Comandante Ruira?"
+ },
+ {
+  "i": 1061,
+  "en": "I.. need to be alone...",
+  "max": 35,
+  "tr": "Preciso... ficar sozinha..."
+ },
+ {
+  "i": 1062,
+  "en": "Commander Ruira...",
+  "max": 30,
+  "tr": "Comandante Ruira..."
+ },
+ {
+  "i": 1063,
+  "en": "Let her be...",
+  "max": 25,
+  "tr": "Deixem-na..."
+ },
+ {
+  "i": 1064,
+  "en": "She just watched her iron willed general of a father pass away in front of her.!NI don't want to meet the person who's okay after something like that.",
+  "max": 225,
+  "tr": "Ela acabou de ver o pai, um general de vontade de ferro, morrer diante dela.!NNão quero conhecer quem esteja bem depois de algo assim."
+ },
+ {
+  "i": 1065,
+  "en": "Oh!  I remember General Morpice mentioned a Holy Gem... and how we should defend it.!NWhat should we do??",
+  "max": 157,
+  "tr": "Ah! Lembro que o General Morpice mencionou uma Gema Sagrada... e que devíamos defendê-la.!NO que devemos fazer?"
+ },
+ {
+  "i": 1066,
+  "en": "If you tell me its whereabouts, I'll check it out.!NWhere is it located?",
+  "max": 108,
+  "tr": "Se me disser onde está, vou verificar.!NOnde ela fica?"
+ },
+ {
+  "i": 1067,
+  "en": "Well, I don't really know myself.",
+  "max": 49,
+  "tr": "Bem, eu mesmo não sei direito."
+ },
+ {
+  "i": 1068,
+  "en": "Oh, either Generals Lu or Ecne should know for sure.",
+  "max": 78,
+  "tr": "Ah, com certeza os Generais Lu ou Ecne sabem."
+ },
+ {
+  "i": 1069,
+  "en": "Then I'm off to the War Room to ask them. !NYou two, please look after Commander Ruira. ",
+  "max": 132,
+  "tr": "Então vou à Sala de Guerra perguntar a eles. !NVocês dois, cuidem da Comandante Ruira. "
+ },
+ {
+  "i": 1070,
+  "en": "They sure are taking their sweet time...!NDo you think something happened??",
+  "max": 112,
+  "tr": "Estão demorando bastante...!NSerá que aconteceu algo?"
+ },
+ {
+  "i": 1071,
+  "en": "Oh stop worrying, Chael.!NWe're talking 3 of the highest ranking officers of the Royal Guard here.!NThey can take care of themselves.",
+  "max": 199,
+  "tr": "Ah, não se preocupe, Chael.!NEstamos falando de 3 dos oficiais de mais alta patente da Guarda Real.!NEles sabem se cuidar."
+ },
+ {
+  "i": 1072,
+  "en": "Yeah... you do have a point.",
+  "max": 42,
+  "tr": "É... você tem razão."
+ },
+ {
+  "i": 1073,
+  "en": "You're late!!NAnd what of General Morpice?!NAnd the rest of the Commanders??",
+  "max": 114,
+  "tr": "Você está atrasado!!NE o General Morpice?!NE o resto dos Comandantes?"
+ },
+ {
+  "i": 1074,
+  "en": "That is... umm,",
+  "max": 27,
+  "tr": "Isso é... hum,"
+ },
+ {
+  "i": 1075,
+  "en": "No way... this is great General Morpice we're talking about!!NHow can someone of his abilities...?",
+  "max": 147,
+  "tr": "Impossível... estamos falando do grande General Morpice!!NComo alguém com a capacidade dele...?"
+ },
+ {
+  "i": 1076,
+  "en": "I know it sounds hard to believe... but it's the truth.!NAnd the Holy Gem... where can I find it?",
+  "max": 145,
+  "tr": "Sei que é difícil de acreditar... mas é a verdade.!NE a Gema Sagrada... onde posso encontrá-la?"
+ },
+ {
+  "i": 1077,
+  "en": "How do you know about the Holy Gem?!",
+  "max": 54,
+  "tr": "Como você sabe da Gema Sagrada?"
+ },
+ {
+  "i": 1078,
+  "en": "Before General Morpice passed on, !Nhe mentioned the Dark monsters were after the Holy Gem...!Nand that we must prevent them from obtaining it.",
+  "max": 214,
+  "tr": "Antes de o General Morpice falecer, !Nele mencionou que os monstros Sombrios estavam atrás da Gema Sagrada...!Ne que devemos impedir que a consigam."
+ },
+ {
+  "i": 1079,
+  "en": "I'm sorry but the location of the Holy Gem is a secret!Nonly known by members of the Heavenly Realm...!NI wish I could help.",
+  "max": 186,
+  "tr": "Sinto muito, mas a localização da Gema Sagrada é um segredo!Nconhecido apenas por membros do Reino Celestial...!NGostaria de poder ajudar."
+ },
+ {
+  "i": 1080,
+  "en": "I see... then I must meet with Generals Lu and Ecne.!NWhere can I find them?",
+  "max": 114,
+  "tr": "Entendo... então preciso me encontrar com os Generais Lu e Ecne.!NOnde posso encontrá-los?"
+ },
+ {
+  "i": 1081,
+  "en": "The two generals lead our forces back to  Aria Castle which is once again under heavy attack.",
+  "max": 139,
+  "tr": "Os dois generais lideram nossas forças de volta ao Aria Castle, que está mais uma vez sob forte ataque."
+ },
+ {
+  "i": 1082,
+  "en": "Aria Castle huh... which is over next to... ",
+  "max": 66,
+  "tr": "Aria Castle, é? ... que fica ao lado de... "
+ },
+ {
+  "i": 1083,
+  "en": "You can find it Southeast from Deva Castle.!NIt was occupied by Dark Forces, until General Lu reclaimed it.",
+  "max": 160,
+  "tr": "Fica ao Sudeste do Deva Castle.!NFoi ocupado pelas Forças Sombrias até o General Lu retomá-lo."
+ },
+ {
+  "i": 1084,
+  "en": "I see.  Thank you.",
+  "max": 30,
+  "tr": "Entendo. Obrigado."
+ },
+ {
+  "i": 1085,
+  "en": "Hey!  Just where do you think you're headed?!",
+  "max": 67,
+  "tr": "Ei! Para onde você pensa que vai?"
+ },
+ {
+  "i": 1086,
+  "en": "I will head to Aria Castle myself, and visit General Lu. ",
+  "max": 85,
+  "tr": "Eu mesmo irei ao Aria Castle visitar o General Lu. "
+ },
+ {
+  "i": 1087,
+  "en": "This isn't something a foolish newb like yourself can handle...!NI will visit Aria Castle myself!",
+  "max": 145,
+  "tr": "Isso não é algo que um novato tolo como você possa resolver...!NEu mesmo visitarei o Aria Castle!"
+ },
+ {
+  "i": 1088,
+  "en": "Chael, you can't.!NYour duty is to defend Deva Castle! ",
+  "max": 82,
+  "tr": "Chael, você não pode.!NSeu dever é defender o Deva Castle. "
+ },
+ {
+  "i": 1089,
+  "en": "Gah...",
+  "max": 18,
+  "tr": "Gah..."
+ },
+ {
+  "i": 1090,
+  "en": "(I better head over there.)",
+  "max": 40,
+  "tr": "(Melhor eu ir para lá.)"
+ },
+ {
+  "i": 1091,
+  "en": "Commander Chael, we're in trouble!",
+  "max": 51,
+  "tr": "Comandante Chael, estamos em apuros!"
+ },
+ {
+  "i": 1092,
+  "en": "What is it??",
+  "max": 24,
+  "tr": "O que houve?"
+ },
+ {
+  "i": 1093,
+  "en": "Aria Castle is in danger!",
+  "max": 37,
+  "tr": "O Aria Castle está em perigo!"
+ },
+ {
+  "i": 1094,
+  "en": "Didn't we recently regain occupation of Aria Castle?!NJust what is happening over there? ",
+  "max": 133,
+  "tr": "Não tínhamos retomado o Aria Castle há pouco?!NO que está acontecendo lá? "
+ },
+ {
+  "i": 1095,
+  "en": "The Dark Army regrouped and attacked again...not only with greater numbers but a much more skilled force.",
+  "max": 157,
+  "tr": "O Exército Sombrio se reagrupou e atacou de novo... não só em maior número, mas com uma força muito mais habilidosa."
+ },
+ {
+  "i": 1096,
+  "en": "Skilled force??!NWhat is the meaning of this?!",
+  "max": 69,
+  "tr": "Força habilidosa??!NO que significa isso?!"
+ },
+ {
+  "i": 1097,
+  "en": "Th...that is... the monsters have somehow grown incredibly strong, !Nand...not even Generals Lu and Ecne and their forces can hold them back.!NI'm not even talking about Dark Captains and Commanders... but regular monsters!",
+  "max": 334,
+  "tr": "I...isso é... os monstros ficaram incrivelmente fortes de algum jeito, !Ne... nem os Generais Lu e Ecne com suas forças conseguem contê-los.!NNão estou falando de Capitães e Comandantes Sombrios... mas de monstros comuns!"
+ },
+ {
+  "i": 1098,
+  "en": "(Does this mean... Shaturu already absorbed the Holy Gem?!)",
+  "max": 88,
+  "tr": "(Isso significa... que o Shaturu já absorveu a Gema Sagrada?)"
+ },
+ {
+  "i": 1099,
+  "en": "...This can't be...",
+  "max": 31,
+  "tr": "...Não pode ser..."
+ },
+ {
+  "i": 1100,
+  "en": "Even their retreat to Deva Castle was blocked...and without quick assistance, their survival is unlikely.!NWe must dispatch troops with haste!  ",
+  "max": 216,
+  "tr": "Até a retirada deles para o Deva Castle foi bloqueada... e sem ajuda rápida, é improvável que sobrevivam.!NDevemos enviar tropas imediatamente!  "
+ },
+ {
+  "i": 1101,
+  "en": "Frey!  How many active troops does Deva Castle have?",
+  "max": 78,
+  "tr": "Frey! Quantas tropas ativas o Deva Castle tem?"
+ },
+ {
+  "i": 1102,
+  "en": "Excluding those defending Deva Castle, about 1000 soldiers of the guard.  !NAnd also the 3 commanders that just returned...Haz, Elisa, Ruira and Sir Adas. ",
+  "max": 232,
+  "tr": "Sem contar os que defendem o Deva Castle, cerca de 1000 soldados da guarda.  !NE também os 3 comandantes que acabaram de voltar... Haz, Elisa, Ruira e Sir Adas. "
+ },
+ {
+  "i": 1103,
+  "en": "I will take 500 soldiers with me to Aria Castle.!NFrey, you remain here with the Commanders and defend Deva Castle! ",
+  "max": 174,
+  "tr": "Levarei 500 soldados comigo ao Aria Castle.!NFrey, você fica aqui com os Comandantes e defende o Deva Castle! "
+ },
+ {
+  "i": 1104,
+  "en": "I understand, Chael.",
+  "max": 32,
+  "tr": "Entendo, Chael."
+ },
+ {
+  "i": 1105,
+  "en": "Lieutenant, please alert the troops to prepare for the expedition.",
+  "max": 99,
+  "tr": "Tenente, avise as tropas para se prepararem para a expedição."
+ },
+ {
+  "i": 1106,
+  "en": "Understood.",
+  "max": 23,
+  "tr": "Entendido."
+ },
+ {
+  "i": 1107,
+  "en": "Recruit... I want you to join the expedition!",
+  "max": 67,
+  "tr": "Recruta... quero que você se junte à expedição!"
+ },
+ {
+  "i": 1108,
+  "en": "Umm.. about that, I have some other matters... ",
+  "max": 70,
+  "tr": "Hum.. sobre isso, tenho outros assuntos... "
+ },
+ {
+  "i": 1109,
+  "en": "This is neither the time for personal matters, nor cowardly excuses!  ",
+  "max": 105,
+  "tr": "Este não é momento para assuntos pessoais nem desculpas covardes!  "
+ },
+ {
+  "i": 1110,
+  "en": "Selfish fool...",
+  "max": 27,
+  "tr": "Tolo egoísta..."
+ },
+ {
+  "i": 1111,
+  "en": "Then I'm off, Frey.!NI trust Deva Castle in your hands! ",
+  "max": 84,
+  "tr": "Então estou indo, Frey.!NConfio o Deva Castle a você! "
+ },
+ {
+  "i": 1112,
+  "en": "Alright!!NBe safe, Chael.",
+  "max": 37,
+  "tr": "Certo!!NCuide-se, Chael."
+ },
+ {
+  "i": 1113,
+  "en": "I must also get going.",
+  "max": 34,
+  "tr": "Eu também preciso ir."
+ },
+ {
+  "i": 1114,
+  "en": "(..I'm certain I've seen him somewhere..)",
+  "max": 61,
+  "tr": "(..Tenho certeza de que já o vi em algum lugar..)"
+ },
+ {
+  "i": 1115,
+  "en": "I better find Anya and discuss what to do!!NI hope I'm not too late...!N",
+  "max": 108,
+  "tr": "Melhor eu achar a Anya e conversar sobre o que fazer!!NEspero não ser tarde demais...!N"
+ },
+ {
+  "i": 1116,
+  "en": "So?  Did you find where the Holy Gem is? ",
+  "max": 61,
+  "tr": "E então? Descobriu onde está a Gema Sagrada? "
+ },
+ {
+  "i": 1117,
+  "en": "...We're too late!!NI'm pretty sure Shaturu got to it already. ",
+  "max": 94,
+  "tr": "...Chegamos tarde demais!!NQuase certeza de que o Shaturu já pegou. "
+ },
+ {
+  "i": 1118,
+  "en": "No way... are you sure??!NThat's the one thing we were suppose to prevent...",
+  "max": 114,
+  "tr": "Não acredito... tem certeza??!NEra a única coisa que devíamos impedir..."
+ },
+ {
+  "i": 1119,
+  "en": "You kept wasting time helping other people...!NNow look at us, unable to save the world!!NHow do you plan on fixing this, mister?!",
+  "max": 195,
+  "tr": "Você ficou perdendo tempo ajudando os outros...!NAgora olhe só, não conseguimos salvar o mundo!!NComo pretende consertar isso, senhor?!"
+ },
+ {
+  "i": 1120,
+  "en": "Hmm...yeah!!NWe head to the past one more time!!",
+  "max": 72,
+  "tr": "Hmm... é!!NVamos ao passado mais uma vez!!"
+ },
+ {
+  "i": 1121,
+  "en": "We travel to a time before Shaturu obtains the Holy Gem and take it first.  !NThis way, Shaturu and his Dark Army can't grow so strong. !NAnya, please... it's the only way! ",
+  "max": 259,
+  "tr": "Viajaremos para uma época antes de o Shaturu obter a Gema Sagrada e a pegaremos primeiro.  !NAssim o Shaturu e seu Exército Sombrio não ficarão tão fortes. !NAnya, por favor... é o único jeito! "
+ },
+ {
+  "i": 1122,
+  "en": "I want to say no, but...I suppose there is no other way.",
+  "max": 84,
+  "tr": "Eu queria dizer não, mas... acho que não há outro jeito."
+ },
+ {
+  "i": 1123,
+  "en": "There are too many people here, let's head to someplace more secluded. ",
+  "max": 106,
+  "tr": "Há gente demais aqui, vamos para um lugar mais reservado. "
+ },
+ {
+  "i": 1124,
+  "en": "Anya... I'm in your debt!",
+  "max": 37,
+  "tr": "Anya... estou em dívida com você!"
+ },
+ {
+  "i": 1125,
+  "en": "Oh Great Creator... the beginning of space and end of time...",
+  "max": 91,
+  "tr": "Ó Grande Criador... início do espaço e fim do tempo..."
+ },
+ {
+  "i": 1126,
+  "en": "I borrow from thy neverending wisdom...to traverse the space-time continuum...!NPlease watch over us as we bring balance at last, and open a Dimensional Gate to the past!",
+  "max": 255,
+  "tr": "Tomo emprestada tua sabedoria sem fim... para atravessar o contínuo espaço-tempo...!NProteja-nos enquanto finalmente trazemos o equilíbrio, e abra um Portal Dimensional para o passado!"
+ },
+ {
+  "i": 1127,
+  "en": "Anya!!!!",
+  "max": 20,
+  "tr": "Anya!!!!"
+ },
+ {
+  "i": 1128,
+  "en": "Nnngh... are we in the right time?",
+  "max": 51,
+  "tr": "Nnngh... estamos na época certa?"
+ },
+ {
+  "i": 1129,
+  "en": "Are you alright Anya?",
+  "max": 33,
+  "tr": "Você está bem, Anya?"
+ },
+ {
+  "i": 1130,
+  "en": "I'm okay.!NMy head hurts as expected... !NAnyway let's check the date with a villager, then figure out what to do!",
+  "max": 171,
+  "tr": "Estou bem.!NMinha cabeça dói, como esperado... !NEnfim, vamos checar a data com um aldeão e depois ver o que fazer!"
+ },
+ {
+  "i": 1131,
+  "en": "Sounds like a plan!",
+  "max": 31,
+  "tr": "Bom plano!"
+ },
+ {
+  "i": 1132,
+  "en": "Hello there young traveler~!NHow long will you be staying?",
+  "max": 87,
+  "tr": "Olá, jovem viajante~!NQuanto tempo vai ficar?"
+ },
+ {
+  "i": 1133,
+  "en": "Uh, actually...",
+  "max": 27,
+  "tr": "Hã, na verdade..."
+ },
+ {
+  "i": 1134,
+  "en": "Hmm?  Not a traveler eh?!NYour eyes don't lie, I can tell you are very tired.!NDon't worry I'll give you a great rate!!NA rest at the Inn fully restores HP and SP you know~",
+  "max": 258,
+  "tr": "Hm? Não é viajante?!NSeus olhos não mentem, vejo que está muito cansado.!NNão se preocupe, farei um ótimo preço!!NDescansar na Pousada restaura totalmente HP e SP, sabia?~"
+ },
+ {
+  "i": 1135,
+  "en": "Sorry, but... I have some very urgent errands to run.!NI have been traveling a lot and I have a question...!NWhat year is this?",
+  "max": 190,
+  "tr": "Desculpe, mas... tenho uns recados muito urgentes.!NTenho viajado muito e tenho uma pergunta...!NEm que ano estamos?"
+ },
+ {
+  "i": 1136,
+  "en": "Why it's the year 348, according to the Andra calendar!!NYou must do a lot of traveling... at such a young age too.",
+  "max": 172,
+  "tr": "Ora, no ano 348, segundo o calendário Andra!!NDeve viajar bastante... e com tão pouca idade."
+ },
+ {
+  "i": 1137,
+  "en": "(The year 348, means... peace under the Heavenly tribe's rule..)!N(It seems we're in the right time era.)!N",
+  "max": 160,
+  "tr": "(O ano 348 significa... paz sob o governo da tribo celestial..)!N(Parece que estamos na época certa.)!N"
+ },
+ {
+  "i": 1138,
+  "en": "Why so serious, young traveler?",
+  "max": 46,
+  "tr": "Por que tão sério, jovem viajante?"
+ },
+ {
+  "i": 1139,
+  "en": "Oh... it's nothing.!NWell, thank you for your help.",
+  "max": 76,
+  "tr": "Ah... não é nada.!NBem, obrigado pela ajuda."
+ },
+ {
+  "i": 1140,
+  "en": "One more thing, do you by any chance know who the famous Archmage of Deva Castle is?",
+  "max": 126,
+  "tr": "Mais uma coisa, por acaso o senhor sabe quem é o famoso Arquimago do Deva Castle?"
+ },
+ {
+  "i": 1141,
+  "en": "Hmm?  Archmage??",
+  "max": 28,
+  "tr": "Hm? Arquimago??"
+ },
+ {
+  "i": 1142,
+  "en": "To tell you the truth, I traveled here in hopes of learning magic...!Nto one day become great like General Morpice.!NI was hoping someone here would take me in as an apprentice.",
+  "max": 265,
+  "tr": "Para falar a verdade, vim aqui na esperança de aprender magia...!Npara um dia ser grande como o General Morpice.!NEu esperava que alguém aqui me aceitasse como aprendiz."
+ },
+ {
+  "i": 1143,
+  "en": "You want to be a sorcerer... in a peaceful time like this?",
+  "max": 87,
+  "tr": "Você quer ser feiticeiro... em tempos de paz como estes?"
+ },
+ {
+  "i": 1144,
+  "en": "You see... umm...",
+  "max": 29,
+  "tr": "Bem... hum..."
+ },
+ {
+  "i": 1145,
+  "en": "Well, I suppose it's none of my business.!NNorth of the Deva Square lives Zelos, you should give him a visit.!NNot only is he Morpice' teacher, but a respected sage by all... even by the Heavenly nobles!",
+  "max": 304,
+  "tr": "Bem, suponho que não é da minha conta.!NAo norte da Praça Deva mora o Zelos, faça uma visita.!NEle não só é mestre do Morpice, como um sábio respeitado por todos... até pelos nobres celestiais!"
+ },
+ {
+  "i": 1146,
+  "en": "I see!  Thank you for your help.",
+  "max": 48,
+  "tr": "Entendi! Obrigado pela ajuda."
+ },
+ {
+  "i": 1147,
+  "en": "Anyhow... this is the only Inn here at Deva Castle, so come rest after your errands!",
+  "max": 126,
+  "tr": "Enfim... esta é a única Pousada do Deva Castle, então venha descansar depois dos seus recados!"
+ },
+ {
+  "i": 1148,
+  "en": "Find anything out?",
+  "max": 30,
+  "tr": "Descobriu algo?"
+ },
+ {
+  "i": 1149,
+  "en": "Archmage Zelos lives in the area, seeking him and his advice should lead us towards the Holy Gem.",
+  "max": 145,
+  "tr": "O Arquimago Zelos mora por aqui, procurá-lo e pedir seu conselho nos levará à Gema Sagrada."
+ },
+ {
+  "i": 1150,
+  "en": "Archmage Zelos!!NI need your help.",
+  "max": 51,
+  "tr": "Arquimago Zelos!!NPreciso da sua ajuda."
+ },
+ {
+  "i": 1151,
+  "en": "What is it, young lad?",
+  "max": 34,
+  "tr": "O que foi, jovem?"
+ },
+ {
+  "i": 1152,
+  "en": "The Holy Gem is in danger.!NPlease let me know where I can find it!",
+  "max": 100,
+  "tr": "A Gema Sagrada está em perigo.!NPor favor, diga-me onde posso encontrá-la!"
+ },
+ {
+  "i": 1153,
+  "en": "Holy Gem?  In danger??!NThe Holy Gem is safely kept deep within The Hidden Dungeon.!NWho are you to suddenly appear and claim such nonsense!  ",
+  "max": 213,
+  "tr": "A Gema Sagrada? Em perigo??!NA Gema Sagrada está guardada em segurança no fundo da The Hidden Dungeon.!NQuem é você para aparecer assim e dizer tais absurdos?  "
+ },
+ {
+  "i": 1154,
+  "en": "You see... umm",
+  "max": 26,
+  "tr": "Veja bem... hum"
+ },
+ {
+  "i": 1155,
+  "en": "So what you're saying is...you're a time traveling savior... sent to our time to protect the Holy Gem??!NJust how dumb do you think I am!",
+  "max": 205,
+  "tr": "Então está dizendo que... é um salvador viajante do tempo... enviado à nossa época para proteger a Gema Sagrada??!NQuão tolo você acha que eu sou!"
+ },
+ {
+  "i": 1156,
+  "en": "I know it's hard to believe but it's the truth.!NIf the Dark Lord were to obtain the Holy Gem, the whole kingdom will fall to his evil plans...one town at a time!",
+  "max": 243,
+  "tr": "Sei que é difícil de acreditar, mas é a verdade.!NSe o Senhor Sombrio obtiver a Gema Sagrada, todo o reino cairá diante de seus planos malignos... uma vila de cada vez!"
+ },
+ {
+  "i": 1157,
+  "en": "Even your apprentice Morpice will meet his end!",
+  "max": 70,
+  "tr": "Até seu aprendiz Morpice encontrará seu fim!"
+ },
+ {
+  "i": 1158,
+  "en": "Morpice... defeated?!??!NOur enemy is stronger than I had initially thought.!NIf an enemy so strong, were to consume the energies of the Holy Gem... ",
+  "max": 223,
+  "tr": "Morpice... derrotado?!??!NNosso inimigo é mais forte do que pensei no início.!NSe um inimigo tão forte consumisse as energias da Gema Sagrada... "
+ },
+ {
+  "i": 1159,
+  "en": "no matter what the cost...the stone must not fall into their hands. !NPlease help us, Archmage Zelos.",
+  "max": 151,
+  "tr": "custe o que custar... a pedra não pode cair nas mãos deles. !NPor favor, ajude-nos, Arquimago Zelos."
+ },
+ {
+  "i": 1160,
+  "en": "I understand the severity of the situation.!NYou have my assistance.",
+  "max": 102,
+  "tr": "Compreendo a gravidade da situação.!NVocê tem minha ajuda."
+ },
+ {
+  "i": 1161,
+  "en": "Like I said earlier, the Holy Gem is hidden inside the Hidden Dungeon,!Nwhich can be found near the Outskirts of Adoram Forest.!NHowever the dungeon entrance is protected by Spirit Magic,!Npreventing normal people from entering.!NHere, take this!",
+  "max": 369,
+  "tr": "Como eu disse antes, a Gema Sagrada está escondida na The Hidden Dungeon,!Nque fica perto dos arredores da Adoram Forest.!NPorém, a entrada da masmorra é protegida por Magia Espiritual,!Nque impede pessoas comuns de entrar.!NToma, leve isto!"
+ },
+ {
+  "i": 1162,
+  "en": "What is it??",
+  "max": 24,
+  "tr": "O que é isto?"
+ },
+ {
+  "i": 1163,
+  "en": "Received [Sage Stone].",
+  "max": 34,
+  "tr": "Recebeu [Pedra do Sábio]."
+ },
+ {
+  "i": 1164,
+  "en": "Sage Stone...!NA sacred stone imbued with my power.  Think of it as a key to the Hidden Dungeon. ",
+  "max": 145,
+  "tr": "Pedra do Sábio...!NUma pedra sagrada imbuída do meu poder.  Pense nela como uma chave da The Hidden Dungeon. "
+ },
+ {
+  "i": 1165,
+  "en": "Do whatever it takes to defend the Holy Gem from the Dark Lord.",
+  "max": 94,
+  "tr": "Faça o que for preciso para defender a Gema Sagrada do Senhor Sombrio."
+ },
+ {
+  "i": 1166,
+  "en": "Is this it?",
+  "max": 23,
+  "tr": "Será esta?"
+ },
+ {
+  "i": 1167,
+  "en": "You think so?!NLooks like a plain ol' rock to me...",
+  "max": 76,
+  "tr": "Você acha?!NPara mim parece uma simples pedra..."
+ },
+ {
+  "i": 1168,
+  "en": "Let's try using the Sage Stone.",
+  "max": 46,
+  "tr": "Vamos tentar usar a Pedra do Sábio."
+ },
+ {
+  "i": 1169,
+  "en": "It worked!",
+  "max": 22,
+  "tr": "Funcionou!"
+ },
+ {
+  "i": 1170,
+  "en": "Let's go inside, Anya!",
+  "max": 34,
+  "tr": "Vamos entrar, Anya!"
+ },
+ {
+  "i": 1171,
+  "en": "It's full of monsters!!NHow did they get in here??!NOn top of that... I can feel a strong dark energy from all of them.",
+  "max": 178,
+  "tr": "Está cheio de monstros!!NComo entraram aqui??!NAlém disso... sinto uma forte energia sombria em todos eles."
+ },
+ {
+  "i": 1172,
+  "en": "Are they... Dark Force troops?!?",
+  "max": 48,
+  "tr": "São... tropas da Força Sombria?!?"
+ },
+ {
+  "i": 1173,
+  "en": "Nope... it's a different type of energy than Shaturu's baddies.",
+  "max": 94,
+  "tr": "Não... é um tipo de energia diferente da dos vilões do Shaturu."
+ },
+ {
+  "i": 1174,
+  "en": "Does this mean... some other badguy is also seeking the stone??!N",
+  "max": 97,
+  "tr": "Isso significa... que outro vilão também está atrás da pedra??!N"
+ },
+ {
+  "i": 1175,
+  "en": "whoever it is...we'll find out at the end of this dungeon.!NWe better move quickly! ",
+  "max": 126,
+  "tr": "quem quer que seja... descobriremos no fim desta masmorra.!NÉ melhor nos movermos rápido! "
+ },
+ {
+  "i": 1176,
+  "en": "Is this the room?",
+  "max": 29,
+  "tr": "É esta a sala?"
+ },
+ {
+  "i": 1177,
+  "en": "Anya.. over there!",
+  "max": 30,
+  "tr": "Anya.. ali!"
+ },
+ {
+  "i": 1178,
+  "en": "That red thing on the stone head's forehead...  It's the Holy gem right??",
+  "max": 109,
+  "tr": "Aquela coisa vermelha na testa da cabeça de pedra...  É a Gema Sagrada, né??"
+ },
+ {
+  "i": 1179,
+  "en": "STOP....THIEF....",
+  "max": 29,
+  "tr": "PARE....LADRÃO...."
+ },
+ {
+  "i": 1180,
+  "en": "Who is it??!NShow yourself!",
+  "max": 40,
+  "tr": "Quem é??!NMostre-se!"
+ },
+ {
+  "i": 1181,
+  "en": "My precious... Holy Gem...!NIt's all mine!",
+  "max": 63,
+  "tr": "Minha preciosa... Gema Sagrada...!NÉ toda minha!"
+ },
+ {
+  "i": 1182,
+  "en": "What in the world... this wall.. is talking..?",
+  "max": 69,
+  "tr": "Que diabos... esta parede.. está falando..?"
+ },
+ {
+  "i": 1183,
+  "en": "Whatever it is... or saying, I don't think it's too happy about us taking the Holy gem! ",
+  "max": 132,
+  "tr": "Seja o que for... ou diga o que disser, acho que não está muito feliz com a gente levando a Gema Sagrada. "
+ },
+ {
+  "i": 1184,
+  "en": "Let's crush this moustached rockface and take it!",
+  "max": 73,
+  "tr": "Vamos esmagar esse rosto de pedra bigodudo e pegar a gema!"
+ },
+ {
+  "i": 1185,
+  "en": "UNGGHHAAA!!",
+  "max": 23,
+  "tr": "UNGGHHAAA!!"
+ },
+ {
+  "i": 1186,
+  "en": "Regret, NOW!!NGrab the Holy gem from his head!",
+  "max": 69,
+  "tr": "Regret, AGORA!!NPegue a Gema Sagrada da testa dele!"
+ },
+ {
+  "i": 1187,
+  "en": "Received [Holy gem].",
+  "max": 32,
+  "tr": "Recebeu [Gema Sagrada]."
+ },
+ {
+  "i": 1188,
+  "en": "We did it!  We secured the Holy gem!",
+  "max": 54,
+  "tr": "Conseguimos! Garantimos a Gema Sagrada!"
+ },
+ {
+  "i": 1189,
+  "en": "Without the stone, old man rock face went back to being a wall!!NDo you think the magical powers of the stone turned it into a hostile creature??",
+  "max": 217,
+  "tr": "Sem a pedra, o velho cara de pedra voltou a ser uma parede!!NSerá que os poderes mágicos da pedra o transformaram numa criatura hostil??"
+ },
+ {
+  "i": 1190,
+  "en": "Now that you mention it, there was a similar event in the past.!NBack when the Holy gem was divided into four pieces... ",
+  "max": 180,
+  "tr": "Agora que você falou, houve um evento parecido no passado.!NQuando a Gema Sagrada foi dividida em quatro pedaços... "
+ },
+ {
+  "i": 1191,
+  "en": "Huh?  What does that mean?",
+  "max": 39,
+  "tr": "Hã? O que isso quer dizer?"
+ },
+ {
+  "i": 1192,
+  "en": "Some time ago, the Holy gem was divided into four parts....!Nand wherever the stone's pieces went, monsters arose and followed.!NAfter a while people figured out the monsters were due to the stone's powers...!Nbut by then, monsters were everywhere.!NIt was for this reason that the Heavenly Knights descended to our world,!Nlocated the pieces of the stone...and sealed it away in this dungeon, !Nnever to be found again.",
+  "max": 630,
+  "tr": "Há algum tempo, a Gema Sagrada foi dividida em quatro partes....!Ne para onde quer que os fragmentos foram, surgiram monstros que os seguiram.!NCom o tempo as pessoas perceberam que os monstros eram causados pelos poderes da pedra...!Nmas até então, havia monstros por toda parte.!NFoi por isso que os Cavaleiros Celestiais desceram ao nosso mundo,!Nlocalizaram os fragmentos da pedra... e a selaram nesta masmorra, !Npara nunca mais ser encontrada."
+ },
+ {
+  "i": 1193,
+  "en": "An artifact of this power is surely troublesome for any one person to have...!Nand that goes triple for sneaky Dark Lords!!NJust destroy it!",
+  "max": 210,
+  "tr": "Um artefato desse poder certamente é problemático para qualquer pessoa...!Ne triplamente para Senhores Sombrios traiçoeiros!!NApenas destrua!"
+ },
+ {
+  "i": 1194,
+  "en": "What are you waiting for?!",
+  "max": 39,
+  "tr": "O que está esperando?"
+ },
+ {
+  "i": 1195,
+  "en": "The Holy gem contains energies of the Great Creator.!NA power like that could come in useful later, you know...I'll hold on to it for now.",
+  "max": 207,
+  "tr": "A Gema Sagrada contém energias do Grande Criador.!NUm poder desses pode ser útil mais tarde, sabe?... Por ora, fico com ela."
+ },
+ {
+  "i": 1196,
+  "en": "Wh...What?  Not again!",
+  "max": 34,
+  "tr": "O...O quê? De novo não!"
+ },
+ {
+  "i": 1197,
+  "en": "The collateral damage from our battle seems to have weakened the pillars,!Nthe room is about to collapse!!NLet's get out of here quick!",
+  "max": 202,
+  "tr": "O dano colateral da nossa batalha parece ter enfraquecido os pilares,!Na sala está prestes a desabar!!NVamos sair daqui rápido!"
+ },
+ {
+  "i": 1198,
+  "en": "...The entire dungeon isn't going to collapse, is it?!",
+  "max": 81,
+  "tr": "...A masmorra inteira não vai desabar, vai?!"
+ },
+ {
+  "i": 1199,
+  "en": "I think the dungeon collapsing is yet another safety !Nmeasure preventing anyone from taking the Holy gem!!NRegret, we better hurry if we wanna get out!",
+  "max": 228,
+  "tr": "Acho que o desabamento da masmorra é mais uma medida !Nde segurança para impedir que alguém leve a Gema Sagrada!!NRegret, é melhor corrermos se quisermos sair!"
+ },
+ {
+  "i": 1200,
+  "en": "We're going to have to get out of here quick, one mistake and we'll both be flatter than a potion recipe!",
+  "max": 157,
+  "tr": "Temos que sair daqui rápido, um erro e ficaremos mais achatados que uma receita de poção!"
+ },
+ {
+  "i": 1201,
+  "en": "Whew... almost became a pancake.",
+  "max": 48,
+  "tr": "Ufa... quase virei panqueca."
+ },
+ {
+  "i": 1202,
+  "en": "This area seems to be okay.",
+  "max": 40,
+  "tr": "Esta área parece estar segura."
+ },
+ {
+  "i": 1203,
+  "en": "Yeah... thankfully the entire dungeon isn't collapsing.",
+  "max": 82,
+  "tr": "É... felizmente a masmorra inteira não está desabando."
+ },
+ {
+  "i": 1204,
+  "en": "Anyhow, so this means Shaturu will no longer be able to consume the Holy gem... right?",
+  "max": 129,
+  "tr": "Enfim, isso significa que o Shaturu não poderá mais consumir a Gema Sagrada... certo?"
+ },
+ {
+  "i": 1205,
+  "en": "Yeah... as long as I have it, we're safe.  !NThe Dark Army shouldn't be as strong anymore,!Nperhaps Lu's Royal Guard already took care of them.!NLet's head back to the present time War Room!!",
+  "max": 286,
+  "tr": "É... enquanto eu a tiver, estamos a salvo.  !NO Exército Sombrio não deve mais ser tão forte,!Nquem sabe a Guarda Real do Lu já cuidou deles.!NVamos voltar para a Sala de Guerra do presente!"
+ },
+ {
+  "i": 1206,
+  "en": "The Town Portal. along with my power should transport us back to our current time. !NNow!  Let's head back to the Royal Guard War Room!",
+  "max": 202,
+  "tr": "O Portal da Vila, junto com meu poder, deve nos transportar de volta à nossa época. !NAgora! Vamos voltar para a Sala de Guerra da Guarda Real!"
+ },
+ {
+  "i": 1207,
+  "en": "An..Anya!  Are you Ok??",
+  "max": 35,
+  "tr": "An..Anya! Você está bem??"
+ },
+ {
+  "i": 1208,
+  "en": "Yeah, a little bit dizzy but OK.!NCreating a portal with my own energy is hard work, but traveling through time via portals isn't so bad.!NAnyway... are we in the right time? ",
+  "max": 262,
+  "tr": "Sim, um pouco tonta mas bem.!NCriar um portal com minha própria energia é trabalhoso, mas viajar no tempo por portais não é tão ruim.!NEnfim... estamos na época certa? "
+ },
+ {
+  "i": 1209,
+  "en": "I suppose we'll know once we head to the war room.",
+  "max": 75,
+  "tr": "Suponho que saberemos quando chegarmos à sala de guerra."
+ },
+ {
+  "i": 1210,
+  "en": "Well what are we waiting for!!NMove out!",
+  "max": 60,
+  "tr": "Então o que estamos esperando!!NVamos lá!"
+ },
+ {
+  "i": 1211,
+  "en": "Sir Adas!",
+  "max": 21,
+  "tr": "Sir Adas!"
+ },
+ {
+  "i": 1212,
+  "en": "Where is everyone?",
+  "max": 30,
+  "tr": "Cadê todo mundo?"
+ },
+ {
+  "i": 1213,
+  "en": "Where have you been for the past couple of days!!!NThe thoughts that swirled in my mind...!NDo you have any idea how much you worried me??!N",
+  "max": 210,
+  "tr": "Onde você esteve nos últimos dias?!!NOs pensamentos que giravam na minha mente...!NVocê tem ideia do quanto me preocupou??!N"
+ },
+ {
+  "i": 1214,
+  "en": "I... had some things to take care of.!NI'm really sorry, Commander Elisa. ",
+  "max": 111,
+  "tr": "Eu... tinha algumas coisas para resolver.!NSinto muito, Comandante Elisa. "
+ },
+ {
+  "i": 1215,
+  "en": "Sorry isn't going to cover it!",
+  "max": 45,
+  "tr": "Desculpa não basta!"
+ },
+ {
+  "i": 1216,
+  "en": "Are you guys, like... married or something?",
+  "max": 64,
+  "tr": "Vocês são, tipo... casados ou algo assim?"
+ },
+ {
+  "i": 1217,
+  "en": "Counselor Frey!!!!",
+  "max": 30,
+  "tr": "Conselheiro Frey!!!!"
+ },
+ {
+  "i": 1218,
+  "en": "Oh, how are things on the battlefront?",
+  "max": 57,
+  "tr": "Ah, como vai a frente de batalha?"
+ },
+ {
+  "i": 1219,
+  "en": "Victory is within reach!!NAs we speak, General Lu's Royal Guard are marching towards the Dark Army's final line of defense at Aria Castle.",
+  "max": 207,
+  "tr": "A vitória está ao alcance!!NNeste momento, a Guarda Real do General Lu marcha rumo à última linha de defesa do Exército Sombrio no Aria Castle."
+ },
+ {
+  "i": 1220,
+  "en": "(I did it...)!N(Shaturu wasn't able to consume the Holy gem!)",
+  "max": 91,
+  "tr": "(Consegui...)!N(O Shaturu não conseguiu consumir a Gema Sagrada!)"
+ },
+ {
+  "i": 1221,
+  "en": "!cFFFF00Chapter 6. A New Beginning!cFFFFFF",
+  "max": 63,
+  "tr": "!cFFFF00Capítulo 6. Um novo começo!cFFFFFF"
+ },
+ {
+  "i": 1222,
+  "en": "Now you two, please join our forces at Aria Castle.  Your assistance will be of great help.",
+  "max": 136,
+  "tr": "Agora vocês dois, juntem-se às nossas forças no Aria Castle.  A ajuda de vocês será de grande valia."
+ },
+ {
+  "i": 1223,
+  "en": "(Yeah... the Dark Lord is sure to be near Aria Castle.)!N(Wait for me...Shaturu!)",
+  "max": 121,
+  "tr": "(É... o Senhor Sombrio com certeza está perto do Aria Castle.)!N(Espere por mim... Shaturu!)"
+ },
+ {
+  "i": 1224,
+  "en": "Hmm?  Sir Adas? !NWhat was that twinkle from your bag? ",
+  "max": 82,
+  "tr": "Hm? Sir Adas? !NO que foi aquele brilho na sua bolsa? "
+ },
+ {
+  "i": 1225,
+  "en": "Oh that... it's nothing, nothing at all.",
+  "max": 60,
+  "tr": "Ah, isso... não é nada, nada mesmo."
+ },
+ {
+  "i": 1226,
+  "en": "Hey now.. I'm sure I saw something! !NIt isn't...a present for Elisa, is it???",
+  "max": 117,
+  "tr": "Ei, ora! Tenho certeza de que vi algo! !NNão será... um presente para a Elisa???"
+ },
+ {
+  "i": 1227,
+  "en": "N..no...!NIt really is nothing.  ",
+  "max": 49,
+  "tr": "N..não...!NÉ sério, não é nada.  "
+ },
+ {
+  "i": 1228,
+  "en": "Your face is getting red... which is just making me more curious!!NWhat is it??  Tell me!!!",
+  "max": 136,
+  "tr": "Seu rosto está ficando vermelho... o que só me deixa mais curiosa!!NO que é??  Me conte!!!"
+ },
+ {
+  "i": 1229,
+  "en": "What is it?  Now you got me curious too.",
+  "max": 60,
+  "tr": "O que é? Agora fiquei curiosa também."
+ },
+ {
+  "i": 1230,
+  "en": "Oh my, this is..!",
+  "max": 29,
+  "tr": "Nossa, isto é..."
+ },
+ {
+  "i": 1231,
+  "en": "So this is... the Holy gem??!NThe source of power being searched by the Dark Lord?! ",
+  "max": 126,
+  "tr": "Então esta é... a Gema Sagrada??!NA fonte de poder que o Senhor Sombrio procura?! "
+ },
+ {
+  "i": 1232,
+  "en": "Yes, yes it is.!NTo prevent the Dark Army from becoming too powerful, I took it before they could get their evil hands on it.",
+  "max": 187,
+  "tr": "Sim, é ela.!NPara impedir que o Exército Sombrio ficasse poderoso demais, eu a peguei antes que colocassem suas mãos malignas nela."
+ },
+ {
+  "i": 1233,
+  "en": "Guard",
+  "max": 17,
+  "tr": "Guarda"
+ },
+ {
+  "i": 1234,
+  "en": "You are in the presence of his Majesty!",
+  "max": 58,
+  "tr": "Você está na presença de Sua Majestade!"
+ },
+ {
+  "i": 1235,
+  "en": "My king!",
+  "max": 20,
+  "tr": "Meu rei!"
+ },
+ {
+  "i": 1236,
+  "en": "It is an honor... your Majesty.",
+  "max": 46,
+  "tr": "É uma honra... Vossa Majestade."
+ },
+ {
+  "i": 1237,
+  "en": "No need to be surprised, Counselor Frey, Commander Elisa.!NI'm just on my morning stroll, and was wondering how the war effort was progressing.",
+  "max": 214,
+  "tr": "Não se surpreendam, Conselheiro Frey, Comandante Elisa.!NEstou apenas em meu passeio matinal e queria saber como andam os esforços de guerra."
+ },
+ {
+  "i": 1238,
+  "en": "The momentum has shifted entirely to us, your majesty!!NThe Dark Army is making their last stand at Aria Castle...the end of the war is near.",
+  "max": 211,
+  "tr": "O ímpeto mudou totalmente a nosso favor, Majestade!!NO Exército Sombrio faz sua última resistência no Aria Castle... o fim da guerra está próximo."
+ },
+ {
+  "i": 1239,
+  "en": "Hoho~  that is great news.  !NWith a little effort, the Kingdom of Andra can be peaceful again.",
+  "max": 142,
+  "tr": "Hohoho~ que ótimas notícias.  !NCom um pouco de esforço, o Reino de Andra poderá ter paz novamente."
+ },
+ {
+  "i": 1240,
+  "en": "Commander Elisa, what is that in your hand?",
+  "max": 64,
+  "tr": "Comandante Elisa, o que tem na mão?"
+ },
+ {
+  "i": 1241,
+  "en": "Ah this... it is...",
+  "max": 31,
+  "tr": "Ah, isto... é..."
+ },
+ {
+  "i": 1242,
+  "en": "Why that's... the long lost Holy gem!!NWhy do... how did that get here?! ",
+  "max": 109,
+  "tr": "Mas isso é... a Gema Sagrada perdida há muito tempo!!NPor que... como isso veio parar aqui?! "
+ },
+ {
+  "i": 1243,
+  "en": "Well.. this new recruit of the guard found it before the Dark ones could.",
+  "max": 109,
+  "tr": "Bem... este novo recruta da guarda a encontrou antes dos Sombrios."
+ },
+ {
+  "i": 1244,
+  "en": "Goodness!  Do you not know the powers of this stone?  !NWhy this has the power to destroy all life... a very dangerous item to have.  ",
+  "max": 201,
+  "tr": "Céus! Vocês não conhecem os poderes desta pedra?  !NEla tem o poder de destruir toda a vida... um item muito perigoso.  "
+ },
+ {
+  "i": 1245,
+  "en": "Yes of course... I am well aware of its power. !NIt is why I don't trust anyone with it.",
+  "max": 132,
+  "tr": "Sim, claro... conheço bem seu poder. !NPor isso não confio em ninguém para guardá-la."
+ },
+ {
+  "i": 1246,
+  "en": "Preposterous!  How can any one person defend such a powerful item?? !NNow don't be foolish and hand over the stone, my elite guard will protect it.  ",
+  "max": 223,
+  "tr": "Absurdo! Como poderia uma só pessoa defender um item tão poderoso? !NNão seja tolo e entregue a pedra, minha guarda de elite a protegerá.  "
+ },
+ {
+  "i": 1247,
+  "en": "His Majesty has some of the most skilled warriors at his side.!NDon't worry, it will be safe with him.",
+  "max": 153,
+  "tr": "Sua Majestade tem alguns dos guerreiros mais habilidosos ao seu lado.!NNão se preocupe, ela estará segura com ele."
+ },
+ {
+  "i": 1248,
+  "en": "B..but...",
+  "max": 21,
+  "tr": "M..mas..."
+ },
+ {
+  "i": 1249,
+  "en": "Not to mention, you and I are about to head out to Aria Castle.!NIt's a good idea to leave it somewhere safe.",
+  "max": 163,
+  "tr": "Além disso, você e eu estamos prestes a partir para o Aria Castle.!NÉ boa ideia deixá-la num lugar seguro."
+ },
+ {
+  "i": 1250,
+  "en": "Commander Elisa has a point.!NIt would be unwise to bring the Holy gem into battle, possibly right into their hands. ",
+  "max": 175,
+  "tr": "A Comandante Elisa tem razão.!NSeria imprudente levar a Gema Sagrada para a batalha, possivelmente direto às mãos deles. "
+ },
+ {
+  "i": 1251,
+  "en": "If you put it like that... I suppose.!NYour Majesty, I will trust the Holy gem in your hands.!NHowever after my return from Aria Castle, the fate of that stone must be decided alongside General Lu.",
+  "max": 295,
+  "tr": "Se colocam assim... suponho.!NMajestade, confio a Gema Sagrada às suas mãos.!NPorém, após meu retorno do Aria Castle, o destino dessa pedra deverá ser decidido junto com o General Lu."
+ },
+ {
+  "i": 1252,
+  "en": "Understood, young soldier.!NYou have my word.",
+  "max": 67,
+  "tr": "Entendido, jovem soldado.!NTem a minha palavra."
+ },
+ {
+  "i": 1253,
+  "en": "Great, so it's settled.  !NI need to ready for battle, Sir Adas you should do the same.  !NAfterwards, let's meet at Deva Castle Eastern Gate!",
+  "max": 213,
+  "tr": "Ótimo, então está decidido.  !NPrecisso me preparar para a batalha, Sir Adas, você deveria fazer o mesmo.  !NDepois, nos encontramos no Portão Leste do Deva Castle!"
+ },
+ {
+  "i": 1254,
+  "en": "I am off as well, my liege.!NPlease look after the stone. ",
+  "max": 87,
+  "tr": "Eu também vou, meu senhor.!NCuide da pedra, por favor. "
+ },
+ {
+  "i": 1255,
+  "en": "Do not worry about me or the stone.!NFare thee well in the liberation of Aria castle.",
+  "max": 127,
+  "tr": "Não se preocupe comigo nem com a pedra.!NBoa sorte na libertação do Aria Castle."
+ },
+ {
+  "i": 1256,
+  "en": "(I hope I'm doing the right thing..)",
+  "max": 54,
+  "tr": "(Espero estar fazendo a coisa certa..)"
+ },
+ {
+  "i": 1257,
+  "en": "You big Doofus!!!NWhat do you think you've done?!!NWhat if Shaturu gets his hands on it! ",
+  "max": 133,
+  "tr": "Seu grande bobo!!!!NO que você acha que fez?!!NE se o Shaturu pegar ela! "
+ },
+ {
+  "i": 1258,
+  "en": "Listen!  Like we discussed, !Nit makes no sense for me to take the stone straight back to Shaturu, right?  !NI mean... what if he defeats me?!",
+  "max": 213,
+  "tr": "Escute! Como conversamos, !Nnão faz sentido eu levar a pedra direto ao Shaturu, certo?  !NE se ele me derrotar?!"
+ },
+ {
+  "i": 1259,
+  "en": "Don't say that!  Such a negative Nancy...",
+  "max": 61,
+  "tr": "Não diga isso! Que pessimista..."
+ },
+ {
+  "i": 1260,
+  "en": "In any case, let's head out before Shaturu conjures up other dark and evil plans! ",
+  "max": 123,
+  "tr": "De qualquer forma, vamos antes que o Shaturu trame outros planos sombrios e malignos! "
+ },
+ {
+  "i": 1261,
+  "en": "Is Elisa lagging...?",
+  "max": 32,
+  "tr": "A Elisa está atrasada...?"
+ },
+ {
+  "i": 1262,
+  "en": "Ah!  Sorry I'm late. !NHad a giant pile of paperwork to handle.",
+  "max": 94,
+  "tr": "Ah! Desculpe o atraso. !NTinha uma pilha gigante de papelada para resolver."
+ },
+ {
+  "i": 1263,
+  "en": "No worries, I just got here myself. !NShall we?",
+  "max": 70,
+  "tr": "Sem problema, eu também acabei de chegar. !NVamos?"
+ },
+ {
+  "i": 1264,
+  "en": "What's wrong, Commander?",
+  "max": 36,
+  "tr": "O que houve, Comandante?"
+ },
+ {
+  "i": 1265,
+  "en": "I'm really sorry but... I think I forgot to lock my door.!NIt might be a while... you should head out first.",
+  "max": 162,
+  "tr": "Sinto muito, mas... acho que esqueci de trancar minha porta.!NPode demorar... é melhor você ir na frente."
+ },
+ {
+  "i": 1266,
+  "en": "I... don't even know which way to go...",
+  "max": 58,
+  "tr": "Eu... nem sei por onde ir..."
+ },
+ {
+  "i": 1267,
+  "en": "To get to Aria Castle head Southeast!Nthrough the Scorched Forest and you'll soon see its walls. !NThe leaders should be gathered !Nin the Aria Castle War Room, head there for further orders.",
+  "max": 286,
+  "tr": "Para chegar ao Aria Castle siga para o Sudeste!Npela Scorched Forest e logo verá suas muralhas. !NOs líderes devem estar reunidos !Nna Sala de Guerra do Aria Castle, vá lá para mais ordens."
+ },
+ {
+  "i": 1268,
+  "en": "(Excellent..!)!N(Traveling alone definitely allows for more freedom... and speed!)",
+  "max": 123,
+  "tr": "(Excelente..!)!N(Viajar sozinho com certeza dá mais liberdade... e velocidade!)"
+ },
+ {
+  "i": 1269,
+  "en": "Woww~ This castle is huge!",
+  "max": 39,
+  "tr": "Uauuu~ Este castelo é enorme!"
+ },
+ {
+  "i": 1270,
+  "en": "Are you done being amazed?!NMove your butt before Shaturu does it for you!",
+  "max": 111,
+  "tr": "Já terminou de se admirar?!NMexa essa bunda antes que o Shaturu faça isso por você!"
+ },
+ {
+  "i": 1271,
+  "en": "I'm here!",
+  "max": 21,
+  "tr": "Cheguei!"
+ },
+ {
+  "i": 1272,
+  "en": "About time~ Sir Adas!",
+  "max": 33,
+  "tr": "Já era hora~ Sir Adas!"
+ },
+ {
+  "i": 1273,
+  "en": "Wha... when did you get here??",
+  "max": 45,
+  "tr": "O... quando você chegou??"
+ },
+ {
+  "i": 1274,
+  "en": "To be fair, I just got here myself.",
+  "max": 52,
+  "tr": "Para ser justo, eu também acabei de chegar."
+ },
+ {
+  "i": 1275,
+  "en": "General Ecne, please continue your briefing.",
+  "max": 66,
+  "tr": "General Ecne, continue seu relatório."
+ },
+ {
+  "i": 1276,
+  "en": "While Dark Soldiers still number many,!NThe main force occupying Aria Castle has been pushed out.!NThey're in the process of retreating north.",
+  "max": 213,
+  "tr": "Embora os Soldados Sombrios ainda sejam muitos,!Na força principal que ocupava o Aria Castle foi expulsa.!NEles estão em processo de retirada para o norte."
+ },
+ {
+  "i": 1277,
+  "en": "It seems even the undead fear for their un-lives!!NHAHAHAHAHAHA",
+  "max": 94,
+  "tr": "Parece que até os mortos-vivos temem por sua não-vida!!NHAHAHAHAHAHA!"
+ },
+ {
+  "i": 1278,
+  "en": "Like General Ecne mentioned, the end of the Dark Army near.  !NHowever that day isn't here yet, and war is still upon us.  !NSoldiers, I ask you all to fight with me until the bitter end.",
+  "max": 280,
+  "tr": "Como o General Ecne mencionou, o fim do Exército Sombrio se aproxima.  !NPorém esse dia ainda não chegou, e a guerra continua.  !NSoldados, peço que lutem comigo até o amargo fim."
+ },
+ {
+  "i": 1279,
+  "en": "(Things are finally looking up!)!N(Now to find Shaturu...)!N(He is all that's left.)",
+  "max": 126,
+  "tr": "(Finalmente as coisas estão melhorando!)!N(Agora é achar o Shaturu...)!N(Ele é tudo que resta.)"
+ },
+ {
+  "i": 1280,
+  "en": "General Lu, do you by any chance know where the Holy Gem is kept? ",
+  "max": 99,
+  "tr": "General Lu, por acaso sabe onde a Gema Sagrada é guardada? "
+ },
+ {
+  "i": 1281,
+  "en": "..What kind of random question was that?!",
+  "max": 61,
+  "tr": "..Que tipo de pergunta aleatória é essa?!"
+ },
+ {
+  "i": 1282,
+  "en": "Uhh, I mean...",
+  "max": 26,
+  "tr": "Hã, quero dizer..."
+ },
+ {
+  "i": 1283,
+  "en": "Just who are you!!NYou appear from nowhere and ask about the Holy Gem,!Nare always nowhere to be found when things go bad...!NYou're a spy, aren't you!",
+  "max": 226,
+  "tr": "Quem é você?!NAparece do nada e pergunta sobre a Gema Sagrada,!Nsempre some quando as coisas ficam ruins...!NVocê é um espião, não é?!"
+ },
+ {
+  "i": 1284,
+  "en": "No, that's not it at all.!NSir Adas found evidence that the Dark Force are looking for The Holy Gem.",
+  "max": 150,
+  "tr": "Não, não é nada disso.!NSir Adas encontrou evidências de que a Força Sombria está procurando a Gema Sagrada."
+ },
+ {
+  "i": 1285,
+  "en": "What?  Why the stone?",
+  "max": 33,
+  "tr": "O quê? Por que a pedra?"
+ },
+ {
+  "i": 1286,
+  "en": "Yes... it's true.!NThe Dark Lord is seeking to consume its energies to grow even more powerful.!NIt is the reason why he slayed General Morpice...to find its whereabouts.  ",
+  "max": 258,
+  "tr": "Sim... é verdade.!NO Senhor Sombrio quer consumir suas energias para ficar ainda mais poderoso.!NÉ por isso que matou o General Morpice... para descobrir seu paradeiro.  "
+ },
+ {
+  "i": 1287,
+  "en": "LIES!",
+  "max": 17,
+  "tr": "MENTIRAS!"
+ },
+ {
+  "i": 1288,
+  "en": "Wait... even if that were true...how do YOU know about it? ",
+  "max": 88,
+  "tr": "Espere... mesmo que fosse verdade... como VOCÊ sabe disso? "
+ },
+ {
+  "i": 1289,
+  "en": "Well, you see...",
+  "max": 28,
+  "tr": "Bem, veja..."
+ },
+ {
+  "i": 1290,
+  "en": "Calm yourself, Commander Chael.!NThere are some things a man must keep to himself.  !NSomething like this has happened before, you know. ",
+  "max": 205,
+  "tr": "Acalme-se, Comandante Chael.!NHá coisas que um homem deve guardar para si.  !NAlgo assim já aconteceu antes, sabe? "
+ },
+ {
+  "i": 1291,
+  "en": "Yes.  The Dark Lord was seeking to revive fellow !NDark Lord Ladon to consume his powers.  !NOf course Lu here defeated Ladon, !Nalong with his Dark friend in the Heavenly Realm to restore order.",
+  "max": 292,
+  "tr": "Sim.  O Senhor Sombrio buscava reviver seu companheiro !NSenhor Sombrio Ladon para consumir seus poderes.  !NÉ claro que o Lu aqui derrotou o Ladon, !Njunto com seu amigo Sombrio do Reino Celestial para restaurar a ordem."
+ },
+ {
+  "i": 1292,
+  "en": "However... the Holy Gem we sealed away in the Hidden Dungeon...!None day vanished without a trace.!NThe cause of its disappearance was of much debate by the Royal Scholars, !Nand was eventually agreed that the stone vaporized from it's own energies.!NWhat I want to know is... how did you find a stone that no longer exists?",
+  "max": 486,
+  "tr": "Porém... a Gema Sagrada que selamos na The Hidden Dungeon...!Num dia desapareceu sem deixar vestígios.!NA causa de seu desaparecimento foi muito debatida pelos Eruditos Reais, !Ne por fim concordou-se que a pedra evaporou por suas próprias energias.!NO que quero saber é... como você encontrou uma pedra que não existe mais?"
+ }
+]

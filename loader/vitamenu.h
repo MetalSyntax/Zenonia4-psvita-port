@@ -1,6 +1,6 @@
 /**
  * @file  vitamenu.h
- * @brief In-game "PS Vita options" menu (Start + Select): button remapping, FPS, virtual buttons.
+ * @brief In-game "PS Vita options" menu (Start + Select): button remapping, FPS, virtual buttons, text language.
  */
 
 #ifndef VITAMENU_H
@@ -8,6 +8,7 @@
 
 #include <stdint.h>
 
+void vitamenu_init(void);
 int vitamenu_active(void);
 void vitamenu_open(void);
 void vitamenu_close(void);                         /**< Saves config.txt + controls.txt. */

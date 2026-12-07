@@ -1,0 +1,587 @@
+[
+ {
+  "en": "Gloom Grave",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Gloom Forest",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "North",
+  "max": 15,
+  "tr": "Norte"
+ },
+ {
+  "en": "Land of the Fallen",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Middle",
+  "max": 15,
+  "tr": "Centro"
+ },
+ {
+  "en": "West",
+  "max": 15,
+  "tr": "Oeste"
+ },
+ {
+  "en": "Southwest",
+  "max": 15,
+  "tr": "Sudoeste"
+ },
+ {
+  "en": "South",
+  "max": 15,
+  "tr": "Sul"
+ },
+ {
+  "en": "Ground of Despair",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Southeast",
+  "max": 15,
+  "tr": "Sudeste"
+ },
+ {
+  "en": "East",
+  "max": 15,
+  "tr": "Leste"
+ },
+ {
+  "en": "Adoram Forest",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Outskirts",
+  "max": 15,
+  "tr": "Arredores"
+ },
+ {
+  "en": "Fork",
+  "max": 15,
+  "tr": "Bifurcação"
+ },
+ {
+  "en": "Boundary",
+  "max": 15,
+  "tr": "Fronteira"
+ },
+ {
+  "en": "Opening",
+  "max": 15,
+  "tr": "Clareira"
+ },
+ {
+  "en": "Garden",
+  "max": 15,
+  "tr": "Jardim"
+ },
+ {
+  "en": "Deva Castle Square",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Deva Castle Barracks",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "The Royal Guard",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Command",
+  "max": 15,
+  "tr": "Comando"
+ },
+ {
+  "en": "Hades Snow Fields",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "The Tundra",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Frozen Plains",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "The Ice Shelf",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Crystal Mountain",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Outpost",
+  "max": 15,
+  "tr": "Posto avançado"
+ },
+ {
+  "en": "Highlands",
+  "max": 15,
+  "tr": "Planalto"
+ },
+ {
+  "en": "Crystal Cave",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Entrance",
+  "max": 15,
+  "tr": "Entrada"
+ },
+ {
+  "en": "Crystal Tunnel",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Basement 1",
+  "max": 15,
+  "tr": "Subsolo 1"
+ },
+ {
+  "en": "Basement 2",
+  "max": 15,
+  "tr": "Subsolo 2"
+ },
+ {
+  "en": "Eraes Forest",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Adonis",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Town",
+  "max": 15,
+  "tr": "Vila"
+ },
+ {
+  "en": "Path",
+  "max": 15,
+  "tr": "Trilha"
+ },
+ {
+  "en": "Deep Place",
+  "max": 15,
+  "tr": "Profundezas"
+ },
+ {
+  "en": "Tree Lane",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Pathway",
+  "max": 15,
+  "tr": "Caminho"
+ },
+ {
+  "en": "Scorched Forest",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Doom Gorge",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Forked Road",
+  "max": 15,
+  "tr": "Encruzilhada"
+ },
+ {
+  "en": "Cliff Region",
+  "max": 15,
+  "tr": "Penhascos"
+ },
+ {
+  "en": "Topside",
+  "max": 15,
+  "tr": "Topo"
+ },
+ {
+  "en": "Abyss Cave",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "1st floor",
+  "max": 15,
+  "tr": "1º andar"
+ },
+ {
+  "en": "Abyss Maze 1",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Abyss Maze 2",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Abyss Maze 3",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zelos' House",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "(Past)",
+  "max": 15,
+  "tr": "(Passado)"
+ },
+ {
+  "en": "Hidden Dungeon",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Basement 3",
+  "max": 15,
+  "tr": "Subsolo 3"
+ },
+ {
+  "en": "Basement 4",
+  "max": 15,
+  "tr": "Subsolo 4"
+ },
+ {
+  "en": "Basement 5",
+  "max": 15,
+  "tr": "Subsolo 5"
+ },
+ {
+  "en": "Secret Chamber",
+  "max": 15,
+  "tr": "Câmara secreta"
+ },
+ {
+  "en": "Tunnel",
+  "max": 15,
+  "tr": "Túnel"
+ },
+ {
+  "en": "Center Hall",
+  "max": 15,
+  "tr": "Salão central"
+ },
+ {
+  "en": "Desolate Clearing",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Garden of Hell",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Smoldering Battlefield",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Plains",
+  "max": 15,
+  "tr": "Planícies"
+ },
+ {
+  "en": "Fallen",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Aria Castle 1",
+  "max": 15,
+  "tr": ""
+ },
+ {
+  "en": "Aria Castle 2",
+  "max": 15,
+  "tr": ""
+ },
+ {
+  "en": "Aria Castle",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Temporary Camp",
+  "max": 15,
+  "tr": "Acampamento"
+ },
+ {
+  "en": "Alley",
+  "max": 15,
+  "tr": "Beco"
+ },
+ {
+  "en": "Forgotten",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Hidden Temple 1",
+  "max": 15,
+  "tr": "Templo oculto 1"
+ },
+ {
+  "en": "Hidden Temple 2",
+  "max": 15,
+  "tr": "Templo oculto 2"
+ },
+ {
+  "en": "Hidden Temple 3",
+  "max": 15,
+  "tr": "Templo oculto 3"
+ },
+ {
+  "en": "Forgotten Temple",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Aria Square",
+  "max": 15,
+  "tr": "Praça de Aria"
+ },
+ {
+  "en": "Aria North Gate",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Western Spire",
+  "max": 15,
+  "tr": "Torre oeste"
+ },
+ {
+  "en": "Eastern Spire",
+  "max": 15,
+  "tr": "Torre leste"
+ },
+ {
+  "en": "Outskirts 1",
+  "max": 15,
+  "tr": "Arredores 1"
+ },
+ {
+  "en": "Outskirts 2",
+  "max": 15,
+  "tr": "Arredores 2"
+ },
+ {
+  "en": "Destroyed",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Coelraum",
+  "max": 15,
+  "tr": ""
+ },
+ {
+  "en": "Heavenly Realm",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Heavenly Camp",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Heavenly Realm Center",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Heavenly Boundary",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Dark Boundary",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Sweltering Plains 1",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Sweltering Plains 2",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Sweltering Plains 3",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Basement Prison",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "2nd floor",
+  "max": 15,
+  "tr": "2º andar"
+ },
+ {
+  "en": "3rd floor",
+  "max": 15,
+  "tr": "3º andar"
+ },
+ {
+  "en": "Bottom floor",
+  "max": 15,
+  "tr": "Andar inferior"
+ },
+ {
+  "en": "Torture Chamber",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Human Testing Lab",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle 1",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle 2",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle 3",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Hall",
+  "max": 15,
+  "tr": "Salão"
+ },
+ {
+  "en": "Hidden Passage",
+  "max": 15,
+  "tr": "Passagem oculta"
+ },
+ {
+  "en": "Mine",
+  "max": 15,
+  "tr": "Mina"
+ },
+ {
+  "en": "Town of Eraes",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Basement Cave",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Iris",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle 4",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Zerat Castle 5",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Arena",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Den of Trials",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "The ABYSS",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Crystal Hall",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Center",
+  "max": 15,
+  "tr": "Centro"
+ },
+ {
+  "en": "Relic Room",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Relic room",
+  "max": 15,
+  "tr": "Sala relíquias"
+ },
+ {
+  "en": "Administration Room",
+  "max": 24,
+  "tr": ""
+ },
+ {
+  "en": "Chamber of the Dark Lord",
+  "max": 24,
+  "tr": ""
+ }
+]

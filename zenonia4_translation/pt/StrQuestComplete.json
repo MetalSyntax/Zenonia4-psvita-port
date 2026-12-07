@@ -1,0 +1,752 @@
+[
+ {
+  "i": 0,
+  "en": "What is it?",
+  "max": 23,
+  "tr": "O que é isso?"
+ },
+ {
+  "i": 1,
+  "en": "This isn't so bad.",
+  "max": 30,
+  "tr": "Não é tão ruim."
+ },
+ {
+  "i": 2,
+  "en": "Man, this is tiring... Could use a nap.",
+  "max": 58,
+  "tr": "Nossa, que cansaço... Uma soneca cairia bem."
+ },
+ {
+  "i": 3,
+  "en": "*Pant* this power... it feels good.",
+  "max": 52,
+  "tr": "*Ofegante* esse poder... é muito bom."
+ },
+ {
+  "i": 4,
+  "en": "A stone seal? In a place like this?",
+  "max": 52,
+  "tr": "Um selo de pedra? Num lugar desses?"
+ },
+ {
+  "i": 5,
+  "en": "Are we done here? This place gives me the creeps.",
+  "max": 73,
+  "tr": "Já terminamos? Este lugar me dá arrepios."
+ },
+ {
+  "i": 6,
+  "en": "No! Not like this!",
+  "max": 30,
+  "tr": "Não! Assim não!"
+ },
+ {
+  "i": 7,
+  "en": "Finally found the town.",
+  "max": 35,
+  "tr": "Finalmente achei a vila."
+ },
+ {
+  "i": 8,
+  "en": "Please save our kid...",
+  "max": 34,
+  "tr": "Por favor, salve nosso filho..."
+ },
+ {
+  "i": 9,
+  "en": "Whew!",
+  "max": 17,
+  "tr": "Ufa!"
+ },
+ {
+  "i": 10,
+  "en": "We better hurry before it's too late!",
+  "max": 55,
+  "tr": "Vamos rápido antes que seja tarde!"
+ },
+ {
+  "i": 11,
+  "en": "Found the baby!",
+  "max": 27,
+  "tr": "Achei o bebê!"
+ },
+ {
+  "i": 12,
+  "en": "Whew... that was a tough fight.",
+  "max": 46,
+  "tr": "Ufa... essa luta foi difícil."
+ },
+ {
+  "i": 13,
+  "en": "I'm glad we were able to save the baby.",
+  "max": 58,
+  "tr": "Que bom que conseguimos salvar o bebê."
+ },
+ {
+  "i": 14,
+  "en": "Did we just get tricked?",
+  "max": 36,
+  "tr": "Será que fomos enganados?"
+ },
+ {
+  "i": 15,
+  "en": "The mark of Ladon... must be destroyed!",
+  "max": 58,
+  "tr": "A marca de Ladon... deve ser destruída!"
+ },
+ {
+  "i": 16,
+  "en": "The mark has been destroyed! The world is safe.... for now.",
+  "max": 88,
+  "tr": "A marca foi destruída! O mundo está a salvo.... por enquanto."
+ },
+ {
+  "i": 17,
+  "en": "Urgh not again! But she doesn't seem as bad as before.",
+  "max": 81,
+  "tr": "Argh, de novo não! Mas ela não parece tão mal quanto antes."
+ },
+ {
+  "i": 18,
+  "en": "Wait a sec, is that... Ch.. Chael?!",
+  "max": 52,
+  "tr": "Espera aí, aquele é... Ch.. Chael?!"
+ },
+ {
+  "i": 19,
+  "en": "Why it's an outpost of dark soldiers!",
+  "max": 55,
+  "tr": "Ora, é um posto de soldados das trevas!"
+ },
+ {
+  "i": 20,
+  "en": "The area is clear. Now to gather some info!",
+  "max": 64,
+  "tr": "A área está limpa. Agora, colher informações!"
+ },
+ {
+  "i": 21,
+  "en": "What a fight... ",
+  "max": 28,
+  "tr": "Que luta..."
+ },
+ {
+  "i": 22,
+  "en": "Should I explain everything? Will they even believe me?",
+  "max": 82,
+  "tr": "Devo explicar tudo? Será que vão acreditar?"
+ },
+ {
+  "i": 23,
+  "en": "Hrm... slight disappointed I couldn't participate.",
+  "max": 75,
+  "tr": "Hmm... meio decepcionado por não participar."
+ },
+ {
+  "i": 24,
+  "en": "Didn't expect to meet the Dark Lord this easily... lucky me.",
+  "max": 90,
+  "tr": "Não esperava ver o Lorde das Trevas tão fácil... que sorte."
+ },
+ {
+  "i": 25,
+  "en": "What strength... ",
+  "max": 29,
+  "tr": "Que força..."
+ },
+ {
+  "i": 26,
+  "en": "Whew... does this mean I can take a break? I am beat.",
+  "max": 79,
+  "tr": "Ufa... isso quer dizer que posso descansar? Estou exausto."
+ },
+ {
+  "i": 27,
+  "en": "The outpost should be safe now...",
+  "max": 49,
+  "tr": "O posto deve estar seguro agora..."
+ },
+ {
+  "i": 28,
+  "en": "Return to Deva Castle Quest Completed.",
+  "max": 57,
+  "tr": "Missão Voltar a Deva Castle concluída."
+ },
+ {
+  "i": 29,
+  "en": "Urgh... sometimes I just wanna smack Anya...",
+  "max": 66,
+  "tr": "Argh... às vezes eu queria dar um tapa na Anya..."
+ },
+ {
+  "i": 30,
+  "en": "Huh... you don't know where Morpice is either??",
+  "max": 70,
+  "tr": "Hã... você também não sabe onde está Morpice?"
+ },
+ {
+  "i": 31,
+  "en": "I have a bad feeling about this...",
+  "max": 51,
+  "tr": "Tenho um mau pressentimento..."
+ },
+ {
+  "i": 32,
+  "en": "You'll have to do better than that to defeat me.",
+  "max": 72,
+  "tr": "Vai ter que fazer melhor que isso para me derrotar."
+ },
+ {
+  "i": 33,
+  "en": "Whew... everyone seems ok.",
+  "max": 39,
+  "tr": "Ufa... todos parecem bem."
+ },
+ {
+  "i": 34,
+  "en": "Just heard a strange sound... maybe that did it.",
+  "max": 72,
+  "tr": "Ouvi um som estranho... talvez tenha funcionado."
+ },
+ {
+  "i": 35,
+  "en": "That should do it.",
+  "max": 30,
+  "tr": "Isso deve bastar."
+ },
+ {
+  "i": 36,
+  "en": "Phew... let's head in.",
+  "max": 34,
+  "tr": "Ufa... vamos entrar."
+ },
+ {
+  "i": 37,
+  "en": "Mo.... Morpice?!",
+  "max": 28,
+  "tr": "Mo.... Morpice?!"
+ },
+ {
+  "i": 38,
+  "en": "Morpice... I will avenge you.",
+  "max": 43,
+  "tr": "Morpice... vou vingar você."
+ },
+ {
+  "i": 39,
+  "en": "Ruira...",
+  "max": 20,
+  "tr": "Ruira..."
+ },
+ {
+  "i": 40,
+  "en": "Holy gem... where the heck are you?",
+  "max": 52,
+  "tr": "Gema sagrada... onde diabos você está?"
+ },
+ {
+  "i": 41,
+  "en": "Ugh.. where is this place... are we in the past?",
+  "max": 72,
+  "tr": "Ugh.. que lugar é esse... estamos no passado?"
+ },
+ {
+  "i": 42,
+  "en": "Alright... now to find the Holy gem.",
+  "max": 54,
+  "tr": "Certo... agora, achar a Gema sagrada."
+ },
+ {
+  "i": 43,
+  "en": "How to convince him?? Ah! Just maybe...",
+  "max": 58,
+  "tr": "Como convencê-lo? Ah! Talvez..."
+ },
+ {
+  "i": 44,
+  "en": "Hurry... we have no time!",
+  "max": 37,
+  "tr": "Rápido... não temos tempo!"
+ },
+ {
+  "i": 45,
+  "en": "Found it. The Holy gem!",
+  "max": 35,
+  "tr": "Achei. A Gema sagrada!"
+ },
+ {
+  "i": 46,
+  "en": "It was like fighting a wall... that was weird.",
+  "max": 69,
+  "tr": "Foi como lutar contra uma parede... que estranho."
+ },
+ {
+  "i": 47,
+  "en": "*Pant* Almost became a pancake...",
+  "max": 49,
+  "tr": "*Ofegante* Quase virei panqueca..."
+ },
+ {
+  "i": 48,
+  "en": "We've the changed the future! Amazing.",
+  "max": 57,
+  "tr": "Mudamos o futuro! Incrível."
+ },
+ {
+  "i": 49,
+  "en": "It would be nice to travel alone, but how??",
+  "max": 64,
+  "tr": "Seria bom viajar sozinho, mas como?"
+ },
+ {
+  "i": 50,
+  "en": "How in the world did she get here first?",
+  "max": 60,
+  "tr": "Como ela chegou aqui primeiro?"
+ },
+ {
+  "i": 51,
+  "en": "Found you! Shaturu!",
+  "max": 31,
+  "tr": "Achei você, Shaturu!"
+ },
+ {
+  "i": 52,
+  "en": "We humans... are strong!",
+  "max": 36,
+  "tr": "Nós, humanos... somos fortes!"
+ },
+ {
+  "i": 53,
+  "en": "The Heavenly realm... I wonder how it looks now?",
+  "max": 72,
+  "tr": "O Heavenly Realm... como estará agora?"
+ },
+ {
+  "i": 54,
+  "en": "Duty... my duty is to protect everyone.",
+  "max": 58,
+  "tr": "Dever... meu dever é proteger a todos."
+ },
+ {
+  "i": 55,
+  "en": "Not one monster must make it past.",
+  "max": 51,
+  "tr": "Nenhum monstro pode passar."
+ },
+ {
+  "i": 56,
+  "en": "This area seems to be under control now.",
+  "max": 60,
+  "tr": "Esta área parece estar sob controle."
+ },
+ {
+  "i": 57,
+  "en": "Victory is within reach.",
+  "max": 36,
+  "tr": "A vitória está ao alcance."
+ },
+ {
+  "i": 58,
+  "en": "Is this the Sky Portal?",
+  "max": 35,
+  "tr": "Este é o Sky Portal?"
+ },
+ {
+  "i": 59,
+  "en": "This... is Coelraum? The beautiful heavenly city?",
+  "max": 73,
+  "tr": "Isto... é Coelraum? A bela cidade celestial?"
+ },
+ {
+  "i": 60,
+  "en": "Even the Heavenly realm... I never imagined...",
+  "max": 69,
+  "tr": "Até o Heavenly Realm... Nunca imaginei..."
+ },
+ {
+  "i": 61,
+  "en": "So that's the Dark portal.",
+  "max": 39,
+  "tr": "Então aquele é o portal das trevas."
+ },
+ {
+  "i": 62,
+  "en": "Looks like the portal fee was your life.",
+  "max": 60,
+  "tr": "Parece que o pedágio do portal foi sua vida."
+ },
+ {
+  "i": 63,
+  "en": "It was a trap!",
+  "max": 26,
+  "tr": "Era uma armadilha!"
+ },
+ {
+  "i": 64,
+  "en": "Shaturu's plan...?",
+  "max": 30,
+  "tr": "O plano de Shaturu...?"
+ },
+ {
+  "i": 65,
+  "en": "I'm not dreaming am I? This is reality!",
+  "max": 58,
+  "tr": "Não estou sonhando, né? Isto é real!"
+ },
+ {
+  "i": 66,
+  "en": "CHAEL! CHAAAAAAAEL!!!! ",
+  "max": 35,
+  "tr": "CHAEL! CHAAAAAAAEL!!!!"
+ },
+ {
+  "i": 67,
+  "en": "Chael, my son... be safe in your travels.",
+  "max": 61,
+  "tr": "Chael, meu filho... tenha uma boa viagem."
+ },
+ {
+  "i": 68,
+  "en": "Wait for me Shaturu... your end is near.",
+  "max": 60,
+  "tr": "Me espere, Shaturu... seu fim está próximo."
+ },
+ {
+  "i": 69,
+  "en": "My fury cannot be contained by your feeble efforts!",
+  "max": 76,
+  "tr": "Seus esforços fracos não contêm minha fúria!"
+ },
+ {
+  "i": 70,
+  "en": "Hiding is for cowards! Show yourself!",
+  "max": 55,
+  "tr": "Esconder-se é coisa de covarde! Apareça!"
+ },
+ {
+  "i": 71,
+  "en": "Heh... your tricks are getting old and predictable.",
+  "max": 76,
+  "tr": "Heh... seus truques já estão velhos e previsíveis."
+ },
+ {
+  "i": 72,
+  "en": "Shaturu... Finally found you.",
+  "max": 43,
+  "tr": "Shaturu... Finalmente te achei."
+ },
+ {
+  "i": 73,
+  "en": "Hehehe it's all over... is this the end?",
+  "max": 60,
+  "tr": "Hehehe, acabou tudo... é este o fim?"
+ },
+ {
+  "i": 74,
+  "en": "I've... changed my destiny. Chael... Elisa... goodbye.",
+  "max": 81,
+  "tr": "Eu... mudei meu destino. Chael... Elisa... adeus."
+ },
+ {
+  "i": 75,
+  "en": "It sure feels good to help people!",
+  "max": 51,
+  "tr": "Como é bom ajudar as pessoas!"
+ },
+ {
+  "i": 76,
+  "en": "Walking around sure is tiring.",
+  "max": 45,
+  "tr": "Andar por aí cansa mesmo."
+ },
+ {
+  "i": 77,
+  "en": "What exactly IS this thing in front of me?",
+  "max": 63,
+  "tr": "O que É exatamente esta coisa na minha frente?"
+ },
+ {
+  "i": 78,
+  "en": "So his name was Ben...",
+  "max": 34,
+  "tr": "Então o nome dele era Ben..."
+ },
+ {
+  "i": 79,
+  "en": "Troll Shmoll",
+  "max": 24,
+  "tr": "Troll, que troll"
+ },
+ {
+  "i": 80,
+  "en": "No problem - anytime!",
+  "max": 33,
+  "tr": "Sem problemas!"
+ },
+ {
+  "i": 81,
+  "en": "I hope you make a fortune!",
+  "max": 39,
+  "tr": "Espero que você faça fortuna!"
+ },
+ {
+  "i": 82,
+  "en": "Combining sure is helpful!",
+  "max": 39,
+  "tr": "Combinar é muito útil!"
+ },
+ {
+  "i": 83,
+  "en": "So Health Potions replenish HP!",
+  "max": 46,
+  "tr": "Então Poções de Vida recuperam HP!"
+ },
+ {
+  "i": 84,
+  "en": "Do I feel like becoming a World Class Champion today?",
+  "max": 79,
+  "tr": "Será que viro Campeão Mundial hoje?"
+ },
+ {
+  "i": 85,
+  "en": "The name rolls off tongue the nicely... Ku-Ku-Ri~ ",
+  "max": 75,
+  "tr": "Esse nome soa tão bem... Ku-Ku-Ri~"
+ },
+ {
+  "i": 86,
+  "en": "The Dark Merchant sure sells useful stuff.",
+  "max": 63,
+  "tr": "O Dark Merchant vende coisas úteis mesmo."
+ },
+ {
+  "i": 87,
+  "en": "It takes a tough guy to learn Refining and Strengthening!",
+  "max": 85,
+  "tr": "Só os durões aprendem a Refinar e Reforçar!"
+ },
+ {
+  "i": 88,
+  "en": "Be strong!",
+  "max": 22,
+  "tr": "Seja forte!"
+ },
+ {
+  "i": 89,
+  "en": "Stay strong Kan!",
+  "max": 28,
+  "tr": "Seja forte, Kan!"
+ },
+ {
+  "i": 90,
+  "en": "Got the Letter!",
+  "max": 27,
+  "tr": "Peguei a carta!"
+ },
+ {
+  "i": 91,
+  "en": "I hope I was of some assistance...",
+  "max": 51,
+  "tr": "Espero ter ajudado em algo..."
+ },
+ {
+  "i": 92,
+  "en": "I do hope this war ends soon...",
+  "max": 46,
+  "tr": "Espero que esta guerra acabe logo..."
+ },
+ {
+  "i": 93,
+  "en": "THIS is basic training? A caveman could do it!",
+  "max": 69,
+  "tr": "ISSO é treino básico? Até um homem das cavernas faria!"
+ },
+ {
+  "i": 94,
+  "en": "Den of Trials, a must have for all warriors!",
+  "max": 66,
+  "tr": "Den of Trials, obrigatório para todo guerreiro!"
+ },
+ {
+  "i": 95,
+  "en": "Euk! What is this??",
+  "max": 31,
+  "tr": "Eca! O que é isso??"
+ },
+ {
+  "i": 96,
+  "en": "Delicious! I want some more already.",
+  "max": 54,
+  "tr": "Delicioso! Já quero mais."
+ },
+ {
+  "i": 97,
+  "en": "I wonder what I'll be remember as?",
+  "max": 51,
+  "tr": "Como será que vão se lembrar de mim?"
+ },
+ {
+  "i": 98,
+  "en": "The power of love...",
+  "max": 32,
+  "tr": "O poder do amor..."
+ },
+ {
+  "i": 99,
+  "en": "I'm a messenger of love.",
+  "max": 36,
+  "tr": "Sou um mensageiro do amor."
+ },
+ {
+  "i": 100,
+  "en": "I wonder... what love is like.",
+  "max": 45,
+  "tr": "Fico pensando... como é o amor."
+ },
+ {
+  "i": 101,
+  "en": "They look so happy.",
+  "max": 31,
+  "tr": "Eles parecem tão felizes."
+ },
+ {
+  "i": 102,
+  "en": "This is the famous Cavebloom?",
+  "max": 43,
+  "tr": "Esta é a famosa Flor da caverna?"
+ },
+ {
+  "i": 103,
+  "en": "To the glory of the past! ",
+  "max": 39,
+  "tr": "À glória do passado!"
+ },
+ {
+  "i": 104,
+  "en": "Whew he's safe... ",
+  "max": 30,
+  "tr": "Ufa, ele está a salvo..."
+ },
+ {
+  "i": 105,
+  "en": "Be careful!",
+  "max": 23,
+  "tr": "Tome cuidado!"
+ },
+ {
+  "i": 106,
+  "en": "I didn't know Slimes got angry...(?)",
+  "max": 54,
+  "tr": "Não sabia que Gosmas ficavam bravas...(?)"
+ },
+ {
+  "i": 107,
+  "en": "You little punk, you're in for it now...",
+  "max": 60,
+  "tr": "Seu pivete, agora você vai ver..."
+ },
+ {
+  "i": 108,
+  "en": "Had no idea those were special collection...",
+  "max": 66,
+  "tr": "Não sabia que eram de coleção especial..."
+ },
+ {
+  "i": 109,
+  "en": "Got it!",
+  "max": 19,
+  "tr": "Consegui!"
+ },
+ {
+  "i": 110,
+  "en": "Stay strong Luke!",
+  "max": 29,
+  "tr": "Seja forte, Luke!"
+ },
+ {
+  "i": 111,
+  "en": "What a cool kid... I wish I was that cool.",
+  "max": 63,
+  "tr": "Que garoto legal... Queria ser assim."
+ },
+ {
+  "i": 112,
+  "en": "Dark Forces need a lesson on environmentalism!",
+  "max": 69,
+  "tr": "As forças das trevas precisam de aula de ecologia!"
+ },
+ {
+  "i": 113,
+  "en": "I'm all for saving trees... but how long is this going to take?",
+  "max": 94,
+  "tr": "Sou a favor de salvar árvores... mas quanto tempo isso vai levar?"
+ },
+ {
+  "i": 114,
+  "en": "Man, I feel bad for soldiers.",
+  "max": 43,
+  "tr": "Nossa, tenho pena dos soldados."
+ },
+ {
+  "i": 115,
+  "en": "I suppose this means no going home for a while.",
+  "max": 70,
+  "tr": "Acho que não volto para casa tão cedo."
+ },
+ {
+  "i": 116,
+  "en": "I know the secret already.",
+  "max": 39,
+  "tr": "Já sei o segredo."
+ },
+ {
+  "i": 117,
+  "en": "I want Mithril Weapons too!",
+  "max": 40,
+  "tr": "Também quero armas de mithril!"
+ },
+ {
+  "i": 118,
+  "en": "Stop messing up!",
+  "max": 28,
+  "tr": "Pare de errar!"
+ },
+ {
+  "i": 119,
+  "en": "Yet another person succumbs to the war...",
+  "max": 61,
+  "tr": "Mais uma pessoa que sucumbe à guerra..."
+ },
+ {
+  "i": 120,
+  "en": "Not gonna be easy... there's just so many of them.",
+  "max": 75,
+  "tr": "Não vai ser fácil... são muitos."
+ },
+ {
+  "i": 121,
+  "en": "Neverending undead punks!",
+  "max": 37,
+  "tr": "Mortos-vivos sem fim!"
+ },
+ {
+  "i": 122,
+  "en": "Are they planning on building houses with tombstones?!",
+  "max": 81,
+  "tr": "Vão construir casas com lápides?!"
+ },
+ {
+  "i": 123,
+  "en": "You stay classy Coelraum.",
+  "max": 37,
+  "tr": "Continue com estilo, Coelraum."
+ },
+ {
+  "i": 124,
+  "en": "Your friends are sure to be smiling down from heaven.",
+  "max": 79,
+  "tr": "Seus amigos devem estar sorrindo lá do céu."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "en": "Weapon",
+  "max": 29,
+  "tr": "Armas"
+ },
+ {
+  "en": "Potion",
+  "max": 29,
+  "tr": "Poções"
+ },
+ {
+  "en": "Treasure",
+  "max": 29,
+  "tr": "Tesouros"
+ },
+ {
+  "en": "Equipment",
+  "max": 29,
+  "tr": "Equipamento"
+ },
+ {
+  "en": "Helmet/Armor",
+  "max": 29,
+  "tr": "Elmo/Armadura"
+ },
+ {
+  "en": "Food",
+  "max": 29,
+  "tr": "Comida"
+ },
+ {
+  "en": "Magic Stone",
+  "max": 29,
+  "tr": "Pedras mágicas"
+ },
+ {
+  "en": "Ornament",
+  "max": 29,
+  "tr": "Adornos"
+ },
+ {
+  "en": "Feet/Gloves",
+  "max": 29,
+  "tr": "Botas/Luvas"
+ },
+ {
+  "en": "Materials",
+  "max": 29,
+  "tr": "Materiais"
+ },
+ {
+  "en": "Bag",
+  "max": 29,
+  "tr": "Bolsa"
+ },
+ {
+  "en": "Misc",
+  "max": 29,
+  "tr": "Diversos"
+ },
+ {
+  "en": "Necklace/Ring",
+  "max": 29,
+  "tr": "Colar/Anel"
+ },
+ {
+  "en": "Recipe",
+  "max": 29,
+  "tr": "Receitas"
+ },
+ {
+  "en": "Cape/Amulet",
+  "max": 29,
+  "tr": "Capa/Amuleto"
+ },
+ {
+  "en": "Title",
+  "max": 29,
+  "tr": "Títulos"
+ },
+ {
+  "en": "Quest",
+  "max": 29,
+  "tr": "Missões"
+ }
+]

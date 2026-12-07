@@ -1,0 +1,667 @@
+[
+ {
+  "en": "Regret",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Anya",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Elisa",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Chael",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Lu",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Ecne",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Morpice",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Frey",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Haz",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Ruira",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Valens",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Zelos",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Luxferre",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Merrehen",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Dupre",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Black Hood",
+  "max": 23,
+  "tr": "Capucha Negra"
+ },
+ {
+  "en": "Billy",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Tender",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Mysterious Man",
+  "max": 23,
+  "tr": "Hombre misterioso"
+ },
+ {
+  "en": "Dimensional Pillar",
+  "max": 23,
+  "tr": "Pilar dimensional"
+ },
+ {
+  "en": "Ian",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Jessica",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Luke",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Anisi",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Sven",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Andre",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Angela",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Marco",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Sharon",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Jason",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Timmy",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Tilton",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Patrol",
+  "max": 23,
+  "tr": "Patrulla"
+ },
+ {
+  "en": "Eastern Pillar",
+  "max": 23,
+  "tr": "Pilar oriental"
+ },
+ {
+  "en": "Western Pillar",
+  "max": 23,
+  "tr": "Pilar occidental"
+ },
+ {
+  "en": "Dav",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Lowell",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Franz",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Relia",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Vito",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Hillburn",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Elesia",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Perry",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Bella",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Aaron",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Secret Gate",
+  "max": 23,
+  "tr": "Puerta secreta"
+ },
+ {
+  "en": "North Gate",
+  "max": 23,
+  "tr": "Puerta norte"
+ },
+ {
+  "en": "Sky Portal",
+  "max": 23,
+  "tr": "Portal celestial"
+ },
+ {
+  "en": "Rosdel",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Berias",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Mayel",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Libera",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Rin",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Nuria",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Seal Summoning Device",
+  "max": 23,
+  "tr": "Invocador del sello"
+ },
+ {
+  "en": "Pigeon",
+  "max": 23,
+  "tr": "Paloma"
+ },
+ {
+  "en": "Chicken",
+  "max": 23,
+  "tr": "Gallina"
+ },
+ {
+  "en": "Hot Dog",
+  "max": 23,
+  "tr": "Perro caliente"
+ },
+ {
+  "en": "Head Guard",
+  "max": 23,
+  "tr": "Jefe de guardia"
+ },
+ {
+  "en": "Guard",
+  "max": 23,
+  "tr": "Guardia"
+ },
+ {
+  "en": "Innkeeper",
+  "max": 23,
+  "tr": "Posadero"
+ },
+ {
+  "en": "Equip Merchant",
+  "max": 23,
+  "tr": "Vendedor de equipo"
+ },
+ {
+  "en": "Item Merchant",
+  "max": 23,
+  "tr": "Vendedor de objetos"
+ },
+ {
+  "en": "Blacksmith",
+  "max": 23,
+  "tr": "Herrero"
+ },
+ {
+  "en": "Elementalist",
+  "max": 23,
+  "tr": "Elementalista"
+ },
+ {
+  "en": "Instant Portal",
+  "max": 23,
+  "tr": "Portal instantáneo"
+ },
+ {
+  "en": "Network Gal",
+  "max": 23,
+  "tr": "Chica de la red"
+ },
+ {
+  "en": "Elric",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Dark Merchant",
+  "max": 23,
+  "tr": "Mercader oscuro"
+ },
+ {
+  "en": "Two Way Portal",
+  "max": 23,
+  "tr": "Portal de ida y vuelta"
+ },
+ {
+  "en": "Den of Trials Attendant",
+  "max": 23,
+  "tr": "Guía Cueva Pruebas"
+ },
+ {
+  "en": "Heavenly Guard",
+  "max": 23,
+  "tr": "Guardia celestial"
+ },
+ {
+  "en": "Street Vendor",
+  "max": 23,
+  "tr": "Vendedor ambulante"
+ },
+ {
+  "en": "Liferoot",
+  "max": 23,
+  "tr": "Raíz de vida"
+ },
+ {
+  "en": "Azalea",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Alchemist Stone",
+  "max": 23,
+  "tr": "Piedra alquímica"
+ },
+ {
+  "en": "Magic Guard",
+  "max": 23,
+  "tr": "Guardia mágico"
+ },
+ {
+  "en": "Gina",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Jessica's Daughter",
+  "max": 23,
+  "tr": "Hija de Jessica"
+ },
+ {
+  "en": "Baki",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Frodo",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Thug Underboss",
+  "max": 23,
+  "tr": "Segundo matón"
+ },
+ {
+  "en": "Thug",
+  "max": 23,
+  "tr": "Matón"
+ },
+ {
+  "en": "Elruba",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Bolmot",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Leonard",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Satiro",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Dimensional Portal 1",
+  "max": 23,
+  "tr": "Portal dimensional 1"
+ },
+ {
+  "en": "Dimensional Portal 2",
+  "max": 23,
+  "tr": "Portal dimensional 2"
+ },
+ {
+  "en": "Snippu",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Draca",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Stoneface",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Proneus",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Assassin",
+  "max": 23,
+  "tr": "Asesino"
+ },
+ {
+  "en": "Crimson",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Necro",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Giant",
+  "max": 23,
+  "tr": "Gigante"
+ },
+ {
+  "en": "Leviathan",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Guardian",
+  "max": 23,
+  "tr": "Guardián"
+ },
+ {
+  "en": "Royal Guard",
+  "max": 23,
+  "tr": "Guardia real"
+ },
+ {
+  "en": "Roolroo",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Greg",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Tombstone",
+  "max": 23,
+  "tr": "Lápida"
+ },
+ {
+  "en": "Fallen Soldier",
+  "max": 23,
+  "tr": "Soldado caído"
+ },
+ {
+  "en": "Malon",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Cron",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Gladiator Jackson",
+  "max": 23,
+  "tr": "Gladiador Jackson"
+ },
+ {
+  "en": "Mrs. Smith",
+  "max": 23,
+  "tr": "Sra. Smith"
+ },
+ {
+  "en": "Mr. Smith",
+  "max": 23,
+  "tr": "Sr. Smith"
+ },
+ {
+  "en": "Kan",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Zeratus",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Iru",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Catherine",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Johnny Runner",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Eze",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Aria",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Leon",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Gail",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Nicky",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Cowen",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Morian",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Momo",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Johnson",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Adas",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Battered Necklace",
+  "max": 23,
+  "tr": "Collar maltrecho"
+ },
+ {
+  "en": "Stand",
+  "max": 23,
+  "tr": "Puesto"
+ },
+ {
+  "en": "Searcher",
+  "max": 23,
+  "tr": "Buscador"
+ },
+ {
+  "en": "Ramus",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Arkan",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Delphid",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Mighty",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Runa",
+  "max": 23,
+  "tr": ""
+ },
+ {
+  "en": "Shaturu",
+  "max": 23,
+  "tr": ""
+ }
+]

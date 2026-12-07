@@ -1,0 +1,176 @@
+[
+ {
+  "i": 1,
+  "en": "You do know that Mrs. Tender lives on the South side of town?",
+  "max": 91,
+  "tr": "¿Sabes que la Sra. Tender vive en el lado sur del pueblo?"
+ },
+ {
+  "i": 2,
+  "en": "Are you done collecting Spirit Dust? Hurry up!",
+  "max": 69,
+  "tr": "¿Ya juntaste el Polvo espiritual? ¡Date prisa!"
+ },
+ {
+  "i": 11,
+  "en": "I ran into the monsters in the forest south of town.",
+  "max": 78,
+  "tr": "Me topé con los monstruos en el bosque al sur del pueblo."
+ },
+ {
+  "i": 28,
+  "en": "Welcome. The Commanders have been waiting for you.",
+  "max": 75,
+  "tr": "Bienvenido. Los Comandantes te estaban esperando."
+ },
+ {
+  "i": 44,
+  "en": "Many heroes gave their lives for peace.",
+  "max": 58,
+  "tr": "Muchos héroes dieron su vida por la paz."
+ },
+ {
+  "i": 45,
+  "en": "Who are you? I'm busy... go away.",
+  "max": 49,
+  "tr": "¿Quién eres? Estoy ocupado... vete."
+ },
+ {
+  "i": 50,
+  "en": "Chael is... probably like that because you look like Sir Regret. Please understand.",
+  "max": 124,
+  "tr": "Chael... seguro actúa así porque te pareces a Sir Regret. Compréndelo."
+ },
+ {
+  "i": 77,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "El camino se divide en dos, pero solo uno es cierto."
+ },
+ {
+  "i": 79,
+  "en": "(A fallen soldier.)",
+  "max": 31,
+  "tr": "(Un soldado caído.)"
+ },
+ {
+  "i": 80,
+  "en": "I wonder what happened to Patrol guard Ben?",
+  "max": 64,
+  "tr": "¿Qué le habrá pasado al guardia Ben?"
+ },
+ {
+  "i": 84,
+  "en": "My son went hunting... he better bring back a deer!",
+  "max": 76,
+  "tr": "Mi hijo fue de caza... ¡más le vale traer un ciervo!"
+ },
+ {
+  "i": 85,
+  "en": "Want to prove yourself? I will show you the way.",
+  "max": 72,
+  "tr": "¿Quieres demostrar tu valía? Te mostraré el camino."
+ },
+ {
+  "i": 86,
+  "en": "Kukuri disappeared... Waaaaah I miss Kukuri!",
+  "max": 66,
+  "tr": "Kukuri desapareció... ¡Buaaa, extraño a Kukuri!"
+ },
+ {
+  "i": 87,
+  "en": "My husband is acting strange since his return from the forest... please help.",
+  "max": 115,
+  "tr": "Mi esposo actúa raro desde que volvió del bosque... por favor, ayuda."
+ },
+ {
+  "i": 88,
+  "en": "The Royal Guard has a duty to protect the people.",
+  "max": 73,
+  "tr": "La Guardia Real tiene el deber de proteger al pueblo."
+ },
+ {
+  "i": 91,
+  "en": "A hero isn't born, but made.",
+  "max": 42,
+  "tr": "Un héroe no nace, se hace."
+ },
+ {
+  "i": 94,
+  "en": "One must have discipline to survive in this world.",
+  "max": 75,
+  "tr": "Hay que tener disciplina para sobrevivir en este mundo."
+ },
+ {
+  "i": 97,
+  "en": "I'm just one step away from the world's tastiest drink!",
+  "max": 82,
+  "tr": "¡Estoy a un paso de la bebida más rica del mundo!"
+ },
+ {
+  "i": 99,
+  "en": "My dear Leon... how do you spend your days? I hope you are well.",
+  "max": 96,
+  "tr": "Mi querido Leon... ¿cómo pasas tus días? Espero que estés bien."
+ },
+ {
+  "i": 100,
+  "en": "My lovely Aria... how I long for thee.",
+  "max": 57,
+  "tr": "Mi adorada Aria... cuánto te extraño."
+ },
+ {
+  "i": 102,
+  "en": "The world would be so nice if not for those monsters.",
+  "max": 79,
+  "tr": "El mundo sería tan lindo si no fuera por esos monstruos."
+ },
+ {
+  "i": 103,
+  "en": "Ooh it's freezing here... I want to return to Deva Castle.",
+  "max": 87,
+  "tr": "Uy, aquí hace un frío terrible... Quiero volver a Deva Castle."
+ },
+ {
+  "i": 104,
+  "en": "I must find the source... for the beauty of Adoram forest!",
+  "max": 87,
+  "tr": "Debo hallar la fuente... ¡por la belleza de Adoram Forest!"
+ },
+ {
+  "i": 105,
+  "en": "That darn son of mine hasn't been home all day.",
+  "max": 70,
+  "tr": "Ese hijo mío no ha vuelto a casa en todo el día."
+ },
+ {
+  "i": 108,
+  "en": "I hear Bandit Luke has appeared in our castle.",
+  "max": 69,
+  "tr": "Dicen que el bandido Luke apareció en nuestro castillo."
+ },
+ {
+  "i": 109,
+  "en": "I want to wear the Adas shoes you gave so many years ago.",
+  "max": 85,
+  "tr": "Quiero usar los zapatos Adas que me diste hace tantos años."
+ },
+ {
+  "i": 110,
+  "en": "Buy Adas shoes here... They're the best in the kingdom!",
+  "max": 82,
+  "tr": "Compra zapatos Adas aquí... ¡Son los mejores del reino!"
+ },
+ {
+  "i": 112,
+  "en": "(An old battered necklace... I wonder who it belongs to?)",
+  "max": 85,
+  "tr": "(Un collar viejo y gastado... ¿de quién será?)"
+ },
+ {
+  "i": 115,
+  "en": "Only if someone would get rid of all those annoying monsters.",
+  "max": 91,
+  "tr": "Si tan solo alguien acabara con todos esos molestos monstruos."
+ }
+]

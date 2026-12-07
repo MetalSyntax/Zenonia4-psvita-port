@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="extras/livearea/pic0.png" alt="Zenonia 4 PS Vita Banner" width="700"><br>
+  <img src="sce_sys/livearea/contents/bg0.png" alt="Zenonia 4 PS Vita Banner" width="700"><br>
   Zenonia 4 · PS Vita Port (Turbo Edition)
 </h1>
 
@@ -68,19 +68,27 @@ To overcome the CPU bottleneck while preserving 100% original graphics and rock-
 
 ## 🎮 Status & Playability
 
-**Status: Playable** (VPK `01.00`; latest release v1.2.0 in [`RELEASE_NOTES.md`](RELEASE_NOTES.md))
+**Status: Playable** (VPK `01.00`; latest release `1.3.0`)
 
-The game runs on physical PS Vita hardware with the original graphics and game speed. Combat runs at about 15–20 FPS with frame skip AUTO (v1.2.0), and the heaviest scenes can still dip to ~12 FPS (see [Known Issues](#-known-issues)).
+The game runs on physical PS Vita hardware with the original graphics and game speed. Combat runs at about 15–20 FPS with frame skip AUTO, and the heaviest scenes can still dip to ~12 FPS (see [Known Issues](#-known-issues)).
 
 - [x] **Original game speed** (v1.1.0): the game runs at its original 21 FPS in menus and 23 FPS in gameplay, as the Android game requests. Movement speed stays constant even in heavy fights.
-- [x] **Frame skip AUTO** (default, v1.1.0): skips drawing a frame only when the game falls behind. OFF draws every frame, but the game slows down in heavy scenes.
+- [x] **Frame skip AUTO** (default, `R + SELECT`, Performance tab): skips drawing a frame only when the game falls behind. OFF draws every frame, but the game slows down in heavy scenes.
 - [x] **Optional 30 FPS mode** (v1.1.0, Zenonia 2/3 style): the whole game runs about 1.3x faster.
-- [x] **PS Vita options menu** (START + SELECT, v1.1.0), ported from the Zenonia 3 port: remap every action, change frame skip, FPS and on-screen buttons. The game pauses while it is open.
-- [x] **Multi-core sprite rendering** (v1.2.0): large sprites are split into horizontal bands and drawn on cores 0, 2 and 1 at the same time, with the same pixels as the original renderer. Combat goes from 10–12 FPS to 15–20 FPS with AUTO frame skip.
-- [x] **Faster framebuffer upload** (v1.1.0): down from ~17 ms to ~1.6 ms per frame (3-texture ring instead of vitaGL's copy-on-write).
+- [x] **Unified `menu-extras-vita` (`START + SELECT`, 1.3.0)**: 4-tab overlay (Controls, Graphics, Performance, System) with front touch and stick/D-Pad navigation—remap every action, toggle Frame Skip (`AUTO / OFF`), FPS, on-screen buttons, shaders, FPS counter, power profile, and live text language (`EN / ES / PT`). The game pauses while it is open.
+- [x] **Multi-core sprite rendering (`PARALLEL_SPRITES=ON`) & 3-texture framebuffer ring (`FB_TEX_RING=ON`)**: enabled by default in `CMakeLists.txt` and `build.sh`; large sprites are split into horizontal bands and drawn across 3 cores in parallel, and framebuffer upload takes ~1.6 ms per frame.
 - [x] **Input** (v1.1.0): left stick moves; input no longer lags or gets stuck (all queued button events are handled every frame).
+- [x] **LiveArea & 3-language manual** (1.3.0): `ad0` LiveArea (without `pic0.png`) and lightweight 3-language PS Vita manual (`en`/`es`/`pt`).
 
 ### 📋 Changelog
+
+#### 1.3.0: unified extras menu, accented text & `ad0` LiveArea
+
+- **🎛️ Unified `menu-extras-vita` (`START + SELECT`)**: replaced the legacy options overlay with the standardized 4-tab menu (Controls, Graphics, Performance, System) supporting both front touchscreen and stick/D-Pad navigation, post-process shaders, FPS counter, power profile, and crash recovery / update checks.
+- **🎞️ Frame Skip (`AUTO / OFF`) in Performance tab**: toggleable from the Performance tab or directly via the `R + SELECT` hotkey.
+- **⚡ Multi-core & ring upload enabled by default**: 3-core parallel sprite rendering (`PARALLEL_SPRITES=ON`) and `FB_TEX_RING=ON` are now enabled by default across standard builds.
+- **🌍 `EN / ES / PT` live translation with accented glyphs**: `0xC9A1..` accented glyph codes are decoded in both `GFA_SetStringFromKSC5601` and `GFA_SetString`, so accented characters compose cleanly across all text paths.
+- **🖼️ `ad0` LiveArea & 3-language Vita manual**: updated to an `ad0` LiveArea layout (without `pic0.png`) and bundled a lightweight 3-language manual (`en`/`es`/`pt`) in `extras/manual/`.
 
 #### v1.2.0: multi-core sprite rendering
 
@@ -130,10 +138,10 @@ All optimization variants tested and documented in `port_progress.md`:
 | Physical buttons | ✅ | Controls table below; button input no longer lags (v1.1.0) |
 | Analog sticks / camera | ✅ | Left stick moves the character |
 | Touch screen | ✅ | Full native touch controls and UI navigation |
-| Button remapping / port menu | ✅ | START + SELECT menu: remap every action, frame skip, FPS, on-screen buttons, text language |
+| Button remapping / port menu | ✅ | Unified `menu-extras-vita` (`START + SELECT` 4-tab menu with touch & stick navigation): remap actions, Frame Skip (`AUTO / OFF`), FPS, on-screen buttons, shaders, FPS counter, power profile, text language |
 | Save data | ✅ | Quick save with L-Trigger; saves are kept across updates |
 | Native trophies | ➖ | Not documented |
-| Languages | 🧪 | English (default), with ES / PT translation packs; not explicitly confirmed on console |
+| Languages | 🧪 | `EN / ES / PT` live text translation with accented glyph composition (`0xC9A1..` decoded in KSC5601 & `GFA_SetString`) |
 | Performance | 🟡 | 15–20 FPS in combat (v1.2.0), dips to ~12 FPS in the heaviest scenes; original game speed 23 FPS |
 | Online / IAP / ads | ➖ | Not documented |
 | PS TV | 🧪 | Not documented |
@@ -152,8 +160,8 @@ Legend: `✅ Working (verified on console) · 🧪 Implemented, not yet verified
 | **Triangle (△)** | Skip dialogue / Cutscene |
 | **Square (□)** | Open World Map |
 | **L-Trigger** | Quick Save Game |
-| **START + SELECT** | PS Vita options menu: button remapping, frame skip, FPS, on-screen buttons, text language (game pauses) |
-| **R + SELECT** | Frame skip: **AUTO** (default) / OFF |
+| **START + SELECT** | Unified `menu-extras-vita` 4-tab menu (touch & stick navigation): Controls, Graphics, Performance (Frame Skip `AUTO / OFF`, FPS, power profile), System (`EN / ES / PT` language) |
+| **R + SELECT** | Frame skip: **AUTO** (default) / OFF (also in Performance tab) |
 | **L + SELECT** | FPS: **23** (default, original game speed) / 30 (faster, Zenonia 2/3 style) |
 | **R + L** | Show / hide the on-screen buttons (default: shown; hidden buttons still respond to touch) |
 | **Front Touchscreen** | Full native touch controls & UI navigation |
@@ -164,14 +172,23 @@ On-screen messages only appear when you change a setting. Settings are saved to 
 
 ### ⚙️ Options
 
+#### Extras menu (`START + SELECT`, `menu-extras-vita`)
+
+Pressing **START + SELECT** pauses the game and opens the unified 4-tab **`menu-extras-vita`** overlay, navigable with either the **front touchscreen** or **D-Pad / Left Stick**:
+
+- **Controls**: remap actions, toggle on-screen virtual buttons (`R + L` shortcut).
+- **Graphics**: post-process shaders (`OFF / CRT / LCD / Sharpen`).
+- **Performance**: **Frame Skip** (`AUTO` / `OFF`, `R + SELECT` shortcut), **Game Speed / FPS** (`23` / `30`, `L + SELECT` shortcut), FPS counter, and Vita power profile.
+- **System**: **Text language** (`EN / ES / PT`) and GitHub update/issue tools.
+
 #### Text language (English / Español / Português)
 
-The **Text language** row of the START + SELECT menu switches between **ENGLISH**, **ESPANOL** and **PORTUGUES** (`language = EN | ES | PT` in `config.txt`). The change is applied when the menu closes, through the game's own language reload (tables are reopened, NPC names refreshed; an open dialogue box is closed).
+The **Text language** row in the System tab switches between **ENGLISH**, **ESPANOL** and **PORTUGUES** (`EN / ES / PT`). The change is applied when the menu closes, through the game's own language reload (tables are reopened, NPC names refreshed; an open dialogue box is closed).
 
 - Requires the translation pack `zenonia4_vita_traduccion_ES_PT.zip` (from [Releases](https://github.com/metalsyntax/zenonia4-vita/releases)): extract it to the root of the memory card, it only adds `ux0:data/zenonia-4/assets/spa/` and `assets/por/`. The original English files are never modified; any missing file falls back to English.
 - Translated: the main story dialogue, menus and system popups, items, sets, shops, skills and their descriptions, stats and status effects, quests (titles, descriptions, NPC lines), town chatter, help screens, loading tips, monster/NPC roles and sub-area names, plus the UI strings hardcoded in `libgameDSO.so` (only patched when the expected text and padding are found).
 - Still English: character, place and boss names (kept on purpose so every text matches), a few `libgameDSO.so` words that don't fit their fixed slot, and the text drawn inside images (title screen, some buttons).
-- Accents: the game font (NanumGothic) has no accented Latin letters, so the loader composes `á é í ó ú ñ ü ç ã õ â ê ô à` (and upper case) from the font's own base letter plus a mark made from its own `' ^ ~ . ,` glyphs; `¿ ¡` come from the font itself. It happens when the game fills its glyph cache, so there is no per-frame cost. Upper-case accented letters are drawn slightly smaller so the mark fits the glyph cell. Text that wouldn't fit its byte limit with accents falls back to plain ASCII, and the `libgameDSO.so` strings are always ASCII.
+- Accents: the game font (NanumGothic) has no accented Latin letters, so the loader composes `á é í ó ú ñ ü ç ã õ â ê ô à` (and upper case) from the font's own base letter plus a mark made from its own `' ^ ~ . ,` glyphs; `¿ ¡` come from the font itself. Pre-encoded `0xC9A1..` glyph bytes are decoded in both `GFA_SetStringFromKSC5601` and `GFA_SetString` before glyph composition in the cache, so there is no per-frame cost. Upper-case accented letters are drawn slightly smaller so the mark fits the glyph cell. Text that wouldn't fit its byte limit with accents falls back to plain ASCII, and the `libgameDSO.so` strings are always ASCII.
 - The packs replace the English tables, so they only apply while the engine itself runs in English (the port's default; the engine's built-in French/German tables are left untouched).
 - Developers: `python3 scripts/zt1_lang.py export|build|check es|pt` (templates in `zenonia4_translation/`), `python3 scripts/zt1_lang.py test` checks that an identity repack is byte-identical.
 
@@ -269,12 +286,12 @@ python3 porting_tools/manage_vita.py
 
 ## 📁 Project Structure
 
-- `source/`, `loader/`, `common/`: loader, runtime and shared code.
+- `source/`, `loader/`, `common/`: loader, runtime, `menu-extras-vita` integration (`loader/vitamenu.c`), and shared code.
 - `patches/`, `patch_cache.sh`: binary patches and patch cache.
 - `scripts/`, `zenonia4_translation/`, `parse_dump.py`: translation tools (`zt1_lang.py`) and dump parsing.
-- `porting_tools/`, `manage_vita.py`, `build.sh`, `clean_macos.sh`: build and deploy helpers.
+- `porting_tools/`, `manage_vita.py`, `build.sh`, `clean_macos.sh`: build and deploy helpers (`PARALLEL_SPRITES=ON` and `FB_TEX_RING=ON` enabled by default).
 - `lib/`, `vendor/`: libraries and vendored vitaGL.
-- `extras/livearea/`, `sce_sys/`: LiveArea assets.
+- `sce_sys/livearea/contents/`, `extras/manual/`: `ad0` LiveArea assets (without `pic0.png`) and lightweight 3-language PS Vita manual (`en`/`es`/`pt`).
 - `ux0_data/`: staged console data.
 - `decompiled/`: decompiled code used for crash triage.
 - `port_progress.md`: progress log, one confirmed bug at a time. `plan_zenonia4_port.md`, `plan_rendimiento_z4_z5.md`, `optimization_ideas.md`, `gpu_rendering_log.md`: plans and research notes.

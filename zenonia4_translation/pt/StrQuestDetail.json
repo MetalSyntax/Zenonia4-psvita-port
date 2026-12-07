@@ -1,0 +1,752 @@
+[
+ {
+  "i": 0,
+  "en": "Mrs. Tender was looking for you earlier. Visit her in the southern part of town.",
+  "max": 120,
+  "tr": "A Sra. Tender estava te procurando. Visite-a na parte sul da vila."
+ },
+ {
+  "i": 1,
+  "en": "Mr. Billy isn't feeling well. Gather 5 Bronze Ore in his stead from the Northern Cliffs and give them to Mrs. Tender.",
+  "max": 175,
+  "tr": "O Sr. Billy não está bem. Junte 5 minérios de bronze no lugar dele nos Penhascos do norte e entregue à Sra. Tender."
+ },
+ {
+  "i": 2,
+  "en": "I got 5 Bronze ore, let's head back to town.",
+  "max": 66,
+  "tr": "Consegui 5 minérios de bronze, vamos voltar para a vila."
+ },
+ {
+  "i": 3,
+  "en": "Where the heck am I... and what are these things? I better protect myself.",
+  "max": 111,
+  "tr": "Onde diabos estou... e o que são essas coisas? Melhor me proteger."
+ },
+ {
+  "i": 4,
+  "en": "All my questions can be answered if I find Dupre, let's look for him in the forest to the East.",
+  "max": 142,
+  "tr": "Se eu encontrar Dupre, terei todas as respostas. Vamos procurá-lo na floresta a leste."
+ },
+ {
+  "i": 5,
+  "en": "All of our hope depends on spirit dust. Let's defeat these spirits and gather 5 spirit dust.",
+  "max": 138,
+  "tr": "Toda a nossa esperança depende do pó espiritual. Vamos derrotar esses espíritos e juntar 5 pós espirituais."
+ },
+ {
+  "i": 6,
+  "en": "Azimet was posing as Dupre! Let's defeat him and figure out what's going on.",
+  "max": 114,
+  "tr": "Azimet estava se passando por Dupre! Vamos derrotá-lo e descobrir o que está acontecendo."
+ },
+ {
+  "i": 7,
+  "en": "What a day... wake up on a creepy island, meet a fairy, island starts to crumble and now Anya is hurt. First things first, let's look for a town for Anya.",
+  "max": 231,
+  "tr": "Que dia... acordo numa ilha sinistra, conheço uma fada, a ilha começa a desmoronar e agora Anya está ferida. Primeiro o mais importante: vamos achar uma vila para Anya."
+ },
+ {
+  "i": 8,
+  "en": "Let's find an Elementalist... she should be able to help Anya.",
+  "max": 93,
+  "tr": "Vamos encontrar uma Elementalista... ela deve poder ajudar Anya."
+ },
+ {
+  "i": 9,
+  "en": "Anya is in criticial condition. Let's find 8 Liferoot in Eraes Forest to the South.",
+  "max": 124,
+  "tr": "Anya está em estado crítico. Vamos achar 8 Raízes da vida na floresta de Eraes, ao sul."
+ },
+ {
+  "i": 10,
+  "en": "Jessica's daughter was kidnapped south of town, and her husband went after the monsters. Let's check it out.",
+  "max": 162,
+  "tr": "A filha de Jessica foi raptada ao sul da vila, e o marido dela foi atrás dos monstros. Vamos investigar."
+ },
+ {
+  "i": 11,
+  "en": "Jessica's husband gave up his life trying to save his daughter. Let's find the girl and save her.",
+  "max": 145,
+  "tr": "O marido de Jessica deu a vida tentando salvar a filha. Vamos encontrar a menina e salvá-la."
+ },
+ {
+  "i": 12,
+  "en": "Defeat Baki and rescue the child.",
+  "max": 49,
+  "tr": "Derrote Baki e resgate a criança."
+ },
+ {
+  "i": 13,
+  "en": "Safely transport the child back to Jessica, in Adonis Town.",
+  "max": 88,
+  "tr": "Leve a criança em segurança de volta a Jessica, em Adonis Town."
+ },
+ {
+  "i": 14,
+  "en": "Someone just looted your money. Find the thief to recover your goods.",
+  "max": 103,
+  "tr": "Alguém roubou seu dinheiro. Encontre o ladrão para recuperar suas coisas."
+ },
+ {
+  "i": 15,
+  "en": "Strange scrolls suggest the Mark of Ladon is nearby. Let's look for it.",
+  "max": 106,
+  "tr": "Pergaminhos estranhos indicam que a Marca de Ladon está por perto. Vamos procurá-la."
+ },
+ {
+  "i": 16,
+  "en": "Frodo appeared moments before we were able to destroy the Mark of Ladon. Defeat Frodo and destroy the Mark.",
+  "max": 160,
+  "tr": "Frodo apareceu pouco antes de conseguirmos destruir a Marca de Ladon. Derrote Frodo e destrua a Marca."
+ },
+ {
+  "i": 17,
+  "en": "The shining scroll foretold a new prophecy... and once again, Anya collapsed. Better look for an elementalist.",
+  "max": 165,
+  "tr": "O pergaminho brilhante anunciou uma nova profecia... e mais uma vez, Anya desmaiou. Melhor procurar uma Elementalista."
+ },
+ {
+  "i": 18,
+  "en": "Rescuing Elisa from the mob of monsters earned you recognition from the Royal guard. They might have information, let's visit them.",
+  "max": 196,
+  "tr": "Resgatar Elisa da horda de monstros lhe rendeu o reconhecimento da Guarda Real. Eles podem ter informações, vamos visitá-los."
+ },
+ {
+  "i": 19,
+  "en": "As a test of mettle, received orders to patrol the Snowy region, north of Adoram forest. Let's inspect the area.",
+  "max": 168,
+  "tr": "Como teste de coragem, você recebeu ordens de patrulhar a Região Nevada, ao norte da floresta Adoram. Vamos inspecionar a área."
+ },
+ {
+  "i": 20,
+  "en": "The majority of the forces seemed to have left the area. Clear out the stragglers and look for clues.",
+  "max": 151,
+  "tr": "A maior parte das forças parece ter deixado a área. Acabe com os retardatários e procure pistas."
+ },
+ {
+  "i": 21,
+  "en": "A tough looking Commander-type just appeared. Defeat Dark Commander Elruba.",
+  "max": 112,
+  "tr": "Um comandante de aparência durona acabou de aparecer. Derrote o Comandante sombrio Elruba."
+ },
+ {
+  "i": 22,
+  "en": "Just received news of the enemy discovering another Mark of Ladon. Let's head back to the guard outpost and report.",
+  "max": 172,
+  "tr": "Chegou a notícia de que o inimigo descobriu outra Marca de Ladon. Vamos voltar ao posto da guarda e relatar."
+ },
+ {
+  "i": 23,
+  "en": "The Snowy outpost is under attack by a large enemy force and is requesting support. Go assist Elisa, Ruira and Haz.",
+  "max": 172,
+  "tr": "O posto nevado está sob ataque de uma grande força inimiga e pede reforços. Vá ajudar Elisa, Ruira e Haz."
+ },
+ {
+  "i": 24,
+  "en": "Commander Haz has discovered the monsters are after the Mark of Ladon. Head to the basement cave and look for it.",
+  "max": 169,
+  "tr": "O comandante Haz descobriu que os monstros estão atrás da Marca de Ladon. Vá à caverna do subsolo e procure-a."
+ },
+ {
+  "i": 25,
+  "en": "Defeat Dark General Leonard and gather information about Shaturu.",
+  "max": 97,
+  "tr": "Derrote o general sombrio Leonard e reúna informações sobre Shaturu."
+ },
+ {
+  "i": 26,
+  "en": "Unfortunately Shaturu's whereabouts remain unknown. Head back to the Snowy outpost to report.",
+  "max": 139,
+  "tr": "Infelizmente, o paradeiro de Shaturu continua desconhecido. Volte ao posto nevado para relatar."
+ },
+ {
+  "i": 27,
+  "en": "Leonard's defeat significantly weakened the Dark forces, but the scattered minions are still a threat. Quickly dispatch them and speak to Sven.",
+  "max": 214,
+  "tr": "A derrota de Leonard enfraqueceu muito as forças sombrias, mas os lacaios dispersos ainda são uma ameaça. Acabe com eles rápido e fale com Sven."
+ },
+ {
+  "i": 28,
+  "en": "Let's return to Deva castle war room to plan our next move.",
+  "max": 88,
+  "tr": "Vamos voltar à sala de guerra do castelo Deva para planejar o próximo passo."
+ },
+ {
+  "i": 29,
+  "en": "The Royal Guard generals are returning from a victory. Find 10 Hyacinth flowers in Adoram forest to celebrate.",
+  "max": 165,
+  "tr": "Os generais da Guarda Real estão voltando vitoriosos. Encontre 10 flores de jacinto na floresta Adoram para comemorar."
+ },
+ {
+  "i": 30,
+  "en": "No one showed up to the meeting. Let's notifty Ecne and Morpice, but Ecne first.",
+  "max": 120,
+  "tr": "Ninguém apareceu na reunião. Vamos avisar Ecne e Morpice, mas Ecne primeiro."
+ },
+ {
+  "i": 31,
+  "en": "Morpice was last seen near the gorge, but now has gone missing. His traces must be in the area.",
+  "max": 142,
+  "tr": "Morpice foi visto pela última vez perto do desfiladeiro, mas sumiu. Seus rastros devem estar na área."
+ },
+ {
+  "i": 32,
+  "en": "Draca is blocking the cave entrance. Defeating him is the only way in.",
+  "max": 105,
+  "tr": "Draca está bloqueando a entrada da caverna. Derrotá-lo é o único jeito de entrar."
+ },
+ {
+  "i": 33,
+  "en": "Just heard something that sounded like Morpice. Let's head deeper into the cave.",
+  "max": 120,
+  "tr": "Acabei de ouvir algo que parecia Morpice. Vamos mais fundo na caverna."
+ },
+ {
+  "i": 34,
+  "en": "The road is blocked by a powerful seal. Find the source of the seal's power.",
+  "max": 114,
+  "tr": "O caminho está bloqueado por um selo poderoso. Encontre a fonte do poder do selo."
+ },
+ {
+  "i": 35,
+  "en": "The seal is protected by another source, looks like that must be destroyed as well.",
+  "max": 124,
+  "tr": "O selo é protegido por outra fonte; parece que ela também precisa ser destruída."
+ },
+ {
+  "i": 36,
+  "en": "Now that the seal is unpowered, it is vulnerable to destruction. Guard Elisa while she casts her spell.",
+  "max": 154,
+  "tr": "Sem energia, o selo agora pode ser destruído. Proteja Elisa enquanto ela lança o feitiço."
+ },
+ {
+  "i": 37,
+  "en": "The seal has been demolished and our way is clear. However, Anya warns of a great energy coming from within, be careful.",
+  "max": 180,
+  "tr": "O selo foi destruído e o caminho está livre. Mas Anya alerta sobre uma grande energia vinda lá de dentro, cuidado."
+ },
+ {
+  "i": 38,
+  "en": "Something's wrong with Morpice. Defeat him before anyone gets hurt.",
+  "max": 100,
+  "tr": "Há algo errado com Morpice. Derrote-o antes que alguém se machuque."
+ },
+ {
+  "i": 39,
+  "en": "Carve a path through the monsters for Ruira, Haz and Elisa to follow.",
+  "max": 103,
+  "tr": "Abra caminho entre os monstros para que Ruira, Haz e Elisa sigam você."
+ },
+ {
+  "i": 40,
+  "en": "Head to Deva castle war room to report news of Morpice's death, as well as the Holy gem.",
+  "max": 132,
+  "tr": "Vá à sala de guerra do castelo Deva relatar a morte de Morpice e a notícia da gema sagrada."
+ },
+ {
+  "i": 41,
+  "en": "The Dark forces have grown stronger and are pushing back the Royal guard. Talk to Anya to devise a plan.",
+  "max": 156,
+  "tr": "As forças sombrias ficaram mais fortes e estão fazendo a Guarda Real recuar. Fale com Anya para bolar um plano."
+ },
+ {
+  "i": 42,
+  "en": "Anya has done it.... Or has she? Look for a nearby town to check if we're in the past.",
+  "max": 129,
+  "tr": "Anya conseguiu.... Ou não? Procure uma vila próxima para ver se estamos no passado."
+ },
+ {
+  "i": 43,
+  "en": "Archmage Zelos, Morpice's master, is rumored to live in the area. Let's ask him about the holy gem.",
+  "max": 148,
+  "tr": "Dizem que o Arquimago Zelos, mestre de Morpice, vive na região. Vamos perguntar a ele sobre a gema sagrada."
+ },
+ {
+  "i": 44,
+  "en": "Found the location of the Holy gem from Zelos. Let's find it and destroy it before it's too late.",
+  "max": 145,
+  "tr": "Zelos nos contou onde está a gema sagrada. Vamos encontrá-la e destruí-la antes que seja tarde."
+ },
+ {
+  "i": 45,
+  "en": "We've entered the Hidden Dungeon. The Holy gem must be close...",
+  "max": 94,
+  "tr": "Entramos na masmorra oculta. A gema sagrada deve estar perto..."
+ },
+ {
+  "i": 46,
+  "en": "Stoneface is guarding the stone. Crush him to retrieve it.",
+  "max": 87,
+  "tr": "Stoneface está guardando a gema. Esmague-o para recuperá-la."
+ },
+ {
+  "i": 47,
+  "en": "Removing the Holy gem from Stoneface's forehead has caused the hidden chamber to collapse. Get out of here.",
+  "max": 160,
+  "tr": "Tirar a gema sagrada da testa de Stoneface fez a câmara oculta desabar. Saia daqui!"
+ },
+ {
+  "i": 48,
+  "en": "Secured the Holy gem, time to head back to Deva castle of the future. The portal in town should do the trick.",
+  "max": 163,
+  "tr": "Gema sagrada garantida, hora de voltar ao castelo Deva do futuro. O portal da vila deve resolver."
+ },
+ {
+  "i": 49,
+  "en": "Prepare for the trip to Aria castle, then meet Elisa at the Eastern Gate. ",
+  "max": 111,
+  "tr": "Prepare-se para a viagem ao castelo Aria e depois encontre Elisa no Portão Leste."
+ },
+ {
+  "i": 50,
+  "en": "The Royal Guard is no longer in danger. Head to Aria castle for info on Shaturu.",
+  "max": 120,
+  "tr": "A Guarda Real não corre mais perigo. Vá ao castelo Aria atrás de informações sobre Shaturu."
+ },
+ {
+  "i": 51,
+  "en": "The collapsed hidden dungeon is sure to have some answers. Shaturu may be in there as well.",
+  "max": 136,
+  "tr": "A masmorra oculta desabada com certeza tem respostas. Shaturu também pode estar lá."
+ },
+ {
+  "i": 52,
+  "en": "Disappointingly it's not Shaturu. However, defeating Proneus will surely weaken his forces.",
+  "max": 136,
+  "tr": "Que decepção, não é Shaturu. Mas derrotar Proneus com certeza vai enfraquecer as forças dele."
+ },
+ {
+  "i": 53,
+  "en": "The good news is that Shaturu's whereabouts are known. The bad news... well, let's head back to Aria castle to confirm.",
+  "max": 178,
+  "tr": "A boa notícia: o paradeiro de Shaturu é conhecido. A má... bem, vamos voltar ao castelo Aria para confirmar."
+ },
+ {
+  "i": 54,
+  "en": "A massive number of Dark force warriors are headed toward Aria castle. Let's help Elisa guard the North Gate.",
+  "max": 163,
+  "tr": "Um número enorme de guerreiros sombrios marcha rumo ao castelo Aria. Vamos ajudar Elisa a proteger o Portão Norte."
+ },
+ {
+  "i": 55,
+  "en": "Defeat the monsters on the Northwest Wing and return to Elisa.",
+  "max": 93,
+  "tr": "Derrote os monstros na ala noroeste e volte até Elisa."
+ },
+ {
+  "i": 56,
+  "en": "Now the Northeast Wing is under attack. Head over and help defend.",
+  "max": 99,
+  "tr": "Agora a ala nordeste está sob ataque. Vá até lá e ajude a defendê-la."
+ },
+ {
+  "i": 57,
+  "en": "A special team of Dark soldiers are battering the North Gate. Defeating the commanding officer should disperse the attack.",
+  "max": 183,
+  "tr": "Uma equipe especial de soldados sombrios está golpeando o Portão Norte. Derrotar o oficial no comando deve dispersar o ataque."
+ },
+ {
+  "i": 58,
+  "en": "The North Gate is secure. Shaturu must be stopped before he regains his strength, meaning we must head to the Dark Castle. Let's head to the Heavenly Realm to find a way.",
+  "max": 255,
+  "tr": "O Portão Norte está seguro. Shaturu precisa ser detido antes de recuperar a força, então devemos ir ao castelo sombrio. Vamos ao Reino Celestial achar um jeito."
+ },
+ {
+  "i": 59,
+  "en": "Following a sudden activation of the Sky Portal, a Holy warrior walked out requesting support. The Heavenly Realm seems to be in trouble, let's quickly head to Coelraum.",
+  "max": 253,
+  "tr": "Após uma ativação repentina do Portal do céu, um guerreiro sagrado saiu dele pedindo ajuda. O Reino Celestial parece estar em apuros, vamos rápido a Coelraum."
+ },
+ {
+  "i": 60,
+  "en": "It appears the survivors are stationed at a temporary base. Let's find it and seek Merrehen.",
+  "max": 138,
+  "tr": "Parece que os sobreviventes estão numa base temporária. Vamos encontrá-la e procurar Merrehen."
+ },
+ {
+  "i": 61,
+  "en": "Merrehen explained the current situation as well as the whereabouts of the Dark Portal. Let's look for it.",
+  "max": 159,
+  "tr": "Merrehen explicou a situação atual e onde fica o portal sombrio. Vamos procurá-lo."
+ },
+ {
+  "i": 62,
+  "en": "Defeat Dark Keeper Keltura to use the portal.",
+  "max": 67,
+  "tr": "Derrote o Guardião sombrio Keltura para usar o portal."
+ },
+ {
+  "i": 63,
+  "en": "Got surrounded and captured, but escaped thanks to Elisa. Let's find a way out while before it's too late.",
+  "max": 159,
+  "tr": "Fomos cercados e capturados, mas escapamos graças a Elisa. Vamos achar uma saída antes que seja tarde."
+ },
+ {
+  "i": 64,
+  "en": "What appeared to be improved circumstances turned out to be Leviathan's ploy all along. Slay Dark General Leviathan to escape.",
+  "max": 189,
+  "tr": "O que parecia uma melhora era um plano de Leviathan desde o início. Mate o general sombrio Leviathan para escapar."
+ },
+ {
+  "i": 65,
+  "en": "This scene... same scene from my dream. Deja vu maybe? Better locate Elisa, then we can look for Chael.",
+  "max": 154,
+  "tr": "Esta cena... a mesma do meu sonho. Déjà vu, talvez? Melhor achar Elisa, depois procuramos Chael."
+ },
+ {
+  "i": 66,
+  "en": "Elisa could be in danger. Let's trust Chael's abilities for now and escape from the prison.",
+  "max": 136,
+  "tr": "Elisa pode estar em perigo. Vamos confiar nas habilidades de Chael por enquanto e fugir da prisão."
+ },
+ {
+  "i": 67,
+  "en": "Must not make the same mistake twice. Do whatever it takes to save Chael and escape together.",
+  "max": 139,
+  "tr": "Não posso cometer o mesmo erro duas vezes. Faça o que for preciso para salvar Chael e fugir juntos."
+ },
+ {
+  "i": 68,
+  "en": "There is only one thing left to do now. Head to the Dark castle to face Shaturu.",
+  "max": 120,
+  "tr": "Só resta uma coisa a fazer. Vá ao castelo sombrio enfrentar Shaturu."
+ },
+ {
+  "i": 69,
+  "en": "Got surrounded by guards upon entry. Show them a swift and merciless death.",
+  "max": 112,
+  "tr": "Você foi cercado por guardas ao entrar. Dê a eles uma morte rápida e impiedosa."
+ },
+ {
+  "i": 70,
+  "en": "Locate Shaturu's room of hiding.",
+  "max": 48,
+  "tr": "Ache a sala onde Shaturu se esconde."
+ },
+ {
+  "i": 71,
+  "en": "The entrance to Shaturu's room is sealed off with an energy. Let's find the source and destroy it.",
+  "max": 147,
+  "tr": "A entrada da sala de Shaturu está selada por uma energia. Vamos achar a fonte e destruí-la."
+ },
+ {
+  "i": 72,
+  "en": "Shaturu should be past this door. Let's find him before he regains all of his energy.",
+  "max": 127,
+  "tr": "Shaturu deve estar atrás desta porta. Vamos achá-lo antes que recupere toda a energia."
+ },
+ {
+  "i": 73,
+  "en": "Defeat Dark Lord Shaturu, architect of suffering and set the world straight again.",
+  "max": 123,
+  "tr": "Derrote o Lorde sombrio Shaturu, arquiteto do sofrimento, e coloque o mundo nos eixos de novo."
+ },
+ {
+  "i": 74,
+  "en": "The final battle with Dark Lord Shaturu. Don't make the same mistake - make sure to deliver the killing blow.",
+  "max": 163,
+  "tr": "A batalha final contra o Lorde sombrio Shaturu. Não repita o erro: dê o golpe final."
+ },
+ {
+  "i": 75,
+  "en": "Mr. Greg requested some Slimes be captured. He promised a fat reward, so let's catch 8 of them.",
+  "max": 142,
+  "tr": "O Sr. Greg pediu que capturassem algumas gosmas. Prometeu uma bela recompensa, então vamos pegar 8."
+ },
+ {
+  "i": 76,
+  "en": "The road splits in two, but only one leads to the east side forest. Find the exit!",
+  "max": 123,
+  "tr": "O caminho se divide em dois, mas só um leva à floresta do leste. Encontre a saída!"
+ },
+ {
+  "i": 77,
+  "en": "A part of the tombstone is missing. Let's find the missing piece and reattach it. The piece may be in a different area.",
+  "max": 178,
+  "tr": "Falta uma parte da lápide. Vamos achar a peça e recolocá-la. Ela pode estar em outra área."
+ },
+ {
+  "i": 78,
+  "en": "The injured soldier handed a letter, requesting it be delivered to the town mayor. Let's look for a nearby town.",
+  "max": 168,
+  "tr": "O soldado ferido entregou uma carta e pediu que fosse levada ao prefeito da vila. Vamos procurar uma vila próxima."
+ },
+ {
+  "i": 79,
+  "en": "Trolls have been lurking near the town, causing unrest. Let's take care of 8 Troll Warriors per the mayor's request.",
+  "max": 174,
+  "tr": "Trolls estão rondando perto da vila e causando inquietação. Vamos cuidar de 8 Guerreiros troll a pedido do prefeito."
+ },
+ {
+  "i": 80,
+  "en": "Great job with the trolls, but more would be even better. Let's defeat 15 Troll Warriors.",
+  "max": 133,
+  "tr": "Ótimo trabalho com os trolls, mas mais seria ainda melhor. Vamos derrotar 15 Guerreiros troll."
+ },
+ {
+  "i": 81,
+  "en": "It's farming season, and there isn't enough Bronze to cover all the farming gear orders. Obtain 10 Bronze Ore.",
+  "max": 165,
+  "tr": "É época de plantio e não há bronze para todos os pedidos de ferramentas. Obtenha 10 minérios de bronze."
+ },
+ {
+  "i": 82,
+  "en": "Runedust from Wisps, Shards of Darkness from Hunters. Create a Mana Stone with these and give to the Blacksmith.",
+  "max": 168,
+  "tr": "Pó rúnico dos Fogos-fátuos, Fragmentos das trevas dos Caçadores. Crie com eles uma Pedra de mana e dê ao ferreiro."
+ },
+ {
+  "i": 83,
+  "en": "The innkeeper's son is injured. Purchase a Health Potion (L) from the item merchant and deliver it to the innkeeper.",
+  "max": 174,
+  "tr": "O filho da estalajadeira está ferido. Compre uma Poção de vida (L) do mercador de itens e leve à estalajadeira."
+ },
+ {
+  "i": 84,
+  "en": "Gladiator Jackson has tons of experience and should be of help. Find Gladiator Jackson and speak to him.",
+  "max": 156,
+  "tr": "O Gladiador Jackson tem muita experiência e pode ajudar. Encontre o Gladiador Jackson e fale com ele."
+ },
+ {
+  "i": 85,
+  "en": "Sharon's pet Kukuri disappeared in the forest to the east. Let's find Kukuri.",
+  "max": 115,
+  "tr": "Kukuri, o bichinho de Sharon, sumiu na floresta a leste. Vamos encontrar Kukuri."
+ },
+ {
+  "i": 86,
+  "en": "Mr. Smith returned this morning with a curse. Purchase a Status Healing Potion from the Dark Merchant in front of the inn at 2AM and give it to Mr. Smith.",
+  "max": 231,
+  "tr": "O Sr. Smith voltou hoje de manhã com uma maldição. Compre uma Poção de status do Mercador sombrio em frente à estalagem às 2h e dê ao Sr. Smith."
+ },
+ {
+  "i": 87,
+  "en": "Speak to the Blacksmith of Deva castle and talk to him about Refining and Strengthening.",
+  "max": 132,
+  "tr": "Fale com o ferreiro do castelo Deva e pergunte a ele sobre refinar e reforçar."
+ },
+ {
+  "i": 88,
+  "en": "In revenge for his parents, kid requested the slaying of 10 Troll Priest in Western Adoram Forest. Oblige him.",
+  "max": 165,
+  "tr": "Para vingar os pais, um garoto pediu que matassem 10 Sacerdotes troll no oeste da floresta Adoram. Atenda ao pedido."
+ },
+ {
+  "i": 89,
+  "en": "The Letter of Recommendation needed for Kan to join the Royal Guard can be obtained by assisting Head Guard Zeratus.",
+  "max": 174,
+  "tr": "A Carta de recomendação que Kan precisa para entrar na Guarda Real é obtida ajudando o Chefe da guarda Zeratus."
+ },
+ {
+  "i": 90,
+  "en": "Zeratus requested the capture of 10 Salamanders for the Letter of Recommendation. Let's go hunting.",
+  "max": 148,
+  "tr": "Zeratus pediu a captura de 10 Salamandras em troca da Carta de recomendação. Vamos caçar."
+ },
+ {
+  "i": 91,
+  "en": "A Mana Stone is needed to help create weapons for war. Let's create a Mana Stone.",
+  "max": 121,
+  "tr": "Uma Pedra de mana é necessária para criar armas para a guerra. Vamos criar uma Pedra de mana."
+ },
+ {
+  "i": 92,
+  "en": "More weapons are needed. Let's create 3 more Mana Stones.",
+  "max": 85,
+  "tr": "Mais armas são necessárias. Vamos criar mais 3 Pedras de mana."
+ },
+ {
+  "i": 93,
+  "en": "When first entering the Royal Guard, one must go through basic training. Capture 10 Dark Lycans and prove your worth!",
+  "max": 175,
+  "tr": "Ao entrar na Guarda Real, é preciso passar pelo treinamento básico. Capture 10 Licantropos sombrios e prove seu valor!"
+ },
+ {
+  "i": 94,
+  "en": "As the final step for basic training, speak to the Den of Trials Attendent. ",
+  "max": 114,
+  "tr": "Como etapa final do treinamento básico, fale com o atendente do Covil das provas."
+ },
+ {
+  "i": 95,
+  "en": "Use the Town Portal to goto Adonis Town of the past, and collect 10 Turtle Meat from the Dragon Turtles near the area. ",
+  "max": 178,
+  "tr": "Use o portal da vila para ir à Adonis Town do passado e colete 10 Carnes de tartaruga das Tartarugas-dragão da área."
+ },
+ {
+  "i": 96,
+  "en": "Extracting maximum beverage taste requres 10 pieces of Cold Ice. Frozen Knights should have them.",
+  "max": 145,
+  "tr": "Para tirar o máximo sabor da bebida são precisos 10 pedaços de Gelo frio. Os Cavaleiros congelados devem ter."
+ },
+ {
+  "i": 97,
+  "en": "The Bard seems to want a Mana Potion (L) in exchange for more stories. Let's get him one and see what he has to say.",
+  "max": 174,
+  "tr": "O bardo parece querer uma Poção de mana (L) em troca de mais histórias. Vamos arrumar uma e ver o que ele tem a dizer."
+ },
+ {
+  "i": 98,
+  "en": "She hasn't heard from him ever since he left for battle. Let's deliver the letter to her husband in Aria castle.",
+  "max": 168,
+  "tr": "Ela não tem notícias dele desde que partiu para a batalha. Vamos levar a carta ao marido dela no castelo Aria."
+ },
+ {
+  "i": 99,
+  "en": "For Leon to write a return letter Aria, he requires peace and quiet. Slaying 15 rhinotaurs should quiet things down.",
+  "max": 174,
+  "tr": "Para Leon escrever uma resposta a Aria, ele precisa de paz e sossego. Matar 15 rinotauros deve acalmar as coisas."
+ },
+ {
+  "i": 100,
+  "en": "Aria is sure to be waiting... let's deliver Leon's letter to her, it should make her happy.",
+  "max": 136,
+  "tr": "Aria com certeza está esperando... vamos levar a carta de Leon, vai deixá-la feliz."
+ },
+ {
+  "i": 101,
+  "en": "The lengthy war has the troops running low on supplies, namely warm clothing. Let's deliver 15 pieces of Sasquatch leather.",
+  "max": 184,
+  "tr": "A longa guerra deixou as tropas com poucos suprimentos, principalmente roupas quentes. Vamos entregar 15 pedaços de Couro de Sasquatch."
+ },
+ {
+  "i": 102,
+  "en": "The rare medicinal Cavebloom flower is rumored to grow in this cave. Find it and give it to Nicky to help the wounded troops.",
+  "max": 187,
+  "tr": "Dizem que a rara Flor da caverna medicinal cresce nesta caverna. Encontre-a e dê a Nicky para ajudar as tropas feridas."
+ },
+ {
+  "i": 103,
+  "en": "Let's help Cowen's efforts in restoring beauty to Adoram Forest. Defeat 15 Bone Soldiers.",
+  "max": 133,
+  "tr": "Vamos ajudar Cowen a devolver a beleza à floresta Adoram. Derrote 15 Soldados de osso."
+ },
+ {
+  "i": 104,
+  "en": "Morian's son Momo headed into the forest and never came out. Let's find him, he could be in danger.",
+  "max": 148,
+  "tr": "Momo, filho de Morian, entrou na floresta e nunca saiu. Vamos encontrá-lo, ele pode estar em perigo."
+ },
+ {
+  "i": 105,
+  "en": "Suddenly monsters everywhere! Protect Momo and safely exit together.",
+  "max": 102,
+  "tr": "De repente, monstros por toda parte! Proteja Momo e saiam juntos em segurança."
+ },
+ {
+  "i": 106,
+  "en": "Monsters seem to be increasing everywhere. Something's definitely wrong... Let's slay 15 Angry Slimes to calm the town.",
+  "max": 178,
+  "tr": "Os monstros parecem aumentar por toda parte. Algo está muito errado... Vamos matar 15 Gosmas furiosas para acalmar a vila."
+ },
+ {
+  "i": 107,
+  "en": "Duped by a thief again! Come back here with my money! Wait til I get my hands on you...",
+  "max": 130,
+  "tr": "Enganado por um ladrão de novo! Volte aqui com meu dinheiro! Espere só até eu te pegar..."
+ },
+ {
+  "i": 108,
+  "en": "Luke's rough upbringing... not to mention our wager. Let's help Luke live a righteous life by getting him some Adas shoes. ",
+  "max": 184,
+  "tr": "A criação difícil de Luke... sem falar na nossa aposta. Vamos ajudar Luke a ter uma vida correta arranjando sapatos Adas para ele."
+ },
+ {
+  "i": 109,
+  "en": "It turns out those shoes were a limited collection, made from rare Cyclops leather. Let's get 10 pieces of Cyclops leather from North of Aria Castle.",
+  "max": 223,
+  "tr": "Parece que esses sapatos eram de coleção limitada, feitos de raro couro de ciclope. Vamos obter 10 pedaços de Couro de ciclope ao norte do castelo Aria."
+ },
+ {
+  "i": 110,
+  "en": "Finally got a pair of Special Collection Adas shoes. Let's head to Deva Castle of the Past to give to Luke.",
+  "max": 160,
+  "tr": "Finalmente conseguimos um par de sapatos Adas da Coleção especial. Vamos ao castelo Deva do passado entregá-los a Luke."
+ },
+ {
+  "i": 111,
+  "en": "This necklace seems like something Momo would have. Let's deliver it to him.",
+  "max": 114,
+  "tr": "Este colar parece algo que Momo teria. Vamos entregá-lo a ele."
+ },
+ {
+  "i": 112,
+  "en": "Luke claims to have found the source of the Adoram Forest fires. Defeat 20 Evil Flames to quell the flames.",
+  "max": 160,
+  "tr": "Luke diz ter achado a origem dos incêndios na floresta Adoram. Derrote 20 Chamas malignas para apagar o fogo."
+ },
+ {
+  "i": 113,
+  "en": "In an effort to bring back Adoram Forest's past beauty, let's hunt 30 Evil Flames.",
+  "max": 123,
+  "tr": "Para devolver à floresta Adoram sua antiga beleza, vamos caçar 30 Chamas malignas."
+ },
+ {
+  "i": 114,
+  "en": "The guardsmen are missing their families due to the neverending threat. Help them go home earlier by slaying 20 Ogre Sorcerers.",
+  "max": 190,
+  "tr": "Os guardas sentem falta das famílias por causa da ameaça sem fim. Ajude-os a voltar logo para casa matando 20 Feiticeiros ogro."
+ },
+ {
+  "i": 115,
+  "en": "Where do these monsters come from? There is no end! Let's defeat 30 more Ogre Sorcerers.",
+  "max": 132,
+  "tr": "De onde vêm esses monstros? Não têm fim! Vamos derrotar mais 30 Feiticeiros ogro."
+ },
+ {
+  "i": 116,
+  "en": "A tablet in the dungeon is said to explain the secrets of the Hidden Dungeon. Let's give it to Searcher if we find it.",
+  "max": 177,
+  "tr": "Dizem que uma tábua na masmorra explica os segredos da masmorra oculta. Se a encontrarmos, vamos entregá-la a Searcher."
+ },
+ {
+  "i": 117,
+  "en": "A war is brewing. Bolstering our ranks require the finest weapons made of Mithril. Deliver 10 Mithril Ore.",
+  "max": 159,
+  "tr": "Uma guerra se aproxima. Reforçar nossas fileiras exige as melhores armas de mithril. Entregue 10 minérios de mithril."
+ },
+ {
+  "i": 118,
+  "en": "They say failure is the mother of success. Let's get 20 more Mithril Ore.",
+  "max": 109,
+  "tr": "Dizem que o fracasso é a mãe do sucesso. Vamos pegar mais 20 minérios de mithril."
+ },
+ {
+  "i": 119,
+  "en": "Ramus appeared from nowhere only to be attacked by an assassin. Let's save him.",
+  "max": 118,
+  "tr": "Ramus apareceu do nada e foi atacado por um assassino. Vamos salvá-lo."
+ },
+ {
+  "i": 120,
+  "en": "Coelraum needs liberation from the occupying Dark Forces. Slay 20 King Necromancers.",
+  "max": 126,
+  "tr": "Coelraum precisa ser libertada das forças sombrias que a ocupam. Mate 20 Reis necromantes."
+ },
+ {
+  "i": 121,
+  "en": "Not enough! Slay 30 more King Necromancers to ensure salvation.",
+  "max": 94,
+  "tr": "Não basta! Mate mais 30 Reis necromantes para garantir a salvação."
+ },
+ {
+  "i": 122,
+  "en": "Reconstructing Coelraum is going to require a lot of materials, especially tombstones. Slay White Gargoyles for 20 Tombstones.",
+  "max": 189,
+  "tr": "Reconstruir Coelraum vai exigir muitos materiais, principalmente lápides. Mate Gárgulas brancas para obter 20 lápides."
+ },
+ {
+  "i": 123,
+  "en": "Still need more materials. Let's deliver 30 more Tombstones.",
+  "max": 90,
+  "tr": "Ainda faltam materiais. Vamos entregar mais 30 lápides."
+ },
+ {
+  "i": 124,
+  "en": "Her friends fell to Giant Worms. Slay 30 Giant Worms in cold retribution.",
+  "max": 109,
+  "tr": "Os amigos dela caíram diante dos Vermes gigantes. Mate 30 Vermes gigantes como fria vingança."
+ }
+]

@@ -1,0 +1,428 @@
+[
+ {
+  "i": 0,
+  "en": "Stun",
+  "max": 16,
+  "tr": "Atordoado"
+ },
+ {
+  "i": 1,
+  "en": "Silence",
+  "max": 19,
+  "tr": "Silêncio"
+ },
+ {
+  "i": 2,
+  "en": "Confusion",
+  "max": 21,
+  "tr": "Confusão"
+ },
+ {
+  "i": 3,
+  "en": "Ensnare",
+  "max": 19,
+  "tr": "Preso"
+ },
+ {
+  "i": 4,
+  "en": "Immobile",
+  "max": 20,
+  "tr": "Imóvel"
+ },
+ {
+  "i": 5,
+  "en": "Burned",
+  "max": 18,
+  "tr": "Queimado"
+ },
+ {
+  "i": 6,
+  "en": "Poison",
+  "max": 18,
+  "tr": "Veneno"
+ },
+ {
+  "i": 7,
+  "en": "Tornado",
+  "max": 19,
+  "tr": "Tornado"
+ },
+ {
+  "i": 8,
+  "en": "Possession",
+  "max": 22,
+  "tr": "Possessão"
+ },
+ {
+  "i": 9,
+  "en": "Slowed",
+  "max": 18,
+  "tr": "Lento"
+ },
+ {
+  "i": 10,
+  "en": "Blind",
+  "max": 17,
+  "tr": "Cegueira"
+ },
+ {
+  "i": 11,
+  "en": "Shock",
+  "max": 17,
+  "tr": "Choque"
+ },
+ {
+  "i": 12,
+  "en": "Hide",
+  "max": 16,
+  "tr": "Oculto"
+ },
+ {
+  "i": 13,
+  "en": "Quick Hide",
+  "max": 22,
+  "tr": "Ocultar rápido"
+ },
+ {
+  "i": 14,
+  "en": "Morph",
+  "max": 17,
+  "tr": "Mutação"
+ },
+ {
+  "i": 15,
+  "en": "Avatar Form",
+  "max": 23,
+  "tr": "Forma avatar"
+ },
+ {
+  "i": 16,
+  "en": "Bear Form",
+  "max": 21,
+  "tr": "Forma de urso"
+ },
+ {
+  "i": 17,
+  "en": "Wolf Form",
+  "max": 21,
+  "tr": "Forma de lobo"
+ },
+ {
+  "i": 18,
+  "en": "Protection",
+  "max": 22,
+  "tr": "Proteção"
+ },
+ {
+  "i": 19,
+  "en": "Invincibility",
+  "max": 25,
+  "tr": "Invencibilidade"
+ },
+ {
+  "i": 20,
+  "en": "Mana Protection",
+  "max": 27,
+  "tr": "Proteção de mana"
+ },
+ {
+  "i": 21,
+  "en": "Status Immune",
+  "max": 25,
+  "tr": "Imune a status"
+ },
+ {
+  "i": 22,
+  "en": "Physical Immune",
+  "max": 27,
+  "tr": "Imune a físico"
+ },
+ {
+  "i": 23,
+  "en": "Magic Immune",
+  "max": 24,
+  "tr": "Imune a magia"
+ },
+ {
+  "i": 24,
+  "en": "ATK,DEF Up",
+  "max": 22,
+  "tr": "ATK e DEF +"
+ },
+ {
+  "i": 25,
+  "en": "ATK,CRI Up",
+  "max": 22,
+  "tr": "ATK e CRI +"
+ },
+ {
+  "i": 26,
+  "en": "ATK,Range Up",
+  "max": 24,
+  "tr": "ATK e alcance +"
+ },
+ {
+  "i": 27,
+  "en": "ATK Up from SP",
+  "max": 26,
+  "tr": "ATK + por SP"
+ },
+ {
+  "i": 28,
+  "en": "DEF,EVA Up",
+  "max": 22,
+  "tr": "DEF e EVA +"
+ },
+ {
+  "i": 29,
+  "en": "CRI SPD Up",
+  "max": 22,
+  "tr": "CRI e VEL +"
+ },
+ {
+  "i": 30,
+  "en": "Blessing",
+  "max": 20,
+  "tr": "Bênção"
+ },
+ {
+  "i": 31,
+  "en": "SP Absorb",
+  "max": 21,
+  "tr": "Absorver SP"
+ },
+ {
+  "i": 32,
+  "en": "HP Absorb",
+  "max": 21,
+  "tr": "Absorver HP"
+ },
+ {
+  "i": 33,
+  "en": "Reflect",
+  "max": 19,
+  "tr": "Refletir"
+ },
+ {
+  "i": 34,
+  "en": "Thorn Protect",
+  "max": 25,
+  "tr": "Espinhos"
+ },
+ {
+  "i": 35,
+  "en": "HP Recover",
+  "max": 22,
+  "tr": "Recuperar HP"
+ },
+ {
+  "i": 36,
+  "en": "SP Recover",
+  "max": 22,
+  "tr": "Recuperar SP"
+ },
+ {
+  "i": 37,
+  "en": "HPSP Recover",
+  "max": 24,
+  "tr": "Recuperar HP/SP"
+ },
+ {
+  "i": 38,
+  "en": "HP Fixed Recover",
+  "max": 28,
+  "tr": "Recup. fixa de HP"
+ },
+ {
+  "i": 39,
+  "en": "HP Unlimited Recover",
+  "max": 32,
+  "tr": "Recup. ilimitada de HP"
+ },
+ {
+  "i": 40,
+  "en": "SPD Up",
+  "max": 18,
+  "tr": "VEL +"
+ },
+ {
+  "i": 41,
+  "en": "Berserker Mode",
+  "max": 26,
+  "tr": "Modo berserker"
+ },
+ {
+  "i": 42,
+  "en": "Defense Mode",
+  "max": 24,
+  "tr": "Modo defesa"
+ },
+ {
+  "i": 43,
+  "en": "Resurrection",
+  "max": 24,
+  "tr": "Ressurreição"
+ },
+ {
+  "i": 44,
+  "en": "Provoke",
+  "max": 19,
+  "tr": "Provocar"
+ },
+ {
+  "i": 45,
+  "en": "Pull",
+  "max": 16,
+  "tr": "Puxar"
+ },
+ {
+  "i": 46,
+  "en": "HP Recover when Damaged",
+  "max": 35,
+  "tr": "Recupera HP ao sofrer dano"
+ },
+ {
+  "i": 47,
+  "en": "SPD Up when Damaged",
+  "max": 31,
+  "tr": "VEL + ao sofrer dano"
+ },
+ {
+  "i": 48,
+  "en": "Crit SP Recover",
+  "max": 27,
+  "tr": "Recupera SP com crítico"
+ },
+ {
+  "i": 49,
+  "en": "Crit Evasion",
+  "max": 24,
+  "tr": "Esquiva crítica"
+ },
+ {
+  "i": 50,
+  "en": "Free Crit Skill",
+  "max": 27,
+  "tr": "Habilidade crítica grátis"
+ },
+ {
+  "i": 51,
+  "en": "Negative Aura",
+  "max": 25,
+  "tr": "Aura negativa"
+ },
+ {
+  "i": 52,
+  "en": "Attack Decrease",
+  "max": 27,
+  "tr": "Ataque reduzido"
+ },
+ {
+  "i": 53,
+  "en": "Defense Decrease",
+  "max": 28,
+  "tr": "Defesa reduzida"
+ },
+ {
+  "i": 54,
+  "en": "Elemental ATK, DEF Decrease",
+  "max": 40,
+  "tr": "ATK e DEF elemental -"
+ },
+ {
+  "i": 55,
+  "en": "Attack Increase",
+  "max": 27,
+  "tr": "Ataque aumentado"
+ },
+ {
+  "i": 56,
+  "en": "Defense Increase",
+  "max": 28,
+  "tr": "Defesa aumentada"
+ },
+ {
+  "i": 57,
+  "en": "Elemental Attack Increase",
+  "max": 37,
+  "tr": "Ataque elemental +"
+ },
+ {
+  "i": 58,
+  "en": "Elemental Defense Increase",
+  "max": 39,
+  "tr": "Defesa elemental +"
+ },
+ {
+  "i": 59,
+  "en": "Strength Increase",
+  "max": 29,
+  "tr": "Força aumentada"
+ },
+ {
+  "i": 60,
+  "en": "Dexterity Increase",
+  "max": 30,
+  "tr": "Destreza aumentada"
+ },
+ {
+  "i": 61,
+  "en": "Condition Increase",
+  "max": 30,
+  "tr": "Constituição +"
+ },
+ {
+  "i": 62,
+  "en": "Intelligence Increase",
+  "max": 33,
+  "tr": "Inteligência aumentada"
+ },
+ {
+  "i": 63,
+  "en": "Max HP Increase",
+  "max": 27,
+  "tr": "HP máx. aumentado"
+ },
+ {
+  "i": 64,
+  "en": "Max SP Increase",
+  "max": 27,
+  "tr": "SP máx. aumentado"
+ },
+ {
+  "i": 65,
+  "en": "SP Use Decrease",
+  "max": 27,
+  "tr": "Menor gasto de SP"
+ },
+ {
+  "i": 66,
+  "en": "Crit rate Increase",
+  "max": 30,
+  "tr": "Taxa crítica +"
+ },
+ {
+  "i": 67,
+  "en": "Hit rate Increase",
+  "max": 29,
+  "tr": "Precisão +"
+ },
+ {
+  "i": 68,
+  "en": "Evasion Increase",
+  "max": 28,
+  "tr": "Esquiva aumentada"
+ },
+ {
+  "i": 69,
+  "en": "Skill Cooldown",
+  "max": 26,
+  "tr": "Recarga"
+ },
+ {
+  "i": 70,
+  "en": "All Stat Increase",
+  "max": 29,
+  "tr": "Todos atributos +"
+ }
+]

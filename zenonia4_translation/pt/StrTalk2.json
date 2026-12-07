@@ -1,0 +1,236 @@
+[
+ {
+  "i": 2,
+  "en": "A seal... how strange.",
+  "max": 34,
+  "tr": "Um selo... que estranho."
+ },
+ {
+  "i": 3,
+  "en": "I wondered how many hearts have been broken by war...",
+  "max": 79,
+  "tr": "Quantos corações será que a guerra já partiu..."
+ },
+ {
+  "i": 4,
+  "en": "Monsters... I will wipe you all from the world...",
+  "max": 73,
+  "tr": "Monstros... vou varrer todos vocês do mundo..."
+ },
+ {
+  "i": 5,
+  "en": "We're somehow winning battles we have no chance of winning...",
+  "max": 91,
+  "tr": "De algum jeito vencemos batalhas impossíveis de vencer..."
+ },
+ {
+  "i": 6,
+  "en": "I used to travel often before becoming a soldier...",
+  "max": 76,
+  "tr": "Eu viajava muito antes de virar soldado..."
+ },
+ {
+  "i": 9,
+  "en": "You really look just like him.",
+  "max": 45,
+  "tr": "Você é mesmo idêntico a ele."
+ },
+ {
+  "i": 10,
+  "en": "Only the strong survive.",
+  "max": 36,
+  "tr": "Só os fortes sobrevivem."
+ },
+ {
+  "i": 11,
+  "en": "Nothing is impossible in our world.",
+  "max": 52,
+  "tr": "Nada é impossível em nosso mundo."
+ },
+ {
+  "i": 13,
+  "en": "This peace must last.",
+  "max": 33,
+  "tr": "Esta paz precisa durar."
+ },
+ {
+  "i": 16,
+  "en": "Living in a peaceful life is a happy life. Be happy with what you've got.",
+  "max": 109,
+  "tr": "Viver em paz é viver feliz. Seja feliz com o que tem."
+ },
+ {
+  "i": 22,
+  "en": "(He's badly hurt... it may be too late.)",
+  "max": 60,
+  "tr": "(Está muito ferido... pode ser tarde.)"
+ },
+ {
+  "i": 23,
+  "en": "What happened with your husband?",
+  "max": 48,
+  "tr": "O que houve com seu marido?"
+ },
+ {
+  "i": 24,
+  "en": "Life isn't always fair, I noticed.",
+  "max": 51,
+  "tr": "A vida nem sempre é justa."
+ },
+ {
+  "i": 26,
+  "en": "We're low on supplies. We need provisions or the troops will suffer.",
+  "max": 102,
+  "tr": "Estamos sem suprimentos. Precisamos de provisões ou as tropas vão sofrer."
+ },
+ {
+  "i": 28,
+  "en": "My son is the finest hunter in town!",
+  "max": 54,
+  "tr": "Meu filho é o melhor caçador da vila!"
+ },
+ {
+  "i": 30,
+  "en": "Eraes Forest is a fun place to play.",
+  "max": 54,
+  "tr": "Eraes Forest é um lugar divertido."
+ },
+ {
+  "i": 43,
+  "en": "Hello and welcome to Deva Castle.",
+  "max": 49,
+  "tr": "Olá e bem-vindo a Deva Castle."
+ },
+ {
+  "i": 62,
+  "en": "Captain Zeratus may be stern... but a great leader.",
+  "max": 76,
+  "tr": "O Capitão Zeratus pode ser severo... mas é um grande líder."
+ },
+ {
+  "i": 70,
+  "en": "Some weapons can only be obtained at the Arena, so make sure to check it out.",
+  "max": 115,
+  "tr": "Algumas armas só se obtêm na Arena, então não deixe de visitá-la."
+ },
+ {
+  "i": 109,
+  "en": "The road splits in two, but only one is true.",
+  "max": 67,
+  "tr": "A estrada se divide em duas, mas só uma é verdadeira."
+ },
+ {
+  "i": 110,
+  "en": "Turn back if you fear death.",
+  "max": 42,
+  "tr": "Volte se teme a morte."
+ },
+ {
+  "i": 112,
+  "en": "(A soldier is lying on the ground.)",
+  "max": 52,
+  "tr": "(Há um soldado caído no chão.)"
+ },
+ {
+  "i": 113,
+  "en": "Welcome to the peaceful town of Adonis.",
+  "max": 58,
+  "tr": "Bem-vindo à pacífica Town of Adonis."
+ },
+ {
+  "i": 115,
+  "en": "Many men dream of becoming the greatest warrior.",
+  "max": 72,
+  "tr": "Muitos sonham em ser o maior guerreiro."
+ },
+ {
+  "i": 116,
+  "en": "If you want to be a hero, check out the Arena.",
+  "max": 69,
+  "tr": "Se quer ser um herói, visite a Arena."
+ },
+ {
+  "i": 117,
+  "en": "MY husband better regain his senses...",
+  "max": 57,
+  "tr": "É bom o MEU marido recuperar o juízo..."
+ },
+ {
+  "i": 121,
+  "en": "Deva Castle is the last line of defense.",
+  "max": 60,
+  "tr": "Deva Castle é a última linha de defesa."
+ },
+ {
+  "i": 122,
+  "en": "Discipline and training raises one's abilities.",
+  "max": 70,
+  "tr": "Disciplina e treino aumentam as habilidades."
+ },
+ {
+  "i": 125,
+  "en": "The Tundra is a cold and dangerous place. Please be careful.",
+  "max": 90,
+  "tr": "A Tundra é um lugar frio e perigoso. Tome cuidado."
+ },
+ {
+  "i": 127,
+  "en": "My heart yearns to run to Aria Castle.",
+  "max": 57,
+  "tr": "Meu coração anseia correr para Aria Castle."
+ },
+ {
+  "i": 128,
+  "en": "Will this war ever end...?",
+  "max": 39,
+  "tr": "Esta guerra um dia vai acabar...?"
+ },
+ {
+  "i": 130,
+  "en": "It's too cold to care for our injured troops... please help.",
+  "max": 90,
+  "tr": "Está frio demais para cuidar dos feridos... por favor, ajude."
+ },
+ {
+  "i": 132,
+  "en": "I hear monsters have been appearing out of the forests...",
+  "max": 85,
+  "tr": "Dizem que monstros têm saído das florestas..."
+ },
+ {
+  "i": 135,
+  "en": "I plan to make Adas shoes the most famous in all of the kingdom.",
+  "max": 96,
+  "tr": "Vou tornar os tênis Adas os mais famosos do reino."
+ },
+ {
+  "i": 136,
+  "en": "(An old battered necklace. I wonder who it belongs to?)",
+  "max": 82,
+  "tr": "(Um colar velho e gasto. De quem será?)"
+ },
+ {
+  "i": 145,
+  "en": "My heart extends to those fallen to the war.",
+  "max": 66,
+  "tr": "Meu coração está com os caídos na guerra."
+ },
+ {
+  "i": 146,
+  "en": "A great weapon augments the user's abilities.",
+  "max": 67,
+  "tr": "Uma grande arma aumenta as habilidades de quem a usa."
+ },
+ {
+  "i": 147,
+  "en": "I fear for the collapse of Coelraum.",
+  "max": 54,
+  "tr": "Temo o colapso de Coelraum."
+ },
+ {
+  "i": 148,
+  "en": "To use the portal, activate the lever next to it!",
+  "max": 73,
+  "tr": "Para usar o portal, ative a alavanca ao lado!"
+ }
+]

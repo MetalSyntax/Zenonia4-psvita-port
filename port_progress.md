@@ -5669,3 +5669,79 @@ PARALLEL_SPRITES=ON en `--pace` y `--pace-nologs` (confirmado en consola, Fase 1
 historial). Tag `1.2.0` con `zenonia_4_pace_nologs.vpk` (recomendado) + `zenonia_4_pace.vpk`.
 Pendiente de una sesion larga: audio sin cortes con el worker del nucleo 1, y bateria/
 temperatura con los workers en spin.
+
+### Fase 135 (2026-11-13) - Idioma del texto: Español / Português (paridad con Zenonia 2)
+
+**Como elige idioma el motor (verificado en out_ghidra.c, no supuesto):** `CMvXlsMgr::OpenTbl` /
+`CMvStrMgr::OpenTbl` arman `"%s/%s.zt1"` con la tabla `eng/data, jpn/data, fra/data, deu/data`
+indexada por `getLanguage()` (global que `initLocale()` saca de `getLocaleID`; nosotros devolvemos
+2 -> idioma 0 = ingles). El APK ya trae `assets/fra/`, `deu/`, `jpn/`, `chi/`, `tai/` (texto + pzx
+con texto dibujado). El texto ingles es EUC-KR (`\xa1\xa6` = elipsis, `GFA_SetStringFromKSC5601`)
+-> las traducciones se pliegan a ASCII.
+
+**Redireccion (java.c `zenonia_lang_asset`):** con idioma ES/PT, `eng/data/X` se sirve desde
+`assets/spa/data/X` o `assets/por/data/X` si existe (readAssets e isAssetExist; isAssetExist
+tambien, porque el motor usa ese tamano). Solo en carga de tablas, cero costo por frame.
+
+**Cambio en vivo (main.c `set_text_language`):** al cerrar el menu START+SELECT, si cambio el
+idioma se llama `CMvOptionSaveData::Apply` sobre `CMvSystemMenu::ms_pSingleton + 0x18c` -- es lo
+que corre la pantalla de opciones del propio juego: CloseTblAll + reabre las 0x27 Xls, cierra las
+Str (se reabren solas), `ResetDialog`, `RefreshNPCName`, recarga recursos COMMON. Los textos fijos
+del .so se intercambian con `assets/<dir>/data/libstrings.txt` (mismo esquema que Zenonia 2:
+solo si el texto esperado y su relleno NUL estan intactos, rango .rodata 0x1770a8-0x18b7d0,
+md5 98c34bc2...).
+
+**Formato GXL verificado (GVXLLoader::Create/GetChar):** `GXL\x01`, u16 rec_size, u16 ncols,
+u16 nrec, u8 tipo[ncols], registros. Tipo 0-1 = 1 byte, 2-3 = 2, 4 = 4, >=11 = texto de tipo-10
+bytes. Las columnas de texto salen del header (no "a mano" como en Z2). ProcessCIH solo XORea
+tipos <5; SetVal nunca escribe texto.
+
+**scripts/zt1_lang.py:** export/build/check/test. `test` = repack identico de las 35 tablas.
+Plantillas en `zenonia4_translation/es|pt` (Str* + Xls* con texto + `_libgameDSO`). `build`
+escribe `build/translation/ux0/data/zenonia-4/assets/{spa,por}/data/` -> zip
+`build/zenonia4_vita_traduccion_ES_PT.zip`. Limite blando en Str* (1.5x o +12 bytes) por si
+algun llamador copia a buffer fijo; Xls/.so = limite duro del slot.
+
+**Menu:** nueva fila "Text language" ENGLISH/ESPANOL/PORTUGUES (`language = EN|ES|PT` en
+config.txt), ROW_H 28 -> 26 para que entren 15 filas. "Restore defaults" no toca el idioma.
+El resto del menu de Zenonia 2 (remapeo, FPS, botones tactiles) ya existia.
+
+**Queda en ingles:** dialogo de historia (`script/eng_dlg120208_2341.zt1`, ~180 KB), nombres
+propios (personajes, lugares, jefes), texto dentro de imagenes pzx.
+
+**Validar en consola:** arranque con `language = ES` (tablas desde spa/), cambio en vivo
+EN->ES->PT->EN en gameplay y en el menu del juego (sin crash, nombres de NPC actualizados),
+textos largos de popups/ayuda sin desbordar cajas, log `[LANG]` (variantes con logs) con
+"N textos del .so, 0 omitidos".
+
+### Fase 136 (2026-11-14) - Dialogo de historia traducido + acentos compuestos con la fuente del juego
+
+**Dialogo (CMvGameScriptMgr::LoadDialog/GetString, out_ghidra.c:169711/169796):**
+`script/eng_dlg120208_2341.zt1` (indice 0 de la tabla por idioma) = u32 n, u32 offset_absoluto[n],
+strings terminados en NUL (2557, max 521 bytes). `GetString` hace `strcpy` a un buffer de 0x800 ->
+limite duro 2047 bytes. `zt1_lang.py test` reempaqueta identico. Plantillas `Dlg_00..05.json`
+(430 c/u, para traducir en paralelo); `build` escribe `<dir>/data/eng_dlg120208_2341.zt1` y
+java.c lo sirve en lugar de `script/eng_dlg...` (fallback ingles). El cambio en vivo ya lo cubre
+`Apply` -> `ResetDialog` -> `LoadDialog`. `script/com|map|quest|call` son bytecode sin texto.
+
+**Acentos:** font.ttf (NanumGothic, la fuente que el loader usa para todo el texto GFA) no tiene
+letras latinas acentuadas; su `` ` `` esta vacio. Sin tocar la fuente: los bytes EUC-KR de la fila
+definida por usuario 0xC9 (0xC9A1+k, no usada por el juego ni en la tabla cp949) se decodifican en
+`gfa_decode_euckr` a U+00E1.. (orden = `ACCENTS` del script) y `font.c` los dibuja como letra base
++ marca hecha con glifos de la misma fuente (agudo/grave = apostrofo inclinado, `^`, `~`, dos `.`,
+`,`), escaladas. `i` acentuada usa la `i` sin el punto. Mayusculas: base al 78% para que la marca
+entre en la celda del cache de glifos (alto = text size, baseline abajo; verificado en host con la
+misma geometria que GFA_DrawFont). `¿ ¡` son KS X 1001 estandar (A2AF/A2AE), ya en la fuente.
+El motor solo llama GFA_DrawFont al llenar su cache de caracteres -> sin costo por frame.
+El script emite acentos solo si entra en el limite; si no, ASCII. El .so siempre ASCII.
+Render de prueba en host: `cc` de font.c + harness (scratchpad), 16/18/20 px.
+
+**Resto de texto (punto 3):** no queda texto seguro sin traducir: los `script/` no tienen texto,
+`output_str.zt1` no existe en este APK. Se dejan a proposito: nombres propios; textos del .so
+dudosos (meses, Start, Ranking, Rank/Win/Lose, [Buff]/[Ultimate], entrada 92 con color roto) o que
+no entran en su slot (Hit, Crit, Epic, Legend, CANCEL...); texto en imagenes pzx; paginas HTML de
+Gamevil Live (online, sin uso offline); el propio menu START+SELECT del port sigue en ingles.
+
+**Validar en consola:** acentos en dialogos/popups/nombres de objetos a 16-20 px (marca visible,
+sin cortes en mayusculas), dialogo de historia en ES/PT desde una partida nueva y tras cambio en
+vivo, cajas de dialogo largas paginan bien.

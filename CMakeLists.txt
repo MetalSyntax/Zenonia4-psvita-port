@@ -35,6 +35,9 @@ set_target_properties(vitaGL_vendored_lib PROPERTIES IMPORTED_LOCATION ${VITAGL_
 add_dependencies(vitaGL_vendored_lib vitaGL_vendored)
 include_directories(${VITAGL_VENDOR_DIR}/source)
 
+add_subdirectory("/Volumes/TOSHIBA EXT/PSVITA Develop/menu-extras-vita" vita_extras_menu)
+target_include_directories(vita_extras_menu BEFORE PRIVATE ${VITAGL_VENDOR_DIR}/source)
+
 include("${VITASDK}/share/vita.cmake" REQUIRED)
 
 ## Configuracion de la app
@@ -87,7 +90,7 @@ endif()
 ## Fase 126: anillo de 3 texturas para el FB del motor, escritas directo con
 ## vglGetTexDataPointer -- evita el copy-on-write de vitaGL (alloc+memcpy de la
 ## textura entera ~2MB por frame). Incompatible con GPU_QUADS (#error en dynlib.c).
-option(FB_TEX_RING "Rotate 3 framebuffer textures written directly (skips vitaGL copy-on-write in glTexSubImage2D)" OFF)
+option(FB_TEX_RING "Rotate 3 framebuffer textures written directly (skips vitaGL copy-on-write in glTexSubImage2D)" ON)
 if (FB_TEX_RING)
   add_definitions(-DZENONIA_FB_TEX_RING=1)
 endif()
@@ -95,7 +98,7 @@ endif()
 ## Fase 132: sprites RLE grandes (draw-op COPY) partidos por filas entre nucleo 0 + 2 + 1
 ## (loader/sprite_parallel.c). Pixeles identicos; incompatible con SPRITE_DECODE_OPTIMIZE
 ## (los dos reemplazan el mismo puntero de SetZeroBlendFunc).
-option(PARALLEL_SPRITES "Split large RLE sprite blits by rows across the 3 user cores" OFF)
+option(PARALLEL_SPRITES "Split large RLE sprite blits by rows across the 3 user cores" ON)
 if (PARALLEL_SPRITES)
   if (SPRITE_DECODE_OPTIMIZE)
     message(FATAL_ERROR "PARALLEL_SPRITES y SPRITE_DECODE_OPTIMIZE reemplazan el mismo draw-op")
@@ -476,6 +479,7 @@ add_executable(${PROJECT_NAME}
 )
 
 target_link_libraries(${PROJECT_NAME}
+  vita_extras_menu
   vitaGL_vendored_lib
   vitashark
   mathneon
@@ -519,10 +523,27 @@ vita_create_vpk(${VPK_OUTPUT_NAME}.vpk ${VITA_TITLEID} ${VPK_OUTPUT_NAME}.self
   VERSION ${VITA_VERSION}
   NAME ${VITA_APP_NAME}
   FILE sce_sys/icon0.png sce_sys/icon0.png
-  FILE sce_sys/pic0.png sce_sys/pic0.png
   FILE sce_sys/livearea/contents/bg0.png sce_sys/livearea/contents/bg0.png
   FILE sce_sys/livearea/contents/startup.png sce_sys/livearea/contents/startup.png
   FILE sce_sys/livearea/contents/template.xml sce_sys/livearea/contents/template.xml
+  FILE extras/manual/en/001.png sce_sys/manual/001.png
+  FILE extras/manual/en/002.png sce_sys/manual/002.png
+  FILE extras/manual/en/003.png sce_sys/manual/003.png
+  FILE extras/manual/en/001.png sce_sys/manual/01/001.png
+  FILE extras/manual/en/002.png sce_sys/manual/01/002.png
+  FILE extras/manual/en/003.png sce_sys/manual/01/003.png
+  FILE extras/manual/en/001.png sce_sys/manual/18/001.png
+  FILE extras/manual/en/002.png sce_sys/manual/18/002.png
+  FILE extras/manual/en/003.png sce_sys/manual/18/003.png
+  FILE extras/manual/es/001.png sce_sys/manual/03/001.png
+  FILE extras/manual/es/002.png sce_sys/manual/03/002.png
+  FILE extras/manual/es/003.png sce_sys/manual/03/003.png
+  FILE extras/manual/pt/001.png sce_sys/manual/07/001.png
+  FILE extras/manual/pt/002.png sce_sys/manual/07/002.png
+  FILE extras/manual/pt/003.png sce_sys/manual/07/003.png
+  FILE extras/manual/pt/001.png sce_sys/manual/17/001.png
+  FILE extras/manual/pt/002.png sce_sys/manual/17/002.png
+  FILE extras/manual/pt/003.png sce_sys/manual/17/003.png
   # Fuente TTF para el rasterizado GFA (loader/font.c), heredada de
   # Zenonia 3 (NanumGothic, licencia OFL) hasta confirmar si Zenonia 4
   # necesita coreano de verdad (ver plan_zenonia4_port.md Fase 6).

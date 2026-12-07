@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "en": "A powder that increases chaces of a successful refine or combine.",
+  "max": 97,
+  "tr": "Polvo que aumenta la probabilidad de éxito al refinar o combinar."
+ },
+ {
+  "i": 1,
+  "en": "Identifies unknown items.  ",
+  "max": 40,
+  "tr": "Identifica objetos desconocidos.  "
+ },
+ {
+  "i": 2,
+  "en": "A simple hammer used to repair items.  Raises durability by 10. ",
+  "max": 96,
+  "tr": "Martillo simple para reparar objetos.  Sube la durabilidad en 10. "
+ },
+ {
+  "i": 3,
+  "en": "Teleports user to hometown.",
+  "max": 40,
+  "tr": "Teletransporta al usuario a su hogar."
+ },
+ {
+  "i": 4,
+  "en": "Heals certain status ailments. (Slow/ Poison/ Fire/Frost/ Blind)",
+  "max": 96,
+  "tr": "Cura ciertos estados alterados. (Lentitud/ Veneno/ Fuego/Escarcha/ Ceguera)"
+ },
+ {
+  "i": 5,
+  "en": "Heals certain status ailments. (Immobile/Stun/Ensnare/Confusion/Silence)",
+  "max": 108,
+  "tr": "Cura ciertos estados alterados. (Inmóvil/Aturdido/Atrapado/Confusión/Silencio)"
+ },
+ {
+  "i": 6,
+  "en": "Heals all status ailments.",
+  "max": 39,
+  "tr": "Cura todos los estados alterados."
+ }
+]

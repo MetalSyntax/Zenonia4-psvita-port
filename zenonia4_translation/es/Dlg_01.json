@@ -1,0 +1,2582 @@
+[
+ {
+  "i": 433,
+  "en": "What, another applicant?!NRoyal Guard applications are near the war room. ",
+  "max": 111,
+  "tr": "¿Qué, otro aspirante?!NLas solicitudes para la Guardia Real son cerca de la sala de guerra. "
+ },
+ {
+  "i": 434,
+  "en": "Uhmm... huh?",
+  "max": 24,
+  "tr": "Eeeh... ¿eh?"
+ },
+ {
+  "i": 435,
+  "en": "To think... kids this young must learn to wield a sword...",
+  "max": 87,
+  "tr": "Pensar que niños tan jóvenes deban aprender a empuñar una espada..."
+ },
+ {
+  "i": 436,
+  "en": "I suppose living in a time when monsters regularly invade the castle...!NEveryone needs to learn to protect themselves. !NYou can apply to the north next to the war room.",
+  "max": 255,
+  "tr": "Supongo que viviendo en una época en que los monstruos invaden el castillo con frecuencia...!Ntodos necesitan aprender a protegerse. !NPuedes inscribirte al norte, junto a la sala de guerra."
+ },
+ {
+  "i": 437,
+  "en": "(It seems we're in the right era..)",
+  "max": 52,
+  "tr": "(Parece que estamos en la época correcta..)"
+ },
+ {
+  "i": 438,
+  "en": "Elementalist!  Please examine my little friend here.",
+  "max": 78,
+  "tr": "¡Elementalista! Por favor, examine a mi pequeña amiga."
+ },
+ {
+  "i": 439,
+  "en": "You must be a new member of the Royal Guard?",
+  "max": 66,
+  "tr": "¿Eres un nuevo miembro de la Guardia Real?"
+ },
+ {
+  "i": 440,
+  "en": "Ah.. yes.",
+  "max": 21,
+  "tr": "Ah.. sí."
+ },
+ {
+  "i": 441,
+  "en": "Yes, hard times require everyone's assistance.  !NThis fairy's condition is pretty bad, but I'll try my best.",
+  "max": 163,
+  "tr": "Sí, los tiempos difíciles requieren la ayuda de todos.  !NEl estado de esta hada es bastante grave, pero haré lo mejor que pueda."
+ },
+ {
+  "i": 442,
+  "en": "Anya!  You ok?",
+  "max": 26,
+  "tr": "¡Anya! ¿Estás bien?"
+ },
+ {
+  "i": 443,
+  "en": "My... Head.... Hurts...!NHey Regret, what happened?",
+  "max": 76,
+  "tr": "Mi... Cabeza.... Duele...!NOye Regret, ¿qué pasó?"
+ },
+ {
+  "i": 444,
+  "en": "Do you remember this face?!NYou didn't lose your memory again, did you?",
+  "max": 106,
+  "tr": "¿Recuerdas esta cara?!NNo habrás perdido la memoria otra vez, ¿verdad?"
+ },
+ {
+  "i": 445,
+  "en": "Losing memory, did you say?",
+  "max": 40,
+  "tr": "¿Perder la memoria, dijiste?"
+ },
+ {
+  "i": 446,
+  "en": "...We had a similar issue earlier...!NThat time, she lost her memory.",
+  "max": 103,
+  "tr": "...Tuvimos un problema parecido antes...!NEsa vez ella perdió la memoria."
+ },
+ {
+  "i": 447,
+  "en": "She did overexert herself, but... I don't think it was to the point of losing memory.!NShe should be fine.",
+  "max": 159,
+  "tr": "Se esforzó demasiado, pero... no creo que haya sido al punto de perder la memoria.!NDebería estar bien."
+ },
+ {
+  "i": 448,
+  "en": "That.... is a relief.!NThanks a million, Elementalist! ",
+  "max": 82,
+  "tr": "Qué... alivio.!N¡Mil gracias, Elementalista! "
+ },
+ {
+  "i": 449,
+  "en": "No need to thank me.. just doing my job. !NIf she continues to over exert herself like that, then, well... let's just say it's not good for her.",
+  "max": 216,
+  "tr": "No hay de qué.. solo hago mi trabajo. !NSi sigue esforzándose así, bueno... digamos que no es bueno para ella."
+ },
+ {
+  "i": 450,
+  "en": "Regret!  This is Deva Castle, isn't it?",
+  "max": 58,
+  "tr": "¡Regret! Este es Deva Castle, ¿verdad?"
+ },
+ {
+  "i": 451,
+  "en": "Yup, we seem to be in the right time period.!NWhere to begin?",
+  "max": 91,
+  "tr": "Sí, parece que estamos en la época correcta.!N¿Por dónde empezamos?"
+ },
+ {
+  "i": 452,
+  "en": "Commander!",
+  "max": 22,
+  "tr": "¡Comandante!"
+ },
+ {
+  "i": 453,
+  "en": "Look at this!",
+  "max": 25,
+  "tr": "¡Mire esto!"
+ },
+ {
+  "i": 454,
+  "en": "Silly guy, acting all tough... only to run away...?  Pffft.",
+  "max": 88,
+  "tr": "Qué tipo tan bobo, haciéndose el duro... ¿para salir huyendo...?  Pfff."
+ },
+ {
+  "i": 455,
+  "en": "Regret!  Over there!",
+  "max": 32,
+  "tr": "¡Regret! ¡Por allá!"
+ },
+ {
+  "i": 456,
+  "en": "We just want to have a good time with you, that's all...  don't be such a party pooper!",
+  "max": 130,
+  "tr": "Solo queremos pasarla bien contigo, nada más...  ¡no seas aguafiestas!"
+ },
+ {
+  "i": 457,
+  "en": "You men don't seem to be from our area.!NOur castle is undergoing some hard times right now, I request you quietly walk away.",
+  "max": 187,
+  "tr": "Ustedes no parecen ser de esta zona.!NNuestro castillo atraviesa tiempos difíciles ahora, les pido que se retiren en silencio."
+ },
+ {
+  "i": 458,
+  "en": "Oh ho... look fellas, the little lady wants to teach us a lesson!  How cute!",
+  "max": 114,
+  "tr": "Oh ho... miren muchachos, ¡la damita quiere darnos una lección!  ¡Qué tierna!"
+ },
+ {
+  "i": 459,
+  "en": "Heehee! The ones with attitude are just my type!",
+  "max": 72,
+  "tr": "¡Jeje! ¡Los que tienen carácter son mi tipo!"
+ },
+ {
+  "i": 460,
+  "en": "This will be my final request.!NPlease just walk away and there will be no trouble.",
+  "max": 124,
+  "tr": "Esta será mi última petición.!NSimplemente váyanse y no habrá problemas."
+ },
+ {
+  "i": 461,
+  "en": "Oh?  Are you threatening us?",
+  "max": 42,
+  "tr": "¿Oh?  ¿Nos estás amenazando?"
+ },
+ {
+  "i": 462,
+  "en": "This should be fun.!NReady to show us your legendary fighting skills? ",
+  "max": 105,
+  "tr": "Esto será divertido.!N¿Lista para mostrarnos tus legendarias habilidades de combate? "
+ },
+ {
+  "i": 463,
+  "en": "I think that's enough...",
+  "max": 36,
+  "tr": "Creo que ya basta..."
+ },
+ {
+  "i": 464,
+  "en": "Oh ho... a defender of honor and love!",
+  "max": 57,
+  "tr": "Oh ho... ¡un defensor del honor y del amor!"
+ },
+ {
+  "i": 465,
+  "en": "Keke.. We are the Undying Guild of Aria Castle!  Let's see if you're man enough to take on all of us...",
+  "max": 154,
+  "tr": "Keke.. ¡Somos el Undying Guild de Aria Castle!  A ver si eres hombre suficiente para enfrentarnos a todos..."
+ },
+ {
+  "i": 466,
+  "en": "Undying Guild!!!",
+  "max": 28,
+  "tr": "¡¡¡Undying Guild!!!"
+ },
+ {
+  "i": 467,
+  "en": "These guys seem dangerous...!NYou better let me handle it.",
+  "max": 87,
+  "tr": "Estos tipos parecen peligrosos...!NMejor déjame encargarme a mí."
+ },
+ {
+  "i": 468,
+  "en": "I don't know what you guys are about..!NBut I can't stand idly by while 3 ugly guys harass a girl.",
+  "max": 147,
+  "tr": "No sé de qué van ustedes..!NPero no puedo quedarme de brazos cruzados mientras 3 tipos feos acosan a una chica."
+ },
+ {
+  "i": 469,
+  "en": "HAHAHA!  If it's bloodshed you want, you got it buddy!",
+  "max": 81,
+  "tr": "¡JAJAJA!  Si es sangre lo que quieres, ¡la tendrás, amigo!"
+ },
+ {
+  "i": 470,
+  "en": "Over here!",
+  "max": 22,
+  "tr": "¡Por aquí!"
+ },
+ {
+  "i": 471,
+  "en": "!C!cFFFF00PAPAPOW! !cFFFFFF",
+  "max": 40,
+  "tr": "!C!cFFFF00¡¡PAPAPOW!! !cFFFFFF"
+ },
+ {
+  "i": 472,
+  "en": "Now you've done it... ",
+  "max": 34,
+  "tr": "Ahora sí la hiciste... "
+ },
+ {
+  "i": 473,
+  "en": "You little idiot... You don't know who I am, do you? ",
+  "max": 79,
+  "tr": "Pequeño idiota... No sabes quién soy, ¿verdad? "
+ },
+ {
+  "i": 474,
+  "en": "If you don't want more pain, I suggest you walk away like the lady suggested.",
+  "max": 115,
+  "tr": "Si no quieres más dolor, te sugiero que te vayas como dijo la dama."
+ },
+ {
+  "i": 475,
+  "en": "Helpless fool! The Undying Guild will show you the real meaning of pain!",
+  "max": 108,
+  "tr": "¡Necio indefenso! ¡El Undying Guild te mostrará el verdadero significado del dolor!"
+ },
+ {
+  "i": 476,
+  "en": "Bros!!",
+  "max": 18,
+  "tr": "¡¡Hermanos!!"
+ },
+ {
+  "i": 477,
+  "en": "Great... things just got worse.",
+  "max": 46,
+  "tr": "Genial... las cosas acaban de empeorar."
+ },
+ {
+  "i": 478,
+  "en": "I've had enough of this.!NAs Commander of 3rd precinct of the Royal Guard!!NI place all of you under arrest!",
+  "max": 162,
+  "tr": "Ya tuve suficiente.!NComo Comandante de la 3.ª comisaría de la Guardia Real,!N¡los pongo a todos bajo arresto!"
+ },
+ {
+  "i": 479,
+  "en": "Heuk... Royal Guard?!",
+  "max": 33,
+  "tr": "Heuk... ¡¿Guardia Real?!"
+ },
+ {
+  "i": 480,
+  "en": "Oh my... We had no idea we were in the presence of such a high ranking officer...!NPlease forgive us.",
+  "max": 151,
+  "tr": "Ay, vaya... No sabíamos que estábamos ante una oficial de tan alto rango...!NPor favor, perdónenos."
+ },
+ {
+  "i": 481,
+  "en": "What are you guys just standing there for!!NApologize to her now!",
+  "max": 97,
+  "tr": "¡¿Qué hacen ahí parados?!N¡Discúlpense con ella ahora!"
+ },
+ {
+  "i": 482,
+  "en": "Please forgive us~",
+  "max": 30,
+  "tr": "Por favor, perdónenos~"
+ },
+ {
+  "i": 483,
+  "en": "In times of crisis, we have to stick together more than ever.!NTake care of your business without causing any more trouble, and I'll pretend this never happened.",
+  "max": 241,
+  "tr": "En tiempos de crisis, debemos unirnos más que nunca.!NOcúpense de sus asuntos sin causar más problemas, y fingiré que esto nunca pasó."
+ },
+ {
+  "i": 484,
+  "en": "We want to fight monsters too!!NThat's why we're here, to obtain weapons.!NThank you Commander!!N",
+  "max": 145,
+  "tr": "¡Nosotros también queremos combatir monstruos!!NPor eso estamos aquí, para conseguir armas.!N¡Gracias, Comandante!!N"
+ },
+ {
+  "i": 485,
+  "en": "Brothers, what are you waiting for?!!NMove out!",
+  "max": 70,
+  "tr": "Hermanos, ¡¿qué esperan?!N¡¡En marcha!"
+ },
+ {
+  "i": 486,
+  "en": "...She must be quite high in the chain of command..",
+  "max": 76,
+  "tr": "...Debe de tener un rango bastante alto.."
+ },
+ {
+  "i": 487,
+  "en": "(A Commander of the Royal Guard..)!N(At such a young age too.)",
+  "max": 93,
+  "tr": "(Una Comandante de la Guardia Real..)!N(Y tan joven.)"
+ },
+ {
+  "i": 488,
+  "en": "Hey... wait.",
+  "max": 24,
+  "tr": "Oye... espera."
+ },
+ {
+  "i": 489,
+  "en": "Are you a recruit of the Royal Guard?!NThat was... some impressive footwork.",
+  "max": 114,
+  "tr": "¿Eres un recluta de la Guardia Real?!NEse juego de pies fue... impresionante."
+ },
+ {
+  "i": 490,
+  "en": "I see... you're not.!NIn that case... will you join us?  ",
+  "max": 85,
+  "tr": "Ya veo... no lo eres.!NEn ese caso... ¿te unirás a nosotros?  "
+ },
+ {
+  "i": 491,
+  "en": "Ah... you see...",
+  "max": 28,
+  "tr": "Ah... verás..."
+ },
+ {
+  "i": 492,
+  "en": "I'm sure you've noticed by now, but we're in the middle of a war with the Dark Army,!Nand... well, we need all the help we can get.!NA skilled fighter like yourself would be a great asset to our forces.",
+  "max": 303,
+  "tr": "Seguro ya lo notaste, pero estamos en plena guerra con el Ejército Oscuro,!Ny... bueno, necesitamos toda la ayuda posible.!NUn luchador hábil como tú sería un gran activo para nuestras fuerzas."
+ },
+ {
+  "i": 493,
+  "en": "Hmmm...",
+  "max": 19,
+  "tr": "Mmmm..."
+ },
+ {
+  "i": 494,
+  "en": "Of course, I don't expect an answer right away.  !NI have to meet with the other Commanders and must head back.!NIf you decide to join us, please come find me in the war room. ",
+  "max": 264,
+  "tr": "Por supuesto, no espero una respuesta de inmediato.  !NTengo que reunirme con los otros Comandantes y debo volver.!NSi decides unirte, búscame en la sala de guerra. "
+ },
+ {
+  "i": 495,
+  "en": "What are you thinking about?!NWe have to find Shaturu!",
+  "max": 81,
+  "tr": "¿En qué piensas?!N¡Tenemos que encontrar a Shaturu!"
+ },
+ {
+  "i": 496,
+  "en": "If we join the Royal Guard... maybe we can find the next step in locating Shaturu.",
+  "max": 123,
+  "tr": "Si nos unimos a la Guardia Real... quizás encontremos el siguiente paso para localizar a Shaturu."
+ },
+ {
+  "i": 497,
+  "en": "Oh please, that's the worst excuse ever!!NYou just want to be with that girl, don't you?!",
+  "max": 133,
+  "tr": "¡Por favor, esa es la peor excusa de la historia!!N¡Lo que quieres es estar con esa chica, ¿verdad?!"
+ },
+ {
+  "i": 498,
+  "en": "...Of course not!",
+  "max": 29,
+  "tr": "...¡Claro que no!"
+ },
+ {
+  "i": 499,
+  "en": "I was right!!NYour face is red!",
+  "max": 46,
+  "tr": "¡Tenía razón!!N¡Tu cara está roja!"
+ },
+ {
+  "i": 500,
+  "en": "...No way!!NDon't be ridiculous.",
+  "max": 48,
+  "tr": "...¡Ni hablar!!NNo seas ridícula."
+ },
+ {
+  "i": 501,
+  "en": "Whatever..  If you're gonna join, join by yourself!!NI'm gonna go hang out with my Elementalist friend.!N",
+  "max": 157,
+  "tr": "Como sea..  Si vas a unirte, ¡únete tú solo!!NYo me voy a pasar el rato con mi amiga la Elementalista.!N"
+ },
+ {
+  "i": 502,
+  "en": "Since we currently have no leads, let's each find whatever information we can and meet back here.",
+  "max": 145,
+  "tr": "Como por ahora no tenemos pistas, busquemos cada uno la información que podamos y reunámonos aquí."
+ },
+ {
+  "i": 503,
+  "en": "Pish!",
+  "max": 17,
+  "tr": "¡Pish!"
+ },
+ {
+  "i": 504,
+  "en": "You came!",
+  "max": 21,
+  "tr": "¡Viniste!"
+ },
+ {
+  "i": 505,
+  "en": "(Ch....Chael?)",
+  "max": 26,
+  "tr": "(¿C....Chael?)"
+ },
+ {
+  "i": 506,
+  "en": "Who's this handsome fellow?",
+  "max": 40,
+  "tr": "¿Quién es este apuesto joven?"
+ },
+ {
+  "i": 507,
+  "en": "He helped me in the castle square...!NI asked him to join us.  ",
+  "max": 94,
+  "tr": "Me ayudó en la plaza del castillo...!NLe pedí que se uniera a nosotros.  "
+ },
+ {
+  "i": 508,
+  "en": "Hey now, Elisa!!NI understand the Royal Guard is low on numbers, but... I think recruiting kids is illegal.",
+  "max": 160,
+  "tr": "¡Oye, Elisa!!NEntiendo que la Guardia Real tiene pocos efectivos, pero... creo que reclutar niños es ilegal."
+ },
+ {
+  "i": 509,
+  "en": "Yes, I understand.!NBut I've seen him incapacitate 4 thugs in the blink of an eye.  !NI have no doubt he can help us.",
+  "max": 175,
+  "tr": "Sí, lo entiendo.!NPero lo vi dejar fuera de combate a 4 matones en un abrir y cerrar de ojos.  !NNo dudo que pueda ayudarnos."
+ },
+ {
+  "i": 510,
+  "en": "Recruit, what's your name?",
+  "max": 39,
+  "tr": "Recluta, ¿cómo te llamas?"
+ },
+ {
+  "i": 511,
+  "en": "Ah, my name... it's... ummm",
+  "max": 40,
+  "tr": "Ah, mi nombre... es... eeeh"
+ },
+ {
+  "i": 512,
+  "en": "Uhh.. Adas.",
+  "max": 23,
+  "tr": "Ehh.. Adas."
+ },
+ {
+  "i": 513,
+  "en": "Why that's... the name of that famous shoe company!!NWhat a funny name~",
+  "max": 106,
+  "tr": "Pero si ese es... ¡el nombre de esa famosa marca de zapatos!!N¡Qué nombre tan gracioso~!"
+ },
+ {
+  "i": 514,
+  "en": "If a fighter of that caliber lived in our castle, I'm sure to have heard of him...!NESPECIALLY one with such a dumb name.  !NWho are you and why are you here?",
+  "max": 237,
+  "tr": "Si un luchador de ese calibre viviera en nuestro castillo, seguro habría oído de él...!NSOBRE TODO uno con un nombre tan tonto.  !N¿Quién eres y qué haces aquí?"
+ },
+ {
+  "i": 515,
+  "en": "Give it a rest Chael...!NHe could have... you know, hidden his name to avoid being teased.",
+  "max": 135,
+  "tr": "Basta ya, Chael...!NPudo haber... ya sabes, ocultado su nombre para evitar burlas."
+ },
+ {
+  "i": 516,
+  "en": "Yeah.. that's enough Chael.!NAnyone quick enough to defeat  4 thugs in an instant is sure to be of help.",
+  "max": 156,
+  "tr": "Sí.. ya basta, Chael.!NQuien sea lo bastante rápido para derrotar a 4 matones en un instante seguro será de ayuda."
+ },
+ {
+  "i": 517,
+  "en": "I agree~",
+  "max": 20,
+  "tr": "Estoy de acuerdo~"
+ },
+ {
+  "i": 518,
+  "en": "Hmm... fine.  !NBut only if he passes my test!!NOnly then, will I accept him as one of us.",
+  "max": 135,
+  "tr": "Hmm... está bien.  !N¡Pero solo si pasa mi prueba!!NSolo entonces lo aceptaré como uno de los nuestros."
+ },
+ {
+  "i": 519,
+  "en": "A test?",
+  "max": 19,
+  "tr": "¿Una prueba?"
+ },
+ {
+  "i": 520,
+  "en": "North of Hades Snow Fields is The Ice Shelf.!NInspect the area and return, and I'll accept you as a Royal Guard soldier.  ",
+  "max": 183,
+  "tr": "Al norte de Hades Snow Fields está The Ice Shelf.!NInspecciona la zona y regresa, y te aceptaré como soldado de la Guardia Real.  "
+ },
+ {
+  "i": 521,
+  "en": "Chael, that's too dangerous!!NThe area is crawling with Dark troops, many of our own guards have been slain!",
+  "max": 162,
+  "tr": "¡Chael, eso es demasiado peligroso!!N¡La zona está plagada de tropas Oscuras, muchos de nuestros guardias han caído!"
+ },
+ {
+  "i": 522,
+  "en": "Yeah, that area is far too dangerous.!NOne of the soldiers told me he saw a Dark Commander in the area.",
+  "max": 154,
+  "tr": "Sí, esa zona es demasiado peligrosa.!NUno de los soldados me dijo que vio a un Comandante Oscuro por allí."
+ },
+ {
+  "i": 523,
+  "en": "I'll do it!",
+  "max": 23,
+  "tr": "¡Lo haré!"
+ },
+ {
+  "i": 524,
+  "en": "Chael!  Why are you being like this?!NThis is too much!",
+  "max": 82,
+  "tr": "¡Chael! ¿Por qué te pones así?!N¡Esto es demasiado!"
+ },
+ {
+  "i": 525,
+  "en": "I get a bad vibe from that guy...",
+  "max": 49,
+  "tr": "Ese tipo me da mala espina..."
+ },
+ {
+  "i": 526,
+  "en": "(Why do I have this... this disturbing feeling?)",
+  "max": 72,
+  "tr": "(¿Por qué tengo esta... esta sensación inquietante?)"
+ },
+ {
+  "i": 527,
+  "en": "(It was a good idea to hide my identity...)!N(You've grown into a fine man Chael...  all by yourself too.)",
+  "max": 159,
+  "tr": "(Fue buena idea ocultar mi identidad...)!N(Te has convertido en todo un hombre, Chael...  y tú solito además.)"
+ },
+ {
+  "i": 528,
+  "en": "Anya!",
+  "max": 17,
+  "tr": "¡Anya!"
+ },
+ {
+  "i": 529,
+  "en": "What took you so long!!NFind any information?",
+  "max": 67,
+  "tr": "¡¿Por qué tardaste tanto?!N¿Encontraste información?"
+ },
+ {
+  "i": 530,
+  "en": "I found the location of a Dark Force Commander.",
+  "max": 70,
+  "tr": "Encontré la ubicación de un Comandante de las Fuerzas Oscuras."
+ },
+ {
+  "i": 531,
+  "en": "Dark Force Commander?!!NAre you talking about Shaturu?",
+  "max": 81,
+  "tr": "¡¿Comandante de las Fuerzas Oscuras?!N¿Hablas de Shaturu?"
+ },
+ {
+  "i": 532,
+  "en": "I'm not sure... but won't hurt to go see!!NHow about you?  Find anything?  ",
+  "max": 112,
+  "tr": "No estoy seguro... ¡pero no pierde nada ir a ver!!N¿Y tú? ¿Encontraste algo?  "
+ },
+ {
+  "i": 533,
+  "en": "Hmm?!NMe? well... not really.",
+  "max": 43,
+  "tr": "¿Hmm?!N¿Yo? Bueno... no mucho."
+ },
+ {
+  "i": 534,
+  "en": "You..... are jealous of Elisa, aren't you!",
+  "max": 63,
+  "tr": "Tú..... estás celosa de Elisa, ¿verdad?"
+ },
+ {
+  "i": 535,
+  "en": "Elisa?!NOh that Commander girl... her name is Elisa?!NAnyway, that girl has a weird personality.!NI'd stay away from her if I were you.",
+  "max": 202,
+  "tr": "¿Elisa?!NAh, esa chica Comandante... ¿se llama Elisa?!NComo sea, esa chica tiene una personalidad rara.!NYo me mantendría alejada de ella si fuera tú."
+ },
+ {
+  "i": 536,
+  "en": "Haha... I knew it!",
+  "max": 30,
+  "tr": "¡Jaja... lo sabía!"
+ },
+ {
+  "i": 537,
+  "en": "NUH UH!!NStop it with this jealousy talk, and let's go to the location already!",
+  "max": 118,
+  "tr": "¡QUÉ VA!!NDeja de hablar de celos, ¡y vayamos ya a ese lugar!"
+ },
+ {
+  "i": 538,
+  "en": "Okay...",
+  "max": 19,
+  "tr": "Está bien..."
+ },
+ {
+  "i": 539,
+  "en": "The area Chael mentioned...!Nshould be around here... ",
+  "max": 81,
+  "tr": "La zona que mencionó Chael...!Ndebe de estar por aquí... "
+ },
+ {
+  "i": 540,
+  "en": "Regret!  Over there!",
+  "max": 32,
+  "tr": "¡Regret! ¡Por allá!"
+ },
+ {
+  "i": 541,
+  "en": "Sneaky Dark force bastards... setting up camp right next to us!",
+  "max": 94,
+  "tr": "Sigilosos bastardos de las fuerzas Oscuras... ¡armando campamento justo al lado nuestro!"
+ },
+ {
+  "i": 542,
+  "en": "Regret!  I get the feeling Shaturu isn't here.!NLet's head back before they find us!",
+  "max": 126,
+  "tr": "¡Regret! Tengo la impresión de que Shaturu no está aquí.!N¡Volvamos antes de que nos encuentren!"
+ },
+ {
+  "i": 543,
+  "en": "Head back.. after all that walking??!NMost of the Dark soldiers seem to be out on patrol, I'm sure we can find some valuable info if we look around.",
+  "max": 222,
+  "tr": "¿Volver.. después de tanto caminar??!NLa mayoría de los soldados Oscuros parecen estar de patrulla, seguro encontramos información valiosa si miramos alrededor."
+ },
+ {
+  "i": 544,
+  "en": "Gah.. I suppose...",
+  "max": 30,
+  "tr": "Gah.. supongo..."
+ },
+ {
+  "i": 545,
+  "en": "Let's hurry before they return!",
+  "max": 46,
+  "tr": "¡Apurémonos antes de que regresen!"
+ },
+ {
+  "i": 546,
+  "en": "Ack, my finger must have slipped..!NTHIS time I won't go so easy!",
+  "max": 97,
+  "tr": "Ack, se me debió de resbalar el dedo..!N¡ESTA vez no seré tan blando!"
+ },
+ {
+  "i": 547,
+  "en": "There!  That takes care of the patrol, let's have a look closer inside.",
+  "max": 106,
+  "tr": "¡Listo! Eso se encarga de la patrulla, echemos un vistazo más adentro."
+ },
+ {
+  "i": 548,
+  "en": "You got it!",
+  "max": 23,
+  "tr": "¡Entendido!"
+ },
+ {
+  "i": 549,
+  "en": "What's the status on the Mark?!",
+  "max": 46,
+  "tr": "¡¿Cuál es el estado de la Marca?!"
+ },
+ {
+  "i": 550,
+  "en": "What are you?",
+  "max": 25,
+  "tr": "¿Qué eres?"
+ },
+ {
+  "i": 551,
+  "en": "Guards!  GUUAAARRRDS!!!!NDangit, where is everyone???",
+  "max": 79,
+  "tr": "¡Guardias! ¡¡GUUAAARRRDIAS!!!!N¡Maldición, ¿dónde está todo el mundo???"
+ },
+ {
+  "i": 552,
+  "en": "There's no use!  I took care of them already.",
+  "max": 67,
+  "tr": "¡Es inútil! Ya me encargué de ellos."
+ },
+ {
+  "i": 553,
+  "en": "USELESS!!!!NCan't even stop a little boy..!NNo matter... I, Dark Commander Elruba will take care of you!",
+  "max": 156,
+  "tr": "¡¡¡¡INÚTILES!!!!N¡Ni siquiera pueden detener a un niño..!NNo importa... ¡yo, el Comandante Oscuro Elruba, me encargaré de ti!"
+ },
+ {
+  "i": 554,
+  "en": "You're welcome to try...",
+  "max": 36,
+  "tr": "Eres bienvenido a intentarlo..."
+ },
+ {
+  "i": 555,
+  "en": "Oh please, that's the worst excuse ever!!NYou just want to be with that girl, don't you!",
+  "max": 132,
+  "tr": "¡Por favor, esa es la peor excusa de la historia!!N¡Lo que quieres es estar con esa chica, ¿verdad?!"
+ },
+ {
+  "i": 556,
+  "en": "That guy had a nasty right hook.",
+  "max": 48,
+  "tr": "Ese tipo tenía un gancho de derecha terrible."
+ },
+ {
+  "i": 557,
+  "en": "Didn't he mention some kind of mark?!NHe yelled about the status, or something.",
+  "max": 118,
+  "tr": "¿No mencionó algún tipo de marca?!NGritó algo sobre el estado, o algo así."
+ },
+ {
+  "i": 558,
+  "en": "Yeah he did... didn't he?",
+  "max": 37,
+  "tr": "Sí, lo hizo... ¿no?"
+ },
+ {
+  "i": 559,
+  "en": "What kinda Mark do you think he was talking about?",
+  "max": 75,
+  "tr": "¿Qué tipo de Marca crees que mencionaba?"
+ },
+ {
+  "i": 560,
+  "en": "You don't think... do you?",
+  "max": 39,
+  "tr": "No pensarás... ¿o sí?"
+ },
+ {
+  "i": 561,
+  "en": "Mark of Ladon!",
+  "max": 26,
+  "tr": "¡Marca de Ladon!"
+ },
+ {
+  "i": 562,
+  "en": "But... we destroyed that...in the past!",
+  "max": 58,
+  "tr": "Pero... ¡la destruimos... en el pasado!"
+ },
+ {
+  "i": 563,
+  "en": "Then what are these guys looking for?!NMaybe... that other source of power the scroll mentioned..?",
+  "max": 147,
+  "tr": "¿Entonces qué buscan estos tipos?!NQuizás... ¿esa otra fuente de poder que mencionó el pergamino..?"
+ },
+ {
+  "i": 564,
+  "en": "Hrm, no idea.!NAnyway, let's head back to the Deva Castle War room and report.",
+  "max": 117,
+  "tr": "Hmm, ni idea.!NComo sea, volvamos a la sala de guerra de Deva Castle e informemos."
+ },
+ {
+  "i": 565,
+  "en": "I'm gonna look for clues about the Mark they're looking for,!NI'm sure my Elementalist friend knows something.!NYou go ahead and head to the War room.!N",
+  "max": 228,
+  "tr": "Voy a buscar pistas sobre la Marca que buscan,!Nseguro que mi amiga la Elementalista sabe algo.!NTú ve a la sala de guerra.!N"
+ },
+ {
+  "i": 566,
+  "en": "Sir Adas should be back by now...!NDo you think something happened?",
+  "max": 100,
+  "tr": "Sir Adas ya debería haber vuelto...!N¿Crees que le pasó algo?"
+ },
+ {
+  "i": 567,
+  "en": "He probably got scared and ran away... forget about him.",
+  "max": 84,
+  "tr": "Seguro se asustó y salió huyendo... olvídate de él."
+ },
+ {
+  "i": 568,
+  "en": "I'm back.",
+  "max": 21,
+  "tr": "Ya volví."
+ },
+ {
+  "i": 569,
+  "en": "Ohhh you're safe!",
+  "max": 29,
+  "tr": "¡Ohhh, estás a salvo!"
+ },
+ {
+  "i": 570,
+  "en": "So the test is over?",
+  "max": 32,
+  "tr": "¿Entonces terminó la prueba?"
+ },
+ {
+  "i": 571,
+  "en": "No...!NThe test was to inspect the area.!NYou DID inspect the area... correct?",
+  "max": 117,
+  "tr": "No...!NLa prueba era inspeccionar la zona.!NINSPECCIONASTE la zona... ¿correcto?"
+ },
+ {
+  "i": 572,
+  "en": "Yes...!NThe Dark Forces set up an outpost camp in the area.",
+  "max": 88,
+  "tr": "Sí...!NLas Fuerzas Oscuras montaron un campamento de avanzada en la zona."
+ },
+ {
+  "i": 573,
+  "en": "Outpost camp?!NThey're creeping up on us!",
+  "max": 61,
+  "tr": "¿Campamento de avanzada?!N¡Se nos acercan sigilosos!"
+ },
+ {
+  "i": 574,
+  "en": "This is bad, They're taking advantage of General Lu's absence..!NAre they preparing for an invasion?",
+  "max": 150,
+  "tr": "Esto es malo, se están aprovechando de la ausencia del General Lu..!N¿Se preparan para una invasión?"
+ },
+ {
+  "i": 575,
+  "en": "I don't think so.!NThey were looking for a Mark.",
+  "max": 72,
+  "tr": "No lo creo.!NBuscaban una Marca."
+ },
+ {
+  "i": 576,
+  "en": "A Mark?  Can you explain further?",
+  "max": 49,
+  "tr": "¿Una Marca?  ¿Puedes explicar más?"
+ },
+ {
+  "i": 577,
+  "en": "I'm sorry, that's all I know.",
+  "max": 43,
+  "tr": "Lo siento, eso es todo lo que sé."
+ },
+ {
+  "i": 578,
+  "en": "Commander Chael!!NPlease confirm Sir Adas' entry into our ranks!",
+  "max": 96,
+  "tr": "¡¡Comandante Chael!!N¡Por favor, confirme el ingreso de Sir Adas a nuestras filas!"
+ },
+ {
+  "i": 579,
+  "en": "I suppose I have no choice...!NI will allow it.!NMy name is Chael...!NCommander of the Royal Guard 1st Precinct.",
+  "max": 168,
+  "tr": "Supongo que no tengo opción...!NLo permitiré.!NMi nombre es Chael...!NComandante de la 1.ª Comisaría de la Guardia Real."
+ },
+ {
+  "i": 580,
+  "en": "I'm Haz..!NRuira here and I command the 3rd precinct. !NAnyhow welcome aboard!  I look forward to fighting alongside you.",
+  "max": 181,
+  "tr": "Soy Haz..!NRuira, comando la 3.ª comisaría. !NEn fin, ¡bienvenido a bordo!  Espero luchar a tu lado."
+ },
+ {
+  "i": 581,
+  "en": "Nice to meet you~",
+  "max": 29,
+  "tr": "Un gusto conocerlos~"
+ },
+ {
+  "i": 582,
+  "en": "Thank you everyone for the warm welcome.!NI was wondering, where can I meet Lu?",
+  "max": 118,
+  "tr": "Gracias a todos por la cálida bienvenida.!NMe preguntaba, ¿dónde puedo encontrarme con Lu?"
+ },
+ {
+  "i": 583,
+  "en": "That's no way to address our General!",
+  "max": 55,
+  "tr": "¡Esa no es forma de dirigirse a nuestro General!"
+ },
+ {
+  "i": 584,
+  "en": "(Ah...right...)",
+  "max": 27,
+  "tr": "(Ah... cierto...)"
+ },
+ {
+  "i": 585,
+  "en": "General Lu along with the 2nd Holy Knights lead the Royal Guard...!NShow some respect!",
+  "max": 129,
+  "tr": "El General Lu, junto con los 2.os Caballeros Sagrados, dirige la Guardia Real...!N¡Muestra algo de respeto!"
+ },
+ {
+  "i": 586,
+  "en": "Generals Lu and Ecne are currently on an expedition,!Nassisting Aria Castle break free from the Dark Force subjugation. !NI hear the area is under heavy attack... !Nand unfortunately have no idea when they will return.  ",
+  "max": 330,
+  "tr": "Los Generales Lu y Ecne están actualmente en una expedición,!Nayudando a Aria Castle a liberarse del sometimiento de las Fuerzas Oscuras. !NSe dice que la zona está bajo fuerte ataque... !Ny lamentablemente no sabemos cuándo regresarán.  "
+ },
+ {
+  "i": 587,
+  "en": "(We don't have much more time...)",
+  "max": 49,
+  "tr": "(No nos queda mucho tiempo...)"
+ },
+ {
+  "i": 588,
+  "en": "Commander Chael!  We are under assault!",
+  "max": 58,
+  "tr": "¡Comandante Chael!  ¡Estamos bajo ataque!"
+ },
+ {
+  "i": 589,
+  "en": "What?!  Where!",
+  "max": 26,
+  "tr": "¡¿Qué?!  ¡¿Dónde?!"
+ },
+ {
+  "i": 590,
+  "en": "The Snowy Outpost is under Dark aggression.!NCaptain Sven is holding the line, but I don't know how much longer he'll last, he is requesting for quick support!",
+  "max": 238,
+  "tr": "El Snowy Outpost está bajo agresión Oscura.!NEl Capitán Sven mantiene la línea, pero no sé cuánto más resistirá, ¡solicita apoyo urgente!"
+ },
+ {
+  "i": 591,
+  "en": "How big is the attack?!NNumber of soldiers?",
+  "max": 64,
+  "tr": "¿Qué tan grande es el ataque?!N¿Cuántos soldados?"
+ },
+ {
+  "i": 592,
+  "en": "A sizable force sir... also, there appears to be an elite Dark Captain among them!",
+  "max": 123,
+  "tr": "Una fuerza considerable, señor... además, parece que hay un Capitán Oscuro de élite entre ellos."
+ },
+ {
+  "i": 593,
+  "en": "(...Shaturu..)",
+  "max": 26,
+  "tr": "(...Shaturu..)"
+ },
+ {
+  "i": 594,
+  "en": "Those... undead cretins!!NBut why the Snowy Outpost and not Deva Castle? ",
+  "max": 109,
+  "tr": "¡Esos... malditos no muertos!!N¿Pero por qué el Snowy Outpost y no Deva Castle? "
+ },
+ {
+  "i": 595,
+  "en": "Sir!  Our brothers are in danger, Please dispatch our troops!",
+  "max": 91,
+  "tr": "¡Señor!  Nuestros hermanos están en peligro, ¡por favor despache a nuestras tropas!"
+ },
+ {
+  "i": 596,
+  "en": "I will go!",
+  "max": 22,
+  "tr": "¡Yo iré!"
+ },
+ {
+  "i": 597,
+  "en": "Did you not hear?  A Dark Captain is with them!!NA newbie like you has no chance...!NI will go myself!",
+  "max": 153,
+  "tr": "¿No oíste?  ¡Hay un Capitán Oscuro con ellos!!NUn novato como tú no tiene oportunidad...!N¡Iré yo mismo!"
+ },
+ {
+  "i": 598,
+  "en": "Commander Chael, you can't!",
+  "max": 40,
+  "tr": "¡Comandante Chael, no puede!"
+ },
+ {
+  "i": 599,
+  "en": "With General Lu not present, only you have the ability to defend Deva Castle.!NThis may even be a diversion!!NCommander Chael, please reconsider.",
+  "max": 217,
+  "tr": "Sin el General Lu presente, solo usted puede defender Deva Castle.!N¡Esto incluso podría ser una distracción!!NComandante Chael, por favor reconsidere."
+ },
+ {
+  "i": 600,
+  "en": "I suppose... you're right.!NBut sending a newb recruit by himself, is also kinda...",
+  "max": 124,
+  "tr": "Supongo... que tienes razón.!NPero enviar a un recluta novato solo también es algo..."
+ },
+ {
+  "i": 601,
+  "en": "Then I'll go with him.",
+  "max": 34,
+  "tr": "Entonces iré con él."
+ },
+ {
+  "i": 602,
+  "en": "B...but you're a Commander!!NEven with the two of you... you'll need more help.",
+  "max": 118,
+  "tr": "P-pero ¡usted es Comandante!!NIncluso con ustedes dos... necesitarán más ayuda."
+ },
+ {
+  "i": 603,
+  "en": "Then I will go as well.",
+  "max": 35,
+  "tr": "Entonces yo también iré."
+ },
+ {
+  "i": 604,
+  "en": "Commander Chael!  We are under assault!",
+  "max": 58,
+  "tr": "¡Comandante Chael!  ¡Estamos bajo ataque!"
+ },
+ {
+  "i": 605,
+  "en": "So be it...!NDon't worry about Deva Castle, I will defend it with my life.!NThe situation is dire and our troops are in danger...!NRoyal Guard, roll out!",
+  "max": 229,
+  "tr": "Que así sea...!NNo se preocupen por Deva Castle, la defenderé con mi vida.!NLa situación es grave y nuestras tropas están en peligro...!N¡Guardia Real, en marcha!"
+ },
+ {
+  "i": 606,
+  "en": "(Everyone... I pray for your safety.)",
+  "max": 55,
+  "tr": "(Todos... rezo por su seguridad.)"
+ },
+ {
+  "i": 607,
+  "en": "Ready your preparations everyone...!NBe quick, and... Meet at the Western gate!!!NLet's go Ruira!",
+  "max": 145,
+  "tr": "Prepárense todos...!NRápido y... ¡¡¡Nos vemos en la puerta Oeste!!!NVamos, Ruira."
+ },
+ {
+  "i": 608,
+  "en": "I have a couple things to ready myself.!NSee you soon at the Western gate, Sir Adas. ",
+  "max": 127,
+  "tr": "Tengo un par de cosas que preparar.!NNos vemos pronto en la puerta Oeste, Sir Adas. "
+ },
+ {
+  "i": 609,
+  "en": "Where have you been all this time?!?!NDid you get any information??",
+  "max": 100,
+  "tr": "¡¿Dónde has estado todo este tiempo?!?!N¡¿Conseguiste información??"
+ },
+ {
+  "i": 610,
+  "en": "The Snowy Outpost was attacked by a large Dark force army..!NThere's something there, I'm sure of it!",
+  "max": 151,
+  "tr": "El Snowy Outpost fue atacado por un gran ejército de las fuerzas Oscuras..!N¡Allí hay algo, estoy seguro!"
+ },
+ {
+  "i": 611,
+  "en": "I too heard something from my friend the Elementalist.. a while ago, people were building a temple inside the Crystal Cave under the Snow Fields. !NHowever, something happened during the building of the foundation and construction completely stopped.",
+  "max": 375,
+  "tr": "Yo también oí algo de mi amiga la Elementalista.. hace un tiempo, la gente construía un templo dentro de la Crystal Cave, bajo los Snow Fields. !NSin embargo, algo pasó durante la construcción de los cimientos y la obra se detuvo por completo."
+ },
+ {
+  "i": 612,
+  "en": "Something MUST be there...well, there's only one way to find out!",
+  "max": 97,
+  "tr": "Algo DEBE de haber allí... bueno, ¡solo hay una forma de averiguarlo!"
+ },
+ {
+  "i": 613,
+  "en": "Sir Adas!",
+  "max": 21,
+  "tr": "¡Sir Adas!"
+ },
+ {
+  "i": 614,
+  "en": "A large group will attract attention, so Commanders Haz and Ruira headed out first.",
+  "max": 124,
+  "tr": "Un grupo grande llamaría la atención, así que los Comandantes Haz y Ruira salieron primero."
+ },
+ {
+  "i": 615,
+  "en": "Ah... I see.",
+  "max": 24,
+  "tr": "Ah... ya veo."
+ },
+ {
+  "i": 616,
+  "en": "I'm about to head out myself.!NYou should follow, but not too closely. !NAnd... if you get there first, please seek Captain Sven.",
+  "max": 193,
+  "tr": "Estoy por salir yo también.!NDeberías seguirnos, pero no muy de cerca. !NY... si llegas primero, busca al Capitán Sven."
+ },
+ {
+  "i": 617,
+  "en": "Is everyone alright?",
+  "max": 32,
+  "tr": "¿Están todos bien?"
+ },
+ {
+  "i": 618,
+  "en": "Yes... thanks to your swift help.!NWithout your assistance, we were surely on our way to becoming Monster food.",
+  "max": 166,
+  "tr": "Sí... gracias a tu rápida ayuda.!NSin tu auxilio, seguramente estábamos en camino de convertirnos en comida de Monstruos."
+ },
+ {
+  "i": 619,
+  "en": "The immediate threat may have been suppressed, but we should continue to stay on our toes.",
+  "max": 135,
+  "tr": "La amenaza inmediata puede haber sido sofocada, pero debemos seguir alerta."
+ },
+ {
+  "i": 620,
+  "en": "Where's Commander Haz?!NI thought he traveled with Commander Ruira? ",
+  "max": 102,
+  "tr": "¿Dónde está el Comandante Haz?!N¿No viajaba con la Comandante Ruira? "
+ },
+ {
+  "i": 621,
+  "en": "Oh~ Don't worry~!NHaz said he was gonna look around some more.",
+  "max": 93,
+  "tr": "Oh~ ¡Tranquilo~!NHaz dijo que iba a echar otro vistazo por ahí."
+ },
+ {
+  "i": 622,
+  "en": "I found it! !NI found what they're looking for!",
+  "max": 70,
+  "tr": "¡Lo encontré! !N¡Encontré lo que buscan!"
+ },
+ {
+  "i": 623,
+  "en": "Geez someone's excited.!NWhy don't you calm down, take a deep breath... and tell us what you found.",
+  "max": 148,
+  "tr": "Caramba, qué emoción.!N¿Por qué no te calmas, respiras hondo... y nos cuentas qué encontraste?"
+ },
+ {
+  "i": 624,
+  "en": "Those Dark punks...!NI found what they're looking for!",
+  "max": 81,
+  "tr": "Esos rufianes Oscuros...!N¡Encontré lo que buscan!"
+ },
+ {
+  "i": 625,
+  "en": "So... there I was, sneaking around like a ninja...",
+  "max": 75,
+  "tr": "Así que... ahí estaba yo, escabulléndome como un ninja..."
+ },
+ {
+  "i": 626,
+  "en": "Argh!",
+  "max": 17,
+  "tr": "¡Argh!"
+ },
+ {
+  "i": 627,
+  "en": "(Monsters!!)!N(What are they up to?)",
+  "max": 54,
+  "tr": "(¡¡Monstruos!!)!N(¿Qué estarán tramando?)"
+ },
+ {
+  "i": 628,
+  "en": "This guy doesn't know anything either!!!NWhere heck is it??",
+  "max": 88,
+  "tr": "¡¡¡Este tampoco sabe nada!!!N¿¿Dónde rayos está??"
+ },
+ {
+  "i": 629,
+  "en": "Stop wasting my time and find the Mark of Ladon!",
+  "max": 72,
+  "tr": "¡Dejen de hacerme perder el tiempo y encuentren la Marca de Ladon!"
+ },
+ {
+  "i": 630,
+  "en": "I'm surrounded by idiots.",
+  "max": 37,
+  "tr": "Estoy rodeado de idiotas."
+ },
+ {
+  "i": 631,
+  "en": "(The Mark of Ladon!!)",
+  "max": 33,
+  "tr": "(¡¡La Marca de Ladon!!)"
+ },
+ {
+  "i": 632,
+  "en": "I heard it loud and clear, The Dark Army is looking for The Mark of Ladon!!N",
+  "max": 114,
+  "tr": "¡Lo oí fuerte y claro, el Ejército Oscuro busca la Marca de Ladon!!N"
+ },
+ {
+  "i": 633,
+  "en": "(I knew it!)",
+  "max": 24,
+  "tr": "(¡Lo sabía!)"
+ },
+ {
+  "i": 634,
+  "en": "Are you sure about that Haz?!NThe Mark of Ladon was destroyed years ago!!NIt was why the Crystal Temple stopped construction... or so I hear.",
+  "max": 211,
+  "tr": "¿Estás seguro, Haz?!N¡La Marca de Ladon fue destruida hace años!!NPor eso el Crystal Temple detuvo su construcción... o eso dicen."
+ },
+ {
+  "i": 635,
+  "en": "I'm absolutely positive, I heard it with my cheetah ears!",
+  "max": 85,
+  "tr": "¡Estoy absolutamente seguro, lo oí con mis orejas de guepardo!"
+ },
+ {
+  "i": 636,
+  "en": "I'll take a visit and see what I find.",
+  "max": 57,
+  "tr": "Iré a echar un vistazo a ver qué encuentro."
+ },
+ {
+  "i": 637,
+  "en": "No!!NWhat if you run into the Dark Captain~?",
+  "max": 66,
+  "tr": "¡¡No!!N¿Y si te topas con el Capitán Oscuro~?"
+ },
+ {
+  "i": 638,
+  "en": "Then... I'll go with him.!NIt'll be safer that way.",
+  "max": 76,
+  "tr": "Entonces... iré con él.!NSerá más seguro así."
+ },
+ {
+  "i": 639,
+  "en": "No no...!NPlease guard the Snowy Outpost with the other commanders and Captain Sven.",
+  "max": 126,
+  "tr": "No, no...!NPor favor, custodien el Snowy Outpost con los otros comandantes y el Capitán Sven."
+ },
+ {
+  "i": 640,
+  "en": "I'm just going to scout and investigate, nothing serious.",
+  "max": 85,
+  "tr": "Solo voy a explorar e investigar, nada serio."
+ },
+ {
+  "i": 641,
+  "en": "But...",
+  "max": 18,
+  "tr": "Pero..."
+ },
+ {
+  "i": 642,
+  "en": "He's right!!NThe outpost isn't safe yet, you know?!NScouting only, okay?",
+  "max": 108,
+  "tr": "¡Tiene razón!!N¡El puesto aún no es seguro, ¿sabes?!NSolo exploración, ¿de acuerdo?"
+ },
+ {
+  "i": 643,
+  "en": "Yeah... avoid combat at all costs... and run back here at any signs of danger!",
+  "max": 117,
+  "tr": "Sí... evita el combate a toda costa... ¡y regresa corriendo aquí ante cualquier señal de peligro!"
+ },
+ {
+  "i": 644,
+  "en": "Stupid monsters, this place is full of them!",
+  "max": 66,
+  "tr": "¡Estúpidos monstruos, este lugar está lleno!"
+ },
+ {
+  "i": 645,
+  "en": "Shaturu doesn't know that the Mark was destroyed...  and will continue to look for it.!NIf we head to where the Mark is supposed to be... we just might find him!",
+  "max": 241,
+  "tr": "Shaturu no sabe que la Marca fue destruida...  y seguirá buscándola.!N¡Si vamos adonde se supone que está la Marca... quizás lo encontremos!"
+ },
+ {
+  "i": 646,
+  "en": "Where the Mark is supposed to be huh...!NWell something must be at the end of this tunnel, right?!NLet's go Anya!",
+  "max": 169,
+  "tr": "Donde se supone que está la Marca, ¿eh...!NBueno, algo debe haber al final de este túnel, ¿no?!N¡Vamos, Anya!"
+ },
+ {
+  "i": 647,
+  "en": "Is this where the Mark is?!",
+  "max": 40,
+  "tr": "¡¿Aquí es donde está la Marca?!"
+ },
+ {
+  "i": 648,
+  "en": "Yes sir, without a doubt!",
+  "max": 37,
+  "tr": "¡Sí, señor, sin duda!"
+ },
+ {
+  "i": 649,
+  "en": "HAHAHA!  I finally found you!!NSoon Master Ladon will rise again...!NHAHAHAHAHA!!NBring me the Mark!",
+  "max": 150,
+  "tr": "¡JAJAJA! ¡Por fin te encontré!!NPronto el Amo Ladon se alzará de nuevo...!N¡JAJAJAJAJA!!N¡Tráiganme la Marca!"
+ },
+ {
+  "i": 650,
+  "en": "Yes sir!",
+  "max": 20,
+  "tr": "¡Sí, señor!"
+ },
+ {
+  "i": 651,
+  "en": "Wha...!NThe Mark...",
+  "max": 31,
+  "tr": "¿Qué...!NLa Marca..."
+ },
+ {
+  "i": 652,
+  "en": "What's the problem!",
+  "max": 31,
+  "tr": "¡¿Cuál es el problema?!"
+ },
+ {
+  "i": 653,
+  "en": "Th...the Mark... isn't here...sir!",
+  "max": 51,
+  "tr": "L-la Marca... ¡no está aquí... señor!"
+ },
+ {
+  "i": 654,
+  "en": "WHAT!!!",
+  "max": 19,
+  "tr": "¡¡¡¿QUÉ?!!!"
+ },
+ {
+  "i": 655,
+  "en": "N...No.....!NIt's...DESTROYED?!",
+  "max": 46,
+  "tr": "N...No.....!N¿Está... DESTRUIDA?!"
+ },
+ {
+  "i": 656,
+  "en": "Who.....!NWHO DARES!",
+  "max": 32,
+  "tr": "¡¡Quién.....!N¡QUIÉN SE ATREVE!"
+ },
+ {
+  "i": 657,
+  "en": "Sir... if you would calm down a bit...!NIt seems it was destroyed a long time ago.",
+  "max": 123,
+  "tr": "Señor... si se calmara un poco...!NParece que fue destruida hace mucho tiempo."
+ },
+ {
+  "i": 658,
+  "en": "RRUUAAAARGGHH!",
+  "max": 26,
+  "tr": "¡RRUUAAAARGGHH!"
+ },
+ {
+  "i": 659,
+  "en": "Calm down?!NCALM DOWN?!?!?!NI've searched for years...",
+  "max": 81,
+  "tr": "¿¿Que me calme?!N¡¡¿¿QUE ME CALME?!?!?!NHe buscado durante años..."
+ },
+ {
+  "i": 660,
+  "en": "Hey you!  Are you Shaturu?",
+  "max": 39,
+  "tr": "¡Oye, tú! ¿Eres Shaturu?"
+ },
+ {
+  "i": 661,
+  "en": "A Human!!NHow dare you utter Master Shaturu's name!",
+  "max": 76,
+  "tr": "¡¡Un Humano!!N¡¿Cómo te atreves a pronunciar el nombre del Amo Shaturu?!"
+ },
+ {
+  "i": 662,
+  "en": "That beast isn't Shaturu!",
+  "max": 37,
+  "tr": "¡Esa bestia no es Shaturu!"
+ },
+ {
+  "i": 663,
+  "en": "Th...then who is it??",
+  "max": 33,
+  "tr": "E-entonces, ¿quién es??"
+ },
+ {
+  "i": 664,
+  "en": "A Fairy?!",
+  "max": 21,
+  "tr": "¡¿Un Hada?!"
+ },
+ {
+  "i": 665,
+  "en": "The boy has no wings, so he's not from the Heavenly Realm...!NA human with a fairy eh?!NI was feeling down a bit down with the Mark and all, crushing your bones should cheer me up!",
+  "max": 270,
+  "tr": "El chico no tiene alas, así que no es del Reino Celestial...!N¿Un humano con un hada, eh?!NEstaba algo decaído con lo de la Marca y todo; ¡triturar tus huesos me animará!"
+ },
+ {
+  "i": 666,
+  "en": "Who are you anyway?!NAnd where can I find your master Shaturu?",
+  "max": 93,
+  "tr": "¿Quién eres, de todos modos?!N¿Y dónde puedo encontrar a tu amo Shaturu?"
+ },
+ {
+  "i": 667,
+  "en": "KUHAHAHAHAHA!!NWhat a funny little guy.!NWhy should I tell you anything?",
+  "max": 108,
+  "tr": "¡¡KUHAHAHAHAHA!!N¡Qué muchachito tan gracioso.!N¿Por qué debería decirte algo?"
+ },
+ {
+  "i": 668,
+  "en": "Because... if you don't, I'm gonna hurt you real bad.!NActually, scratch that... I'm gonna hurt you even if you do tell me!",
+  "max": 184,
+  "tr": "Porque... si no lo haces, te haré mucho daño.!NMejor dicho, olvídalo... ¡te haré daño aunque me lo digas!"
+ },
+ {
+  "i": 669,
+  "en": "KAHAHAHAHAHAHAHAHA!!NYou?  Hurt me?? !NWhy don't you go ahead and try that, my little friend!!NPrepare to be crushed by the might of Dark General Leonard!!",
+  "max": 232,
+  "tr": "¡¡KAHAHAHAHAHAHAHAHA!!N¿Tú?  ¿Hacerme daño?? !N¡Adelante, inténtalo, mi pequeño amigo!!N¡Prepárate para ser aplastado por el poder del General Oscuro Leonard!!"
+ },
+ {
+  "i": 670,
+  "en": "H..how in the world...!NSuch strength from a dinky human...!NWh...who.... are you?!?",
+  "max": 126,
+  "tr": "¿C-cómo es posible...!N¡Tanta fuerza de un insignificante humano...!N¿Q-quién.... eres?!?"
+ },
+ {
+  "i": 671,
+  "en": "W..wait...!NIs Master Shaturu planning on.....?",
+  "max": 70,
+  "tr": "E-espera...!N¿El Amo Shaturu planea.....?"
+ },
+ {
+  "i": 672,
+  "en": "KAHAHAHAHA!!NLittle friend, your meeting with our Dark Lord will come soon!!NHAHAHAHAHA!",
+  "max": 132,
+  "tr": "¡¡KAHAHAHAHA!!N¡Pequeño amigo, tu encuentro con nuestro Señor Oscuro llegará pronto!!N¡JAJAJAJAJA!"
+ },
+ {
+  "i": 673,
+  "en": "Go spew your crazy talk to someone else!",
+  "max": 60,
+  "tr": "¡Ve a soltar tus locuras a otro!"
+ },
+ {
+  "i": 674,
+  "en": "KEEEEAAAAAAARGGGHHH!!",
+  "max": 33,
+  "tr": "¡¡KEEEEAAAAAAARGGGHHH!!"
+ },
+ {
+  "i": 675,
+  "en": "Nice!!NVanished without a trace.",
+  "max": 48,
+  "tr": "¡¡Genial!!NDesapareció sin dejar rastro."
+ },
+ {
+  "i": 676,
+  "en": "But um...!NAre you okay?",
+  "max": 36,
+  "tr": "Pero eh...!N¿Estás bien?"
+ },
+ {
+  "i": 677,
+  "en": "I think so...!NHe hit me a couple times, but I'll survive.",
+  "max": 87,
+  "tr": "Eso creo...!NMe golpeó un par de veces, pero sobreviviré."
+ },
+ {
+  "i": 678,
+  "en": "Whew... if a Dark General is that strong...!NJust how powerful is Shaturu going to be?!",
+  "max": 130,
+  "tr": "Uf... si un General Oscuro es así de fuerte...!N¡¿Qué tan poderoso será Shaturu?!"
+ },
+ {
+  "i": 679,
+  "en": "No matter how strong he is...!NI'll have to figure something out.",
+  "max": 97,
+  "tr": "No importa cuán fuerte sea...!NTendré que ingeniármelas."
+ },
+ {
+  "i": 680,
+  "en": "Where the heck is Shaturu hiding anyway?",
+  "max": 60,
+  "tr": "¿Dónde rayos se esconde Shaturu, de todos modos?"
+ },
+ {
+  "i": 681,
+  "en": "Beats me...!NI'm all out of ideas myself.  !NLet's head back to the Snowy Outpost for now, Elisa as well as the others are sure to be worried. ",
+  "max": 214,
+  "tr": "Ni idea...!NMe quedé sin ideas.  !NVolvamos al Snowy Outpost por ahora, Elisa y los demás seguro están preocupados. "
+ },
+ {
+  "i": 682,
+  "en": "What!!!NThis is no time to be crazy about girls!!",
+  "max": 73,
+  "tr": "¡¡¿Qué?!!NNo es momento de andar loco por las chicas!!"
+ },
+ {
+  "i": 683,
+  "en": "Girls...?",
+  "max": 21,
+  "tr": "¿Chicas...?"
+ },
+ {
+  "i": 684,
+  "en": "Oh please... your eyes are giant hearts!",
+  "max": 60,
+  "tr": "Oh, por favor... ¡tus ojos son corazones gigantes!"
+ },
+ {
+  "i": 685,
+  "en": "Anyhow..!NLet's return to the Outpost.!NThe other commanders may have some new information.",
+  "max": 136,
+  "tr": "En fin..!NVolvamos al Outpost.!NQuizás los otros comandantes tengan información nueva."
+ },
+ {
+  "i": 686,
+  "en": "You're safe!",
+  "max": 24,
+  "tr": "¡Están a salvo!"
+ },
+ {
+  "i": 687,
+  "en": "Yep... made it to the end of the cave.!NNothing out of the ordinary, didn't meet the Dark Lord either.",
+  "max": 153,
+  "tr": "Sí... llegamos al final de la cueva.!NNada fuera de lo común, tampoco nos topamos con el Señor Oscuro."
+ },
+ {
+  "i": 688,
+  "en": "How about the Mark of Ladon?!NDid you see it?",
+  "max": 67,
+  "tr": "¿Y la Marca de Ladon?!N¿La viste?"
+ },
+ {
+  "i": 689,
+  "en": "The Mark was...!Nalready destroyed by someone else.",
+  "max": 76,
+  "tr": "La Marca...!Nya había sido destruida por alguien más."
+ },
+ {
+  "i": 690,
+  "en": "What did I tell you!!NThe Mark was destroyed a long time ago.!NMy father told me!",
+  "max": 121,
+  "tr": "¡¿Qué te dije?!NLa Marca fue destruida hace mucho tiempo.!N¡Me lo dijo mi padre!"
+ },
+ {
+  "i": 691,
+  "en": "That means...!Nthe monsters that were looking for the Mark...!Njust wasted their time.",
+  "max": 129,
+  "tr": "Eso significa...!Nque los monstruos que buscaban la Marca...!Nperdieron su tiempo."
+ },
+ {
+  "i": 692,
+  "en": "Huhu... does this mean we can head back to the castle?!NI know Commander Chael is there, but... I don't like being away too long.",
+  "max": 193,
+  "tr": "Juju... ¿significa que podemos volver al castillo?!NSé que el Comandante Chael está allí, pero... no me gusta estar lejos mucho tiempo."
+ },
+ {
+  "i": 693,
+  "en": "Yes... you Commanders should return to the castle.!NWithout a Dark Captain leading the monsters, my troops and I can hold things here.",
+  "max": 201,
+  "tr": "Sí... ustedes, Comandantes, deberían volver al castillo.!NSin un Capitán Oscuro liderando a los monstruos, mis tropas y yo podemos mantener esto."
+ },
+ {
+  "i": 694,
+  "en": "Even then, our numbers have dwindled as well, and there are still many monsters in the area.!NSomeone should stay behind and help Captain Sven...",
+  "max": 217,
+  "tr": "Aun así, nuestro número también ha mermado, y todavía hay muchos monstruos en la zona.!NAlguien debería quedarse y ayudar al Capitán Sven..."
+ },
+ {
+  "i": 695,
+  "en": "Haz, if you don't mind...!NPlease let myself and Elisa return to the castle.!NNot that I don't enjoy freezing temperatures and slaying huge monsters, a lady needs her mineral bath once in a while!",
+  "max": 294,
+  "tr": "Haz, si no te molesta...!NPor favor, deja que Elisa y yo volvamos al castillo.!NNo es que no disfrute las temperaturas heladas y matar monstruos enormes, ¡una dama necesita su baño mineral de vez en cuando!"
+ },
+ {
+  "i": 696,
+  "en": "Commander Ruira... thank you, but...",
+  "max": 54,
+  "tr": "Comandante Ruira... gracias, pero..."
+ },
+ {
+  "i": 697,
+  "en": "Okay, okay!!NI'll stay and assist Captain Sven.!NNew guy, you don't mind escorting our lady commanders back to the castle, do you?",
+  "max": 195,
+  "tr": "¡Está bien, está bien!!NMe quedo a ayudar al Capitán Sven.!NNovato, ¿no te molesta escoltar a nuestras damas comandantes de vuelta al castillo, verdad?"
+ },
+ {
+  "i": 698,
+  "en": "No need for that Commander Haz, I have no business back at the castle anyway.!NI'll help defend the Outpost, you commanders go ahead and return.",
+  "max": 216,
+  "tr": "No hace falta, Comandante Haz, no tengo nada que hacer en el castillo de todos modos.!NAyudaré a defender el Outpost, ustedes comandantes regresen."
+ },
+ {
+  "i": 699,
+  "en": "Oh ho!  Is that right?!NWell, if you insist!  Hehehe...",
+  "max": 82,
+  "tr": "¡Oh ho!  ¿Es así?!NBueno, ¡si insistes!  Jejeje..."
+ },
+ {
+  "i": 700,
+  "en": "Thanks~ Adas!!NThen.... here I go!",
+  "max": 51,
+  "tr": "¡Gracias~ Adas!!NEntonces.... ¡allá voy!"
+ },
+ {
+  "i": 701,
+  "en": "W...wait Ruira!!NThere are a lot of monsters that way!",
+  "max": 81,
+  "tr": "¡E-espera, Ruira!!N¡Hay muchos monstruos por ese camino!"
+ },
+ {
+  "i": 702,
+  "en": "Let's go!  Elisa!",
+  "max": 29,
+  "tr": "¡Vamos!  ¡Elisa!"
+ },
+ {
+  "i": 703,
+  "en": "B..but...",
+  "max": 21,
+  "tr": "P-pero..."
+ },
+ {
+  "i": 704,
+  "en": "Don't worry about me.!NI'll clean up the area quick and see you soon!",
+  "max": 103,
+  "tr": "No te preocupes por mí.!N¡Limpiaré la zona rápido y nos vemos pronto!"
+ },
+ {
+  "i": 705,
+  "en": "Then... good luck!",
+  "max": 30,
+  "tr": "Entonces... ¡buena suerte!"
+ },
+ {
+  "i": 706,
+  "en": "Terribly sorry, sir.!NBut as you can see, the Snowy Outpost is lacking soldiers...",
+  "max": 123,
+  "tr": "Lo siento muchísimo, señor.!NPero como ve, al Snowy Outpost le faltan soldados..."
+ },
+ {
+  "i": 707,
+  "en": "Ah.. it's quite alright.!NHow can I be of help?",
+  "max": 70,
+  "tr": "Ah.. no hay problema.!N¿En qué puedo ayudar?"
+ },
+ {
+  "i": 708,
+  "en": "You've seen Ice Golems around right?!NNot only are there a lot of them, they're dangerous as well, and... the Outpost guard is having a hard time with them.!NIf you can slay 15 of them, things should be a lot easier on us.",
+  "max": 333,
+  "tr": "Ha visto Golems de Hielo por aquí, ¿verdad?!NNo solo hay muchos, también son peligrosos y... la guardia del Outpost lo está pasando mal con ellos.!NSi puede derrotar a 15, las cosas serían mucho más fáciles para nosotros."
+ },
+ {
+  "i": 709,
+  "en": "15 Ice Golems huh..!NI see, I'll see what I can do.",
+  "max": 76,
+  "tr": "15 Golems de Hielo, ¿eh..!NYa veo, veré qué puedo hacer."
+ },
+ {
+  "i": 710,
+  "en": "What the heck Regret?!NWe have no time to be fighting with overgrown ice blocks!",
+  "max": 120,
+  "tr": "¡¿Qué rayos, Regret?!N¡No tenemos tiempo para pelear con bloques de hielo gigantes!"
+ },
+ {
+  "i": 711,
+  "en": "They need our help...!NI can't abandon them.",
+  "max": 66,
+  "tr": "Necesitan nuestra ayuda...!NNo puedo abandonarlos."
+ },
+ {
+  "i": 712,
+  "en": "Who knows what kind of mean and evil things... Shaturu is planning while you're fighting stupid monsters!",
+  "max": 157,
+  "tr": "¡Quién sabe qué cosas malvadas y crueles... planea Shaturu mientras tú peleas con monstruos estúpidos!"
+ },
+ {
+  "i": 713,
+  "en": "Yeah, but...",
+  "max": 24,
+  "tr": "Sí, pero..."
+ },
+ {
+  "i": 714,
+  "en": "Oh forget it!  Just my luck to be stuck with a doofus... Anyway you promised to help so make it quick!",
+  "max": 153,
+  "tr": "¡Ay, olvídalo!  Mi suerte, quedarme atrapada con un tonto... En fin, prometiste ayudar, ¡así que date prisa!"
+ },
+ {
+  "i": 715,
+  "en": "I'm back!",
+  "max": 21,
+  "tr": "¡Ya volví!"
+ },
+ {
+  "i": 716,
+  "en": "That was sooner than I expected!!NHow did it go?",
+  "max": 72,
+  "tr": "¡Eso fue más pronto de lo que esperaba!!N¿Cómo te fue?"
+ },
+ {
+  "i": 717,
+  "en": "Not bad.  With their numbers reduced, shouldn't be a problem anymore.",
+  "max": 103,
+  "tr": "No estuvo mal.  Con su número reducido, ya no debería ser un problema."
+ },
+ {
+  "i": 718,
+  "en": "Ah.. thank you so much for your assistance Sir Adas.!NMy troops and I should be able to hold the outpost now.",
+  "max": 163,
+  "tr": "Ah.. muchísimas gracias por su ayuda, Sir Adas.!NMis tropas y yo ya deberíamos poder mantener el puesto."
+ },
+ {
+  "i": 719,
+  "en": "The Dark Army could be quite unpredictable... You and your men should remain on high alert.",
+  "max": 136,
+  "tr": "El Ejército Oscuro puede ser muy impredecible... Usted y sus hombres deben permanecer en alerta máxima."
+ },
+ {
+  "i": 720,
+  "en": "Yes, understood.!NOh and... please take this.!NIt's nothing amazing, just a token of my appreciation. ",
+  "max": 153,
+  "tr": "Sí, entendido.!NAh, y... por favor, tome esto.!NNo es nada del otro mundo, solo una muestra de mi agradecimiento. "
+ },
+ {
+  "i": 721,
+  "en": "!cFFFF00Received [Status Healing Potion X 5]",
+  "max": 66,
+  "tr": "!cFFFF00Recibiste [Poción curativa de estado X 5]"
+ },
+ {
+  "i": 722,
+  "en": "What is it?",
+  "max": 23,
+  "tr": "¿Qué es?"
+ },
+ {
+  "i": 723,
+  "en": "You may already know this, but it's called Status Healing Potion.!NIf you happened to be Burned, Slowed, Stunned, Ensnared or some other status effect, use of this potion heals you back to normal.",
+  "max": 294,
+  "tr": "Quizás ya lo sepa, pero se llama Poción curativa de estado.!NSi llegara a estar Quemado, Ralentizado, Aturdido, Atrapado o con algún otro efecto de estado, esta poción lo devuelve a la normalidad."
+ },
+ {
+  "i": 724,
+  "en": "I see... quite a useful item to have in battle.!NYou should keep such a treasure for yourself, Captain.",
+  "max": 154,
+  "tr": "Ya veo... un objeto muy útil en combate.!NDeberías guardar un tesoro así para ti, Capitán."
+ },
+ {
+  "i": 725,
+  "en": "Oh no... it's ok, our family has the recipe for creating more.!NI've gotten quite good at making them!",
+  "max": 153,
+  "tr": "Oh no... está bien, nuestra familia tiene la receta para hacer más.!N¡Me he vuelto bastante bueno preparándolas!"
+ },
+ {
+  "i": 726,
+  "en": "I see.!NThank you for such a useful gift...  I promise to use it wisely.",
+  "max": 108,
+  "tr": "Ya veo.!NGracias por un regalo tan útil...  Prometo usarlo con sabiduría."
+ },
+ {
+  "i": 727,
+  "en": "Compared to what you've done for us, it's nothing.",
+  "max": 75,
+  "tr": "Comparado con lo que ha hecho por nosotros, no es nada."
+ },
+ {
+  "i": 728,
+  "en": "Now if you don't mind, my troops and I will take care of things here.!NThe other commanders await you at Deva Castle, please head back.",
+  "max": 202,
+  "tr": "Ahora, si no le importa, mis tropas y yo nos encargaremos de todo aquí.!NLos otros comandantes lo esperan en Deva Castle, por favor regrese."
+ },
+ {
+  "i": 729,
+  "en": "Yes Captain.  Best of luck to you and your men...!NI will be returning to the castle now.",
+  "max": 133,
+  "tr": "Sí, Capitán.  Mucha suerte a usted y a sus hombres...!NYo regresaré al castillo ahora."
+ },
+ {
+  "i": 730,
+  "en": "Hey!  Are you done helping people?!NWe have important stuff to do, y'know!",
+  "max": 111,
+  "tr": "¡Oye!  ¿Ya terminaste de ayudar a todo el mundo?!N¡Tenemos cosas importantes que hacer, ¿sabes?!"
+ },
+ {
+  "i": 731,
+  "en": "We did prevent Shaturu from consuming Ladon's energy, didn't we?!NIt should have bought us some time.!NSince we currently have no leads on where to go next, let's head back to Deva Castle war room.",
+  "max": 295,
+  "tr": "Impedimos que Shaturu consumiera la energía de Ladon, ¿no?!NEso nos debió dar algo de tiempo.!NComo por ahora no tenemos pistas de adónde ir, volvamos a la sala de guerra de Deva Castle."
+ },
+ {
+  "i": 732,
+  "en": "Hrm... I suppose you do have a point.!NLet's hurry, that Shaturu is sure to be cooking up mean ideas.",
+  "max": 151,
+  "tr": "Hmm... supongo que tienes razón.!N¡Apurémonos, ese Shaturu seguro está cocinando ideas malvadas!"
+ },
+ {
+  "i": 733,
+  "en": "I've returned.",
+  "max": 26,
+  "tr": "He regresado."
+ },
+ {
+  "i": 734,
+  "en": "Sir Adas!  You're back!",
+  "max": 35,
+  "tr": "¡Sir Adas!  ¡Volviste!"
+ },
+ {
+  "i": 735,
+  "en": "New guy - you're back!!NRuira was giving me a hard time about leaving you there alone.",
+  "max": 129,
+  "tr": "Novato, ¡volviste!!NRuira me estaba regañando por dejarte allí solo."
+ },
+ {
+  "i": 736,
+  "en": "What the heck Haz?  Just tell the whole world, why don't you!!NHe's back safely, isn't he? HAHAHA!",
+  "max": 147,
+  "tr": "¡¿Qué rayos, Haz?!  ¡Por qué no se lo cuentas al mundo entero!!NVolvió sano y salvo, ¿no? ¡JAJAJA!"
+ },
+ {
+  "i": 737,
+  "en": "Then... the Snowy Outpost is safe?!",
+  "max": 52,
+  "tr": "Entonces... ¡¿el Snowy Outpost está a salvo?!"
+ },
+ {
+  "i": 738,
+  "en": "Yes.  The Dark Forces are reeling back, the outpost should be more than able to handle them now.",
+  "max": 144,
+  "tr": "Sí.  Las Fuerzas Oscuras retroceden, el puesto debería poder con ellas ahora."
+ },
+ {
+  "i": 739,
+  "en": "HAHAHA!  Man I love this new guy.!NI finally see a light at the end of this tunnel!",
+  "max": 124,
+  "tr": "¡JAJAJA!  Cómo me cae bien este novato.!N¡Por fin veo una luz al final de este túnel!"
+ },
+ {
+  "i": 740,
+  "en": "Haha... thanks!",
+  "max": 27,
+  "tr": "Jaja... ¡gracias!"
+ },
+ {
+  "i": 741,
+  "en": "Where's Commander Chael?  I thought he was the one who called this meeting.",
+  "max": 112,
+  "tr": "¿Dónde está el Comandante Chael?  Creí que él había convocado esta reunión."
+ },
+ {
+  "i": 742,
+  "en": "I'm sorry I'm late.",
+  "max": 31,
+  "tr": "Perdón por el retraso."
+ },
+ {
+  "i": 743,
+  "en": "(A Fairy!!)",
+  "max": 23,
+  "tr": "(¡¡Un Hada!!)"
+ },
+ {
+  "i": 744,
+  "en": "Is something wrong Commander Chael?!NYou look like you just saw a ghost~",
+  "max": 108,
+  "tr": "¿Pasa algo, Comandante Chael?!NParece que vio un fantasma~"
+ },
+ {
+  "i": 745,
+  "en": "Oh... it's nothing.",
+  "max": 31,
+  "tr": "Oh... no es nada."
+ },
+ {
+  "i": 746,
+  "en": "(The little punk... how is he traveling with a fairy?)",
+  "max": 81,
+  "tr": "(El mocoso... ¿cómo es que viaja con un hada?)"
+ },
+ {
+  "i": 747,
+  "en": "...If you called a meeting, at least tell us why.!NWhat are you mumbling to yourself?!NIs something wrong?",
+  "max": 159,
+  "tr": "...Si convocó una reunión, al menos díganos por qué.!N¿Qué murmura para sí mismo?!N¿Pasa algo?"
+ },
+ {
+  "i": 748,
+  "en": "Yeah, you don't look so good buddy.!NDid... something happen to our generals?!",
+  "max": 117,
+  "tr": "Sí, no te ves bien, amigo.!N¡¿Pasó... algo con nuestros generales?!"
+ },
+ {
+  "i": 749,
+  "en": "I agree sir, you don't look so good.!NMaybe you need some rest...",
+  "max": 97,
+  "tr": "Estoy de acuerdo, señor, no se ve bien.!NQuizás necesite descansar..."
+ },
+ {
+  "i": 750,
+  "en": "It's nothing.!NThe reason I gather you all here is because...!NI just spoke with a messenger from our main forces.  The Royal Guard was victorious at Aria castle and will be returning soon. ",
+  "max": 285,
+  "tr": "No es nada.!NLa razón por la que los reúno es...!NAcabo de hablar con un mensajero de nuestras fuerzas principales.  La Guardia Real fue victoriosa en Aria Castle y regresará pronto. "
+ },
+ {
+  "i": 751,
+  "en": "Oh ho!  That's our generals!!NDoes this mean this war is finally coming to an end?",
+  "max": 123,
+  "tr": "¡Oh ho!  ¡Esos son nuestros generales!!N¿Significa que esta guerra por fin llega a su fin?"
+ },
+ {
+  "i": 752,
+  "en": "I knew it... General Lu is awesome!",
+  "max": 52,
+  "tr": "Lo sabía... ¡el General Lu es genial!"
+ },
+ {
+  "i": 753,
+  "en": "...This is no time to let our guard down.!NEveryone must stay on high alert.",
+  "max": 114,
+  "tr": "...No es momento de bajar la guardia.!NTodos deben mantenerse alerta."
+ },
+ {
+  "i": 754,
+  "en": "Especially you, new recruit!",
+  "max": 42,
+  "tr": "¡Especialmente tú, nuevo recluta!"
+ },
+ {
+  "i": 755,
+  "en": "Why are you hating on the new guy Commander Chael?!NHe just helped us out in a big way.",
+  "max": 130,
+  "tr": "¡¿Por qué te la tienes jurada con el novato, Comandante Chael?!NNos ayudó muchísimo."
+ },
+ {
+  "i": 756,
+  "en": "Yeah... I guess I have no reason.!NI just don't like his face.",
+  "max": 93,
+  "tr": "Sí... supongo que no tengo motivo.!NSimplemente no me gusta su cara."
+ },
+ {
+  "i": 757,
+  "en": "Commander Chael!  Aren't you being a little too sensitive?!NToo much stress is bad for the body, you know.",
+  "max": 159,
+  "tr": "¡Comandante Chael!  ¿No está siendo demasiado sensible?!NEl exceso de estrés es malo para el cuerpo, ¿sabe?"
+ },
+ {
+  "i": 758,
+  "en": "I agree.  He helped the Snowy Outpost, I think he earned himself a well deserved break.",
+  "max": 130,
+  "tr": "Estoy de acuerdo.  Ayudó al Snowy Outpost, creo que se ganó un merecido descanso."
+ },
+ {
+  "i": 759,
+  "en": "I don't mind, actually...",
+  "max": 37,
+  "tr": "En realidad, no me importa..."
+ },
+ {
+  "i": 760,
+  "en": "No, Commander Elisa is right.  Resting is vital for a sound mind!",
+  "max": 97,
+  "tr": "No, la Comandante Elisa tiene razón.  ¡Descansar es vital para una mente sana!"
+ },
+ {
+  "i": 761,
+  "en": "Yeah... new guy, you go ahead and rest.!NNow that our main force is returning here, we're more than ok.",
+  "max": 154,
+  "tr": "Sí... novato, ve y descansa.!NAhora que nuestra fuerza principal regresa, estamos más que bien."
+ },
+ {
+  "i": 762,
+  "en": "Understood.  I'll take a short break then.",
+  "max": 63,
+  "tr": "Entendido.  Tomaré un breve descanso entonces."
+ },
+ {
+  "i": 763,
+  "en": "I earned us some time.!NLet's find Shaturu's whereabouts!",
+  "max": 85,
+  "tr": "Nos gané algo de tiempo.!N¡Busquemos el paradero de Shaturu!"
+ },
+ {
+  "i": 764,
+  "en": "You know, that Chael or whatever...!NI noticed he was giving you some serious evil eye!!NWhat's wrong with that guy?  Why does he hate you!",
+  "max": 208,
+  "tr": "Sabes, ese Chael o como se llame...!N¡Noté que te echaba una mirada muy fea!!N¿Qué le pasa a ese tipo?  ¡¿Por qué te odia?!"
+ },
+ {
+  "i": 765,
+  "en": "Actually that guy...",
+  "max": 32,
+  "tr": "En realidad ese tipo..."
+ },
+ {
+  "i": 766,
+  "en": "Hold on!",
+  "max": 20,
+  "tr": "¡Espera!"
+ },
+ {
+  "i": 767,
+  "en": "You... Why are you here?!NHow the heck does a human have a Fairy as a companion?!",
+  "max": 121,
+  "tr": "Tú... ¿Qué haces aquí?!N¡¿Cómo es posible que un humano tenga un Hada como compañera?!"
+ },
+ {
+  "i": 768,
+  "en": "What?! He can see me?",
+  "max": 33,
+  "tr": "¡¿Qué?! ¿Puede verme?"
+ },
+ {
+  "i": 769,
+  "en": "(Oh right...  Chael can see fairies!)",
+  "max": 55,
+  "tr": "(Ah, cierto...  ¡Chael puede ver a las hadas!)"
+ },
+ {
+  "i": 770,
+  "en": "Umm, uh..",
+  "max": 21,
+  "tr": "Eeeh, este.."
+ },
+ {
+  "i": 771,
+  "en": "What's the problem?  Hiding something?!NI don't know what your deal is...!NBut the instant you slip up, I'll be there to take you down.!NI got my eyes on you.",
+  "max": 237,
+  "tr": "¿Cuál es el problema?  ¿Ocultas algo?!NNo sé qué te traes...!NPero en cuanto te descuides, estaré ahí para derribarte.!NTe tengo vigilado."
+ },
+ {
+  "i": 772,
+  "en": "Wh... what the heck!!NHow can that guy see me?!",
+  "max": 70,
+  "tr": "¡¿Q-qué rayos?!N¡¿Cómo puede verme ese tipo?!"
+ },
+ {
+  "i": 773,
+  "en": "To be honest... he's not human.!NHe's from the Heavenly Realm, but was raised here.!NAnd......",
+  "max": 141,
+  "tr": "Para ser sincero... no es humano.!NEs del Reino Celestial, pero se crio aquí.!NY......"
+ },
+ {
+  "i": 774,
+  "en": "I was the one who raised him.",
+  "max": 43,
+  "tr": "Yo fui quien lo crio."
+ },
+ {
+  "i": 775,
+  "en": "WHAT!!NSo you're that Chael or whatever's dad?!?",
+  "max": 72,
+  "tr": "¡¡¿QUÉ?!N¡¿Así que eres el papá de ese Chael o como se llame?!?"
+ },
+ {
+  "i": 776,
+  "en": "This could be a good thing.  Let everyone know and they'll help us!",
+  "max": 100,
+  "tr": "Esto podría ser bueno.  ¡Cuéntaselo a todos y nos ayudarán!"
+ },
+ {
+  "i": 777,
+  "en": "No... I'm already not of this world... or time.!NOther than stopping Shaturu, it's best I don't mess with anything else.!NIt'd be best for Chael, as well.",
+  "max": 231,
+  "tr": "No... ya no soy de este mundo... ni de esta época.!NSalvo detener a Shaturu, es mejor que no me meta en nada más.!NSería lo mejor para Chael también."
+ },
+ {
+  "i": 778,
+  "en": "A....Are you sure??",
+  "max": 31,
+  "tr": "¿¿E...Estás seguro??"
+ },
+ {
+  "i": 779,
+  "en": "Now, let's go!!NWe need to find Shaturu before it's too late!",
+  "max": 91,
+  "tr": "Ahora, ¡vamos!!N¡Tenemos que encontrar a Shaturu antes de que sea tarde!"
+ },
+ {
+  "i": 780,
+  "en": "!C!cFFFF00Chapter 4. Another Objective!cFFFFFF",
+  "max": 69,
+  "tr": "!C!cFFFF00Capítulo 4. Otro objetivo!cFFFFFF"
+ },
+ {
+  "i": 781,
+  "en": "!cFFFFFF- One week later -",
+  "max": 39,
+  "tr": "!cFFFFFF- Una semana después -"
+ },
+ {
+  "i": 782,
+  "en": "It's already been a week.!NWhere are we supposed to find Shaturu?",
+  "max": 97,
+  "tr": "Ya pasó una semana.!N¿Dónde se supone que encontremos a Shaturu?"
+ },
+ {
+  "i": 783,
+  "en": "I've looked everywhere... nothing.",
+  "max": 51,
+  "tr": "He buscado por todas partes... nada."
+ },
+ {
+  "i": 784,
+  "en": "He's probably hiding somewhere in fear of the Royal Guard.!NNow would be a perfect time to find him...",
+  "max": 153,
+  "tr": "Seguramente se esconde en algún lugar por miedo a la Guardia Real.!NSería el momento perfecto para encontrarlo..."
+ },
+ {
+  "i": 785,
+  "en": "Sir Adas!!NHaven't seen you in a while.  How are you doing?",
+  "max": 88,
+  "tr": "¡¡Sir Adas!!NHacía tiempo que no te veía.  ¿Cómo estás?"
+ },
+ {
+  "i": 786,
+  "en": "Oh... nothing, nothing at all.!NJust some personal stuff.",
+  "max": 85,
+  "tr": "Oh... nada, nada en absoluto.!NSolo cosas personales."
+ },
+ {
+  "i": 787,
+  "en": "I see.  I trust it went well?",
+  "max": 43,
+  "tr": "Ya veo.  ¿Supongo que salió bien?"
+ },
+ {
+  "i": 788,
+  "en": "Kinda, yeah, well... so-so.",
+  "max": 40,
+  "tr": "Más o menos, sí, bueno... así así."
+ },
+ {
+  "i": 789,
+  "en": "Ah!  Commander Chael called a meeting earlier, you're coming too, right?",
+  "max": 108,
+  "tr": "¡Ah!  El Comandante Chael convocó una reunión hace rato, ¿tú también vienes, verdad?"
+ },
+ {
+  "i": 790,
+  "en": "Oh... sure...",
+  "max": 25,
+  "tr": "Oh... claro..."
+ },
+ {
+  "i": 791,
+  "en": "(You big dummy... can't even talk to girls!)",
+  "max": 66,
+  "tr": "(Tonto... ¡ni siquiera sabes hablar con chicas!)"
+ },
+ {
+  "i": 792,
+  "en": "Are you serious?!NThe Royal Army is on their way back?",
+  "max": 81,
+  "tr": "¿Hablas en serio?!N¿El Ejército Real viene de regreso?"
+ },
+ {
+  "i": 793,
+  "en": "Yup, I just received word from a scout.!NGeneral Lu and the Royal Army will be returning to reorganize !Nand regroup after their victory over the Dark Forces at Aria Castle.",
+  "max": 259,
+  "tr": "Sí, acabo de recibir noticias de un explorador.!NEl General Lu y el Ejército Real regresarán para reorganizarse !Ny reagruparse tras su victoria sobre las Fuerzas Oscuras en Aria Castle."
+ },
+ {
+  "i": 794,
+  "en": "So this ugly war is finally coming to an end!",
+  "max": 67,
+  "tr": "¡Así que esta fea guerra por fin llega a su fin!"
+ },
+ {
+  "i": 795,
+  "en": "Seems like it.",
+  "max": 26,
+  "tr": "Eso parece."
+ },
+ {
+  "i": 796,
+  "en": "That's amazing!  Great news!  ",
+  "max": 45,
+  "tr": "¡Es increíble!  ¡Qué buena noticia!  "
+ },
+ {
+  "i": 797,
+  "en": "So I was thinking...!NHow about we prepare a celebration for the returning warriors?",
+  "max": 126,
+  "tr": "Estaba pensando...!N¿Qué tal si preparamos una celebración para los guerreros que regresan?"
+ },
+ {
+  "i": 798,
+  "en": "Great idea! !NThis wasn't really your idea though... was it, Chael?",
+  "max": 100,
+  "tr": "¡Gran idea! !NEsto no se te ocurrió a ti realmente... ¿o sí, Chael?"
+ },
+ {
+  "i": 799,
+  "en": "HAHAHA!  Is that important?!NI'll go ahead and inform the citizens.",
+  "max": 100,
+  "tr": "¡JAJAJA!  ¿Eso es importante?!NVoy a avisar a los ciudadanos."
+ },
+ {
+  "i": 800,
+  "en": "Then... I'll gather up the ladies and prepare food and ale.!NThe soldiers must be desperate for some good eats!",
+  "max": 166,
+  "tr": "Entonces... reuniré a las damas y prepararé comida y cerveza.!N¡Los soldados deben de estar desesperados por buena comida!"
+ },
+ {
+  "i": 801,
+  "en": "Yes!  I'll assist Commander Ruira.",
+  "max": 51,
+  "tr": "¡Sí!  Ayudaré a la Comandante Ruira."
+ },
+ {
+  "i": 802,
+  "en": "Great... then good luck to everyone.!NOh and new recruit... you go gather some flowers for decorations!",
+  "max": 154,
+  "tr": "Genial... entonces suerte a todos.!NAh, y recluta... ¡ve a recoger flores para la decoración!"
+ },
+ {
+  "i": 803,
+  "en": "Good idea Commander.!NIt's a Deva Castle tradition to use Hyacinth Flowers in celebrations.",
+  "max": 136,
+  "tr": "Buena idea, Comandante.!NEs tradición de Deva Castle usar Flores de Jacinto en las celebraciones."
+ },
+ {
+  "i": 804,
+  "en": "Hyacinth?",
+  "max": 21,
+  "tr": "¿Jacinto?"
+ },
+ {
+  "i": 805,
+  "en": "Hyacinth represents noble victory in battle.  !NYou should be able to find them in the Southwestern area of Adoram Forest.!NThey're not too common, but we'll need at least 10.",
+  "max": 262,
+  "tr": "El Jacinto representa la victoria noble en la batalla.  !NDeberías encontrarlos en el área suroeste de Adoram Forest.!NNo son muy comunes, pero necesitaremos al menos 10."
+ },
+ {
+  "i": 806,
+  "en": "There might be some monsters in the area, so be careful!",
+  "max": 84,
+  "tr": "Puede haber algunos monstruos en la zona, ¡así que ten cuidado!"
+ },
+ {
+  "i": 807,
+  "en": "Umm.. What if General Lu or whatever went ahead and defeated Shaturu as well?!NThen is it all over?",
+  "max": 148,
+  "tr": "Eeeh.. ¿Y si ese General Lu o como se llame se adelantó y derrotó a Shaturu también?!N¿Entonces todo habrá terminado?"
+ },
+ {
+  "i": 808,
+  "en": "I guess we won't know that until General Lu returns.!NFor now, let's find those Hyacinth flowers!",
+  "max": 145,
+  "tr": "Supongo que no lo sabremos hasta que regrese el General Lu.!NPor ahora, ¡busquemos esas flores de Jacinto!"
+ },
+ {
+  "i": 809,
+  "en": "You're late.!NThe other Commanders are already at the castle square. !NAfter the celebration, I'll be escorting the General here...  I trust you'll be finished with the decorations by then.",
+  "max": 283,
+  "tr": "Llegas tarde.!NLos otros Comandantes ya están en la plaza del castillo. !NDespués de la celebración, escoltaré aquí al General...  Supongo que habrás terminado la decoración para entonces."
+ },
+ {
+  "i": 810,
+  "en": "Ungrateful brat...!NAnyway how long are we going to be running dumb errands? ",
+  "max": 115,
+  "tr": "Mocoso desagradecido...!NEn fin, ¿hasta cuándo haremos estos mandados tontos? "
+ },
+ {
+  "i": 811,
+  "en": "We can't do anything about it now.!NOnce General Lu arrives, we can ask him about Shaturu...!NLet's at least wait til then.  ",
+  "max": 187,
+  "tr": "No podemos hacer nada ahora.!NCuando llegue el General Lu, podremos preguntarle por Shaturu...!NAl menos esperemos hasta entonces.  "
+ },
+ {
+  "i": 812,
+  "en": "Hmm... this is no time to be waiting...!NOh! The magical scroll!!NDoes the scroll say anything different?",
+  "max": 157,
+  "tr": "Hmm... no es momento de esperar...!N¡Oh! ¡El pergamino mágico!!N¿Dice algo distinto?"
+ },
+ {
+  "i": 813,
+  "en": "I check it once in a while... no recent changes.",
+  "max": 72,
+  "tr": "Lo reviso de vez en cuando... sin cambios recientes."
+ },
+ {
+  "i": 814,
+  "en": "So annoying!  What are we supposed to do?!NGimme that scroll... I'm gonna ask my Elementalist friend about it.!NI don't like the people here!!NI'm gonna be with the Elementalist, so if you find any news, look for her!",
+  "max": 325,
+  "tr": "¡Qué fastidio!  ¿Qué se supone que hagamos?!NDame ese pergamino... voy a preguntarle a mi amiga la Elementalista.!N¡No me gusta la gente de aquí!!N¡Voy a estar con la Elementalista, así que si hay novedades, búscame con ella!"
+ },
+ {
+  "i": 815,
+  "en": "Wow what an extravagant celebration!",
+  "max": 54,
+  "tr": "¡Vaya, qué celebración tan extravagante!"
+ },
+ {
+  "i": 816,
+  "en": "HOORAY!!",
+  "max": 20,
+  "tr": "¡HURRA!"
+ },
+ {
+  "i": 817,
+  "en": "CHEERS!!",
+  "max": 20,
+  "tr": "¡SALUD!"
+ },
+ {
+  "i": 818,
+  "en": "YIPPEE!",
+  "max": 19,
+  "tr": "¡YUJU!"
+ },
+ {
+  "i": 819,
+  "en": "Welcome back, General.",
+  "max": 34,
+  "tr": "Bienvenido de vuelta, General."
+ },
+ {
+  "i": 820,
+  "en": "General Lu of the Royal Guard has returned from duty sir!!NThe invasion in the west has been quelled.",
+  "max": 151,
+  "tr": "¡El General Lu de la Guardia Real ha regresado del servicio, señor!!NLa invasión del oeste ha sido sofocada."
+ },
+ {
+  "i": 821,
+  "en": "Ah yes! General, I have heard from my advisors of your victories, you do our castle proud.!NDoes this mean this war is nearing the end?",
+  "max": 202,
+  "tr": "¡Ah, sí! General, he oído de mis consejeros sobre sus victorias, hace honor a nuestro castillo.!N¿Significa esto que la guerra se acerca a su fin?"
+ },
+ {
+  "i": 822,
+  "en": "The enemy forces still number many, but yes... they too will soon fall like their comrades.",
+  "max": 136,
+  "tr": "Las fuerzas enemigas aún son numerosas, pero sí... ellas también caerán pronto como sus camaradas."
+ },
+ {
+  "i": 823,
+  "en": "That is most excellent news!!NHere, you must be weathered from your travels.  May the feasting begin!",
+  "max": 151,
+  "tr": "¡Esa es una excelente noticia!!NToma, debes de estar agotado del viaje.  ¡Que comience el banquete!"
+ },
+ {
+  "i": 824,
+  "en": "I'd like to thank everyone here for guarding the castle in my absence.  !NGreat job.",
+  "max": 126,
+  "tr": "Quisiera agradecer a todos los presentes por custodiar el castillo en mi ausencia.  !NBuen trabajo."
+ },
+ {
+  "i": 825,
+  "en": "Oh it was nothing.!NThe real heroes are you two Generals~ ",
+  "max": 87,
+  "tr": "Oh, no fue nada.!NLos verdaderos héroes son ustedes dos, Generales~ "
+ },
+ {
+  "i": 826,
+  "en": "I must say, it feels great to be home! Haha!",
+  "max": 66,
+  "tr": "¡Debo decir que se siente genial estar en casa! ¡Jaja!"
+ },
+ {
+  "i": 827,
+  "en": "Where's General Morpice?",
+  "max": 36,
+  "tr": "¿Dónde está el General Morpice?"
+ },
+ {
+  "i": 828,
+  "en": "He must be training or meditating again somewhere...!NHe's obsessed with perfection!",
+  "max": 126,
+  "tr": "Seguro está entrenando o meditando otra vez en algún lugar...!N¡Está obsesionado con la perfección!"
+ },
+ {
+  "i": 829,
+  "en": "And... who's this youngster in my presence standing next to Elisa?",
+  "max": 99,
+  "tr": "Y... ¿quién es este jovencito en mi presencia junto a Elisa?"
+ },
+ {
+  "i": 830,
+  "en": "Ah!  Sir, I apologize for the late introduction.!NHe is Sir Adas and he joined the Royal Guard while you were on your expedition.!NHe has been a tremendous help to us thus far.",
+  "max": 264,
+  "tr": "¡Ah!  Señor, me disculpo por la presentación tardía.!NEs Sir Adas y se unió a la Guardia Real mientras usted estaba en la expedición.!NHa sido una ayuda tremenda para nosotros hasta ahora."
+ },
+ {
+  "i": 831,
+  "en": "...Adas?!NHave we met..?  Your face looks familiar.",
+  "max": 76,
+  "tr": "...¿Adas?!N¿Nos hemos visto..?  Tu cara me resulta familiar."
+ },
+ {
+  "i": 832,
+  "en": "I doubt that, sir... how could a kid like me meet a man of your stature?  !NI guess I have a common face.  ",
+  "max": 160,
+  "tr": "Lo dudo, señor... ¿cómo podría un chico como yo conocer a un hombre de su estatura?  !NSupongo que tengo una cara común.  "
+ },
+ {
+  "i": 833,
+  "en": "Hmmm... is that so.!NYou must possess great skills to be of help at such a young age.",
+  "max": 127,
+  "tr": "Hmmm... ¿es así?!NDebes de tener grandes habilidades para ayudar a tan corta edad."
+ },
+ {
+  "i": 834,
+  "en": "Oh please Lu... you were a Captain of the Cavalry at a younger age than he is now.",
+  "max": 123,
+  "tr": "Oh, por favor, Lu... tú fuiste Capitán de la Caballería a una edad menor que la de él ahora."
+ },
+ {
+  "i": 835,
+  "en": "Hehehe yes I was.!NAnyhow... Welcome to the Royal Guard young one.!NAs long as the Dark Army exists, danger is around the corner.  !NLet's fight together til the end to vanquish evil once and for all!",
+  "max": 300,
+  "tr": "Jejeje, sí lo fui.!NEn fin... Bienvenido a la Guardia Real, joven.!NMientras exista el Ejército Oscuro, el peligro acecha a la vuelta de la esquina.  !N¡Luchemos juntos hasta el final para vencer al mal de una vez por todas!"
+ },
+ {
+  "i": 836,
+  "en": "Yes sir!  I will do all that I can.!NHowever I have a question...  in your victories, did you ever face the Dark Lord? !NCould you tell me some details?",
+  "max": 228,
+  "tr": "¡Sí, señor!  Haré todo lo que pueda.!NSin embargo, tengo una pregunta...  en sus victorias, ¿enfrentó alguna vez al Señor Oscuro? !N¿Podría darme algunos detalles?"
+ },
+ {
+  "i": 837,
+  "en": "Dark Lord you say?  Details?",
+  "max": 42,
+  "tr": "¿Señor Oscuro, dices?  ¿Detalles?"
+ },
+ {
+  "i": 838,
+  "en": "HEY!  Just who do you think you're asking those questions to!",
+  "max": 91,
+  "tr": "¡OYE!  ¡¿A quién crees que le haces esas preguntas?!"
+ },
+ {
+  "i": 839,
+  "en": "It's okay, Chael.!NYoung lad, I'm not sure what you're asking, !Nbut this expedition was meant to defeat the majority of the Dark Army.!NWhile we did defeat some Dark Captains and Commanders,!NI am certain the top leader was not present.!NAs a matter of fact, the purpose of my return was to bolster our ranks !Nand seek out this leader, or \"Dark Lord\".",
+  "max": 529,
+  "tr": "Está bien, Chael.!NJoven, no estoy seguro de qué preguntas, !Npero esta expedición tenía como fin derrotar a la mayor parte del Ejército Oscuro.!NSi bien derrotamos a algunos Capitanes y Comandantes Oscuros,!Nestoy seguro de que el líder supremo no estaba presente.!NDe hecho, el propósito de mi regreso era reforzar nuestras filas !Ny buscar a este líder, o \"Señor Oscuro\"."
+ },
+ {
+  "i": 840,
+  "en": "Ah... I see.!NIf it's ok, I would like to join your next expedition.",
+  "max": 102,
+  "tr": "Ah... ya veo.!NSi no hay problema, me gustaría unirme a su próxima expedición."
+ },
+ {
+  "i": 841,
+  "en": "Ugh.. I return home and all I hear is more war talk?!?!NLet me rest!!",
+  "max": 103,
+  "tr": "Ugh.. ¿regreso a casa y todo lo que oigo es más charla de guerra?!?!N¡¡Déjenme descansar!!"
+ },
+ {
+  "i": 842,
+  "en": "Yes, resting is important!!NLet's stop here... we'll discuss the rest next time.",
+  "max": 120,
+  "tr": "Sí, ¡descansar es importante!!NDetengámonos aquí... el resto lo discutiremos la próxima vez."
+ },
+ {
+  "i": 843,
+  "en": "Yes, resting is important!!NLet's stop here... we'll discuss the rest next time.",
+  "max": 120,
+  "tr": "Sí, ¡descansar es importante!!NDetengámonos aquí... el resto lo discutiremos la próxima vez."
+ },
+ {
+  "i": 844,
+  "en": "!C!cFFFF00- 3 days later-",
+  "max": 37,
+  "tr": "!C!cFFFF00- 3 días después-"
+ },
+ {
+  "i": 845,
+  "en": "Hmmm... The meeting time for the Commander's meeting !Nwas 20 minutes ago...!NWhere is everyone?  ",
+  "max": 147,
+  "tr": "Hmmm... La hora de la reunión de Comandantes !Nfue hace 20 minutos...!N¿Dónde está todo el mundo?  "
+ },
+ {
+  "i": 846,
+  "en": "I will go find out.",
+  "max": 31,
+  "tr": "Iré a averiguarlo."
+ },
+ {
+  "i": 847,
+  "en": "Wait..",
+  "max": 18,
+  "tr": "Espera.."
+ },
+ {
+  "i": 848,
+  "en": "Commander Chael, I have something to discuss with you.!NHmm.. Adas, was it? !NPlease find Ecne and Morpice, and tell them to join us.",
+  "max": 199,
+  "tr": "Comandante Chael, tengo algo que discutir con usted.!NHmm.. ¿Adas, era? !NPor favor, busca a Ecne y a Morpice, y diles que se unan a nosotros."
+ },
+ {
+  "i": 849,
+  "en": "Ah... yes sir.",
+  "max": 26,
+  "tr": "Ah... sí, señor."
+ },
+ {
+  "i": 850,
+  "en": "Oh.. Morpice is going to be hard to find, I suggest finding General Ecne first and asking her where he is. ",
+  "max": 160,
+  "tr": "Oh.. Morpice será difícil de encontrar, te sugiero buscar primero a la General Ecne y preguntarle dónde está. "
+ },
+ {
+  "i": 851,
+  "en": "General Ecne, why aren't you at the Commander's meeting?!NDidn't you get the memo?",
+  "max": 123,
+  "tr": "General Ecne, ¿por qué no está en la reunión de Comandantes?!N¿No recibió el aviso?"
+ },
+ {
+  "i": 852,
+  "en": "Wha... who are you?",
+  "max": 31,
+  "tr": "Q-qué... ¿quién eres?"
+ },
+ {
+  "i": 853,
+  "en": "The new recruit.!NThe name is Adas. ",
+  "max": 54,
+  "tr": "El nuevo recluta.!NMi nombre es Adas. "
+ },
+ {
+  "i": 854,
+  "en": "Ah... the new kid.",
+  "max": 30,
+  "tr": "Ah... el chico nuevo."
+ },
+ {
+  "i": 855,
+  "en": "General Lu is waiting for you in the war room.",
+  "max": 69,
+  "tr": "El General Lu la espera en la sala de guerra."
+ },
+ {
+  "i": 856,
+  "en": "I said OKAY!",
+  "max": 24,
+  "tr": "¡Dije que BUENO!"
+ },
+ {
+  "i": 857,
+  "en": "Oh and could you tell me where I can find General Morpice?",
+  "max": 87,
+  "tr": "Ah, y ¿podría decirme dónde puedo encontrar al General Morpice?"
+ },
+ {
+  "i": 858,
+  "en": "Beats me.!NProbably hiding deep in the woods somewhere, studying magic!",
+  "max": 106,
+  "tr": "Ni idea.!N¡Probablemente escondido en lo profundo del bosque estudiando magia!"
+ },
+ {
+  "i": 859,
+  "en": "General Ecne!",
+  "max": 25,
+  "tr": "¡General Ecne!"
+ },
+ {
+  "i": 860,
+  "en": "What do you guys want now?!NRunning around together like that.",
+  "max": 93,
+  "tr": "¿Qué quieren ahora?!NAndando juntos de un lado a otro así."
+ },
+ {
+  "i": 861,
+  "en": "Would you happen to know where my dad, Morpice is?",
+  "max": 75,
+  "tr": "¿Por casualidad sabría dónde está mi papá, Morpice?"
+ },
+ {
+  "i": 862,
+  "en": "Don't ask me...!NI haven't seen him since my return from the expedition.",
+  "max": 108,
+  "tr": "No me preguntes...!NNo lo he visto desde que volví de la expedición."
+ }
+]

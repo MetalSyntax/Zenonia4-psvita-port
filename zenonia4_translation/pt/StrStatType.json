@@ -1,0 +1,224 @@
+[
+ {
+  "i": 0,
+  "en": "Strength",
+  "max": 20,
+  "tr": "Força"
+ },
+ {
+  "i": 1,
+  "en": "Dexterity",
+  "max": 21,
+  "tr": "Destreza"
+ },
+ {
+  "i": 2,
+  "en": "Constitution",
+  "max": 24,
+  "tr": "Constituição"
+ },
+ {
+  "i": 3,
+  "en": "Intelligence",
+  "max": 24,
+  "tr": "Inteligência"
+ },
+ {
+  "i": 4,
+  "en": "Attack",
+  "max": 18,
+  "tr": "Ataque"
+ },
+ {
+  "i": 5,
+  "en": "Defence",
+  "max": 19,
+  "tr": "Defesa"
+ },
+ {
+  "i": 6,
+  "en": "Hit",
+  "max": 15,
+  "tr": "Precisão"
+ },
+ {
+  "i": 7,
+  "en": "Evasion",
+  "max": 19,
+  "tr": "Esquiva"
+ },
+ {
+  "i": 8,
+  "en": "Crit Rating",
+  "max": 23,
+  "tr": "Taxa crítica"
+ },
+ {
+  "i": 9,
+  "en": "Crit Dmg",
+  "max": 20,
+  "tr": "Dano crítico"
+ },
+ {
+  "i": 10,
+  "en": "Crit Evasion",
+  "max": 24,
+  "tr": "Esquiva crítica"
+ },
+ {
+  "i": 11,
+  "en": "Max HP",
+  "max": 18,
+  "tr": "HP máx."
+ },
+ {
+  "i": 12,
+  "en": "Max SP",
+  "max": 18,
+  "tr": "SP máx."
+ },
+ {
+  "i": 13,
+  "en": "Fire Attack",
+  "max": 23,
+  "tr": "Ataque de fogo"
+ },
+ {
+  "i": 14,
+  "en": "Frost Attack",
+  "max": 24,
+  "tr": "Ataque de gelo"
+ },
+ {
+  "i": 15,
+  "en": "Holy Attack",
+  "max": 23,
+  "tr": "Ataque sagrado"
+ },
+ {
+  "i": 16,
+  "en": "Dark Attack",
+  "max": 23,
+  "tr": "Ataque sombrio"
+ },
+ {
+  "i": 17,
+  "en": "Fire Resist",
+  "max": 23,
+  "tr": "Resist. a fogo"
+ },
+ {
+  "i": 18,
+  "en": "Frost Resist",
+  "max": 24,
+  "tr": "Resist. a gelo"
+ },
+ {
+  "i": 19,
+  "en": "Holy Resist",
+  "max": 23,
+  "tr": "Resist. sagrada"
+ },
+ {
+  "i": 20,
+  "en": "Dark Resist",
+  "max": 23,
+  "tr": "Resist. sombria"
+ },
+ {
+  "i": 21,
+  "en": "Total Damage",
+  "max": 24,
+  "tr": "Dano total"
+ },
+ {
+  "i": 22,
+  "en": "Crit Damage",
+  "max": 23,
+  "tr": "Dano crítico"
+ },
+ {
+  "i": 23,
+  "en": "SP Consume",
+  "max": 22,
+  "tr": "Consumo de SP"
+ },
+ {
+  "i": 24,
+  "en": "HP Recover",
+  "max": 22,
+  "tr": "Recuperar HP"
+ },
+ {
+  "i": 25,
+  "en": "SP Recover",
+  "max": 22,
+  "tr": "Recuperar SP"
+ },
+ {
+  "i": 26,
+  "en": "Skill Cooldown",
+  "max": 26,
+  "tr": "Recarga"
+ },
+ {
+  "i": 27,
+  "en": "Range Increase",
+  "max": 26,
+  "tr": "Aumento de alcance"
+ },
+ {
+  "i": 28,
+  "en": "Potion Effect",
+  "max": 25,
+  "tr": "Efeito de poção"
+ },
+ {
+  "i": 29,
+  "en": "HP SP Recover",
+  "max": 25,
+  "tr": "Recuperar HP/SP"
+ },
+ {
+  "i": 30,
+  "en": "HP Absorb",
+  "max": 21,
+  "tr": "Absorver HP"
+ },
+ {
+  "i": 31,
+  "en": "SP Absorb",
+  "max": 21,
+  "tr": "Absorver SP"
+ },
+ {
+  "i": 32,
+  "en": "Reflect",
+  "max": 19,
+  "tr": "Refletir"
+ },
+ {
+  "i": 33,
+  "en": "Movement Speed",
+  "max": 26,
+  "tr": "Vel. de movimento"
+ },
+ {
+  "i": 34,
+  "en": "Item Drop",
+  "max": 21,
+  "tr": "Drop de itens"
+ },
+ {
+  "i": 35,
+  "en": "Gold Drop",
+  "max": 21,
+  "tr": "Drop de ouro"
+ },
+ {
+  "i": 36,
+  "en": "All Stat",
+  "max": 20,
+  "tr": "Todos atributos"
+ }
+]

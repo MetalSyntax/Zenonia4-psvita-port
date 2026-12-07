@@ -1,0 +1,320 @@
+[
+ {
+  "i": 0,
+  "en": "Strength",
+  "max": 20,
+  "tr": "Força"
+ },
+ {
+  "i": 1,
+  "en": "Dexterity",
+  "max": 21,
+  "tr": "Destreza"
+ },
+ {
+  "i": 2,
+  "en": "Constitution",
+  "max": 24,
+  "tr": "Constituição"
+ },
+ {
+  "i": 3,
+  "en": "Intelligence",
+  "max": 24,
+  "tr": "Inteligência"
+ },
+ {
+  "i": 4,
+  "en": "Armor Rating",
+  "max": 24,
+  "tr": "Armadura"
+ },
+ {
+  "i": 5,
+  "en": "Attack",
+  "max": 18,
+  "tr": "Ataque"
+ },
+ {
+  "i": 6,
+  "en": "Defense",
+  "max": 19,
+  "tr": "Defesa"
+ },
+ {
+  "i": 7,
+  "en": "Hit",
+  "max": 15,
+  "tr": "Precisão"
+ },
+ {
+  "i": 8,
+  "en": "Evasion",
+  "max": 19,
+  "tr": "Esquiva"
+ },
+ {
+  "i": 9,
+  "en": "Crit Rating",
+  "max": 23,
+  "tr": "Taxa crítica"
+ },
+ {
+  "i": 10,
+  "en": "Crit Damage",
+  "max": 23,
+  "tr": "Dano crítico"
+ },
+ {
+  "i": 11,
+  "en": "HP SP Recover",
+  "max": 25,
+  "tr": "Recuperar HP/SP"
+ },
+ {
+  "i": 12,
+  "en": "Potion Effect",
+  "max": 25,
+  "tr": "Efeito de poção"
+ },
+ {
+  "i": 13,
+  "en": "During Crit",
+  "max": 23,
+  "tr": "Ao acertar crítico"
+ },
+ {
+  "i": 14,
+  "en": "During Hit",
+  "max": 22,
+  "tr": "Ao acertar"
+ },
+ {
+  "i": 15,
+  "en": "STR per Crit",
+  "max": 24,
+  "tr": "FOR por crítico"
+ },
+ {
+  "i": 16,
+  "en": "STR per Defense",
+  "max": 27,
+  "tr": "FOR por defesa"
+ },
+ {
+  "i": 17,
+  "en": "STR per HP",
+  "max": 22,
+  "tr": "FOR por HP"
+ },
+ {
+  "i": 18,
+  "en": "DEX per Attack",
+  "max": 26,
+  "tr": "DES por ataque"
+ },
+ {
+  "i": 19,
+  "en": "DEX per Crit",
+  "max": 24,
+  "tr": "DES por crítico"
+ },
+ {
+  "i": 20,
+  "en": "DEX per Evasion",
+  "max": 27,
+  "tr": "DES por esquiva"
+ },
+ {
+  "i": 21,
+  "en": "CON per Attack",
+  "max": 26,
+  "tr": "CON por ataque"
+ },
+ {
+  "i": 22,
+  "en": "CON per Crit",
+  "max": 24,
+  "tr": "CON por crítico"
+ },
+ {
+  "i": 23,
+  "en": "INT per Attack",
+  "max": 26,
+  "tr": "INT por ataque"
+ },
+ {
+  "i": 24,
+  "en": "INT per Evasion",
+  "max": 27,
+  "tr": "INT por esquiva"
+ },
+ {
+  "i": 25,
+  "en": "INT per SP",
+  "max": 22,
+  "tr": "INT por SP"
+ },
+ {
+  "i": 26,
+  "en": "Nonstop Crit",
+  "max": 24,
+  "tr": "Crítico contínuo"
+ },
+ {
+  "i": 27,
+  "en": "Temptation",
+  "max": 22,
+  "tr": "Tentação"
+ },
+ {
+  "i": 28,
+  "en": "Summon",
+  "max": 18,
+  "tr": "Invocar"
+ },
+ {
+  "i": 29,
+  "en": "Random Transport",
+  "max": 28,
+  "tr": "Teleporte aleatório"
+ },
+ {
+  "i": 30,
+  "en": "Projectile",
+  "max": 22,
+  "tr": "Projétil"
+ },
+ {
+  "i": 31,
+  "en": "SP Convert",
+  "max": 22,
+  "tr": "Converter SP"
+ },
+ {
+  "i": 32,
+  "en": "HP Recover",
+  "max": 22,
+  "tr": "Recuperar HP"
+ },
+ {
+  "i": 33,
+  "en": "Special Summon",
+  "max": 26,
+  "tr": "Invocação especial"
+ },
+ {
+  "i": 34,
+  "en": "Instant Transport",
+  "max": 29,
+  "tr": "Teleporte instantâneo"
+ },
+ {
+  "i": 35,
+  "en": "Skill Repeat",
+  "max": 24,
+  "tr": "Repetir habilidade"
+ },
+ {
+  "i": 36,
+  "en": "Skill Repeat Move",
+  "max": 29,
+  "tr": "Repetir hab. ao mover"
+ },
+ {
+  "i": 37,
+  "en": "Skill Repeat Direction key",
+  "max": 39,
+  "tr": "Repetir hab. com direção"
+ },
+ {
+  "i": 38,
+  "en": "Attack Range",
+  "max": 24,
+  "tr": "Alcance de ataque"
+ },
+ {
+  "i": 39,
+  "en": "Always Active Skill",
+  "max": 31,
+  "tr": "Habilidade sempre ativa"
+ },
+ {
+  "i": 40,
+  "en": "Mine Projectile",
+  "max": 27,
+  "tr": "Projétil mina"
+ },
+ {
+  "i": 41,
+  "en": "Temptation Explosion",
+  "max": 32,
+  "tr": "Explosão de tentação"
+ },
+ {
+  "i": 42,
+  "en": "Lightning",
+  "max": 21,
+  "tr": "Raio"
+ },
+ {
+  "i": 43,
+  "en": "Speed Escape",
+  "max": 24,
+  "tr": "Fuga veloz"
+ },
+ {
+  "i": 44,
+  "en": "Invisible Escape",
+  "max": 28,
+  "tr": "Fuga invisível"
+ },
+ {
+  "i": 45,
+  "en": "Instant Return",
+  "max": 26,
+  "tr": "Retorno instantâneo"
+ },
+ {
+  "i": 46,
+  "en": "Skill Transport",
+  "max": 27,
+  "tr": "Teleporte de habilidade"
+ },
+ {
+  "i": 47,
+  "en": "Call",
+  "max": 16,
+  "tr": "Chamar"
+ },
+ {
+  "i": 48,
+  "en": "Pull",
+  "max": 16,
+  "tr": "Puxar"
+ },
+ {
+  "i": 49,
+  "en": "Skill Repeat Projectile",
+  "max": 35,
+  "tr": "Repetir projétil"
+ },
+ {
+  "i": 50,
+  "en": "Touch Projectile",
+  "max": 28,
+  "tr": "Projétil por toque"
+ },
+ {
+  "i": 51,
+  "en": "Target Effect",
+  "max": 25,
+  "tr": "Efeito no alvo"
+ },
+ {
+  "i": 52,
+  "en": "Electric Projectile",
+  "max": 31,
+  "tr": "Projétil elétrico"
+ }
+]

@@ -1,0 +1,566 @@
+[
+ {
+  "i": 0,
+  "en": "Combine normal attack with skill abilities to create unique combos.",
+  "max": 100,
+  "tr": "Combina el ataque normal con habilidades para crear combos únicos."
+ },
+ {
+  "i": 1,
+  "en": "ATT (attack power) increases level of damage inflictable.",
+  "max": 85,
+  "tr": "ATT (poder de ataque) aumenta el daño que puedes infligir."
+ },
+ {
+  "i": 2,
+  "en": "HIT rating increases chances of landing a successful hit.",
+  "max": 85,
+  "tr": "HIT (precisión) aumenta la probabilidad de acertar un golpe."
+ },
+ {
+  "i": 3,
+  "en": "CRI (critical hit) increases chance of performing a critical hit.",
+  "max": 97,
+  "tr": "CRI (golpe crítico) aumenta la probabilidad de asestar un crítico."
+ },
+ {
+  "i": 4,
+  "en": "DEF (defense) decreases damage taken.",
+  "max": 55,
+  "tr": "DEF (defensa) reduce el daño recibido."
+ },
+ {
+  "i": 5,
+  "en": "EVA (evasion) increases chance of evading an attack.",
+  "max": 78,
+  "tr": "EVA (evasión) aumenta la probabilidad de esquivar un ataque."
+ },
+ {
+  "i": 6,
+  "en": "Skills are categorized in to ACTIVE, PASSIVE and BUFFs.",
+  "max": 82,
+  "tr": "Las habilidades se dividen en ACTIVAS, PASIVAS y MEJORAS."
+ },
+ {
+  "i": 7,
+  "en": "FIRE attack - chance of inflicting bleeding damage on hit.",
+  "max": 87,
+  "tr": "Ataque de FUEGO: puede causar daño por sangrado al golpear."
+ },
+ {
+  "i": 8,
+  "en": "FROST attack - chance of inflicting slowing effect on hit.",
+  "max": 87,
+  "tr": "Ataque de ESCARCHA: puede causar ralentización al golpear."
+ },
+ {
+  "i": 9,
+  "en": "HOLY attack - chance of stun on hit.",
+  "max": 54,
+  "tr": "Ataque SAGRADO: puede aturdir al golpear."
+ },
+ {
+  "i": 10,
+  "en": "SHADOW attack - chance of inflicting confusion on hit.",
+  "max": 81,
+  "tr": "Ataque de SOMBRA: puede causar confusión al golpear."
+ },
+ {
+  "i": 11,
+  "en": "Items have 6 classes: Normal, Magic, Rare, Epic, Unique and Legendary.",
+  "max": 105,
+  "tr": "Los objetos tienen 6 clases: Normal, Mágico, Raro, Épico, Único y Legendario."
+ },
+ {
+  "i": 12,
+  "en": "Set items include Weapon, Helmet and Armor.",
+  "max": 64,
+  "tr": "Los conjuntos incluyen Arma, Casco y Armadura."
+ },
+ {
+  "i": 13,
+  "en": "Zenonia 4 has special item drops in Hard and Hell modes.",
+  "max": 84,
+  "tr": "Zenonia 4 tiene botín especial en los modos Difícil e Infierno."
+ },
+ {
+  "i": 14,
+  "en": "Equipped Skill stone(s) will be destroyed when Rune stone is changed.",
+  "max": 103,
+  "tr": "Las Piedras de habilidad equipadas se destruyen al cambiar la Piedra rúnica."
+ },
+ {
+  "i": 15,
+  "en": "Magic Dust increases chances of a successful Combine or Enchant.",
+  "max": 96,
+  "tr": "El Polvo mágico aumenta la probabilidad de éxito al Combinar o Encantar."
+ },
+ {
+  "i": 16,
+  "en": "Sheathe Stones can be used to increase an item's attributes.",
+  "max": 90,
+  "tr": "Las Piedras de engaste sirven para mejorar los atributos de un objeto."
+ },
+ {
+  "i": 17,
+  "en": "Applying a new Sheathe stone will remove previous stone's effects.",
+  "max": 99,
+  "tr": "Aplicar una nueva Piedra de engaste elimina los efectos de la anterior."
+ },
+ {
+  "i": 18,
+  "en": "All quests are completed in Hell mode, and is free to roam.",
+  "max": 88,
+  "tr": "En el modo Infierno todas las misiones están completas y puedes explorar libremente."
+ },
+ {
+  "i": 19,
+  "en": "Mining nodes from new areas have different types of ores.",
+  "max": 85,
+  "tr": "Las vetas de las zonas nuevas tienen distintos tipos de minerales."
+ },
+ {
+  "i": 20,
+  "en": "Time passes while conversing with NPCs as well as map views.",
+  "max": 90,
+  "tr": "El tiempo pasa mientras hablas con NPC y miras el mapa."
+ },
+ {
+  "i": 21,
+  "en": "Food and potions can only be used again after the cooldown time.",
+  "max": 96,
+  "tr": "La comida y las pociones solo se pueden volver a usar tras el enfriamiento."
+ },
+ {
+  "i": 22,
+  "en": "Staying at the inn will replenish your HP and SP.",
+  "max": 73,
+  "tr": "Descansar en la posada repone tu HP y SP."
+ },
+ {
+  "i": 23,
+  "en": "Certain maps require stones to be places on top of switches to pass.",
+  "max": 102,
+  "tr": "Algunos mapas requieren poner piedras sobre interruptores para pasar."
+ },
+ {
+  "i": 24,
+  "en": "C.DMG (critical damage) only occurs during a critical hit.",
+  "max": 87,
+  "tr": "C.DMG (daño crítico) solo se aplica en un golpe crítico."
+ },
+ {
+  "i": 25,
+  "en": "Use Dash to avoid traps and monsters.",
+  "max": 55,
+  "tr": "Usa la Embestida para evitar trampas y monstruos."
+ },
+ {
+  "i": 26,
+  "en": "Gold is automatically collected as you defeat an enemy.",
+  "max": 82,
+  "tr": "El oro se recoge automáticamente al derrotar a un enemigo."
+ },
+ {
+  "i": 27,
+  "en": "Acquire Legendary items in the The ABYSS.",
+  "max": 61,
+  "tr": "Consigue objetos Legendarios en The ABYSS."
+ },
+ {
+  "i": 28,
+  "en": "Origin of Life allows resurrection without penalty.",
+  "max": 76,
+  "tr": "Origin of Life permite resucitar sin penalización."
+ },
+ {
+  "i": 29,
+  "en": "You cannot save or use teleport scrolls in boss rooms.",
+  "max": 81,
+  "tr": "No puedes guardar ni usar pergaminos de teletransporte en salas de jefes."
+ },
+ {
+  "i": 30,
+  "en": "Home Portal must be designated before using Teleport Scrolls.",
+  "max": 91,
+  "tr": "Debes fijar el Portal al hogar antes de usar Pergaminos de teletransporte."
+ },
+ {
+  "i": 31,
+  "en": "Excessive play can be harmful.",
+  "max": 45,
+  "tr": "Jugar en exceso puede ser perjudicial."
+ },
+ {
+  "i": 32,
+  "en": "PVP victories yield a chance at special items.",
+  "max": 69,
+  "tr": "Ganar en PVP da la posibilidad de obtener objetos especiales."
+ },
+ {
+  "i": 33,
+  "en": "Bosses are more resistant to elemental attacks.",
+  "max": 70,
+  "tr": "Los jefes resisten más los ataques elementales."
+ },
+ {
+  "i": 34,
+  "en": "HP and SP slowly recovers with time.",
+  "max": 54,
+  "tr": "El HP y el SP se recuperan poco a poco con el tiempo."
+ },
+ {
+  "i": 35,
+  "en": "Rock puzzles require a bit(?) of brainpower to solve.",
+  "max": 79,
+  "tr": "Los acertijos de rocas requieren un poco(?) de ingenio."
+ },
+ {
+  "i": 36,
+  "en": "Random containers may have items once broken.",
+  "max": 67,
+  "tr": "Algunos contenedores pueden tener objetos al romperlos."
+ },
+ {
+  "i": 37,
+  "en": "Anya's sync gauge charges as you defeat enemies.",
+  "max": 72,
+  "tr": "La barra de sincronía de Anya se carga al derrotar enemigos."
+ },
+ {
+  "i": 38,
+  "en": "A hammer icon will blink near an item with low durability.",
+  "max": 87,
+  "tr": "Un icono de martillo parpadea junto a un objeto con poca durabilidad."
+ },
+ {
+  "i": 39,
+  "en": "Certain areas will have different entrances and exits.",
+  "max": 81,
+  "tr": "Algunas zonas tienen entradas y salidas diferentes."
+ },
+ {
+  "i": 40,
+  "en": "Monsters may run away when low in HP.",
+  "max": 55,
+  "tr": "Los monstruos pueden huir cuando tienen poco HP."
+ },
+ {
+  "i": 41,
+  "en": "Monsters may call for backup in an emergency.",
+  "max": 67,
+  "tr": "Los monstruos pueden pedir refuerzos en una emergencia."
+ },
+ {
+  "i": 42,
+  "en": "Some monsters have elemental attacks.",
+  "max": 55,
+  "tr": "Algunos monstruos tienen ataques elementales."
+ },
+ {
+  "i": 43,
+  "en": "When ensnared, you can't move until hit by an enemy.",
+  "max": 78,
+  "tr": "Si estás atrapado, no puedes moverte hasta que un enemigo te golpee."
+ },
+ {
+  "i": 44,
+  "en": "You can't move when stunned.",
+  "max": 42,
+  "tr": "No puedes moverte si estás aturdido."
+ },
+ {
+  "i": 45,
+  "en": "HP will slowly deplete in a bleeding state.",
+  "max": 64,
+  "tr": "El HP baja poco a poco mientras sangras."
+ },
+ {
+  "i": 46,
+  "en": "You can't dash when affected with Slow.",
+  "max": 58,
+  "tr": "No puedes usar la Embestida si sufres Lentitud."
+ },
+ {
+  "i": 47,
+  "en": "The Dark Merchant only appears at certain times.",
+  "max": 72,
+  "tr": "El Mercader oscuro solo aparece a ciertas horas."
+ },
+ {
+  "i": 48,
+  "en": "Utilize the bank to free up bag space.",
+  "max": 57,
+  "tr": "Usa el banco para liberar espacio en la bolsa."
+ },
+ {
+  "i": 49,
+  "en": "Certain quests require you to complete specific obligations.",
+  "max": 90,
+  "tr": "Algunas misiones requieren cumplir objetivos específicos."
+ },
+ {
+  "i": 50,
+  "en": "NPCs with subquests are scattered throughout the map.",
+  "max": 79,
+  "tr": "Hay NPC con misiones secundarias repartidos por el mapa."
+ },
+ {
+  "i": 51,
+  "en": "Mining picks lose durability when used.",
+  "max": 58,
+  "tr": "Los picos de minería pierden durabilidad al usarlos."
+ },
+ {
+  "i": 52,
+  "en": "A balanced distribution of stat points make for a well rounded fighter.",
+  "max": 106,
+  "tr": "Repartir bien los puntos de atributo crea un luchador equilibrado."
+ },
+ {
+  "i": 53,
+  "en": "The Dark Merchant sells rare items and appears at special times.",
+  "max": 96,
+  "tr": "El Mercader oscuro vende objetos raros y aparece en momentos especiales."
+ },
+ {
+  "i": 54,
+  "en": "Make sure to stock up on potions before entering a boss room.",
+  "max": 91,
+  "tr": "Abastécete de pociones antes de entrar a una sala de jefe."
+ },
+ {
+  "i": 55,
+  "en": "Two way portals allow for easy movement between long distances.",
+  "max": 94,
+  "tr": "Los Portales de ida y vuelta facilitan viajar grandes distancias."
+ },
+ {
+  "i": 56,
+  "en": "There are separate skills for Questing and PVP.",
+  "max": 70,
+  "tr": "Hay habilidades separadas para las misiones y para el PVP."
+ },
+ {
+  "i": 57,
+  "en": "Don't forget to reset portal home when entering a new town.",
+  "max": 88,
+  "tr": "Recuerda reasignar el portal al hogar al llegar a un pueblo nuevo."
+ },
+ {
+  "i": 58,
+  "en": "Combined items have higher stats than normal ones.",
+  "max": 75,
+  "tr": "Los objetos combinados tienen mejores atributos que los normales."
+ },
+ {
+  "i": 59,
+  "en": "Don't forget to manage your inventory periodically!",
+  "max": 76,
+  "tr": "No olvides ordenar tu inventario de vez en cuando."
+ },
+ {
+  "i": 60,
+  "en": "You can buy a new Mining Pick from the item shop if it gets destroyed.",
+  "max": 105,
+  "tr": "Si se te rompe el Pico de minería, puedes comprar otro en la tienda de objetos."
+ },
+ {
+  "i": 61,
+  "en": "PVP and The ABYSS can be access at anytime from the status menu.",
+  "max": 96,
+  "tr": "Puedes entrar al PVP y a The ABYSS en cualquier momento desde el menú de estado."
+ },
+ {
+  "i": 62,
+  "en": "Destroyed items lose some of the durability when repaired.",
+  "max": 87,
+  "tr": "Los objetos destruidos pierden algo de durabilidad al repararlos."
+ },
+ {
+  "i": 63,
+  "en": "Legendary monsters may randomly appear.",
+  "max": 58,
+  "tr": "Pueden aparecer monstruos legendarios al azar."
+ },
+ {
+  "i": 64,
+  "en": "Defeating Legendary monsters yield higher EXP.",
+  "max": 69,
+  "tr": "Derrotar monstruos legendarios da más EXP."
+ },
+ {
+  "i": 65,
+  "en": "Monsters have a variety of skills, including hiding, teleporting, recovering and defending.",
+  "max": 136,
+  "tr": "Los monstruos tienen varias habilidades: ocultarse, teletransportarse, curarse y defenderse."
+ },
+ {
+  "i": 66,
+  "en": "EXP reward will vary accordingly depending on the floor in Den of Trials.",
+  "max": 109,
+  "tr": "La EXP obtenida varía según el piso del Den of Trials."
+ },
+ {
+  "i": 67,
+  "en": "Clearing all floors of the Den of Trials will grant a reward.",
+  "max": 91,
+  "tr": "Superar todos los pisos del Den of Trials otorga una recompensa."
+ },
+ {
+  "i": 68,
+  "en": "Visit an Elementalist when Fairy's sync gauge is full to extract a Runestone.",
+  "max": 115,
+  "tr": "Visita a un Elementalista cuando la barra de sincronía del hada esté llena para extraer una Piedra rúnica."
+ },
+ {
+  "i": 69,
+  "en": "Elemental Stones are split into Runestones and Skillstones.",
+  "max": 88,
+  "tr": "Las Piedras elementales se dividen en Piedras rúnicas y Piedras de habilidad."
+ },
+ {
+  "i": 70,
+  "en": "Elemental Stone attributes vary depending on the Anya's level when extracting.",
+  "max": 117,
+  "tr": "Los atributos de la Piedra elemental dependen del nivel de Anya al extraerla."
+ },
+ {
+  "i": 71,
+  "en": "Skill level of skill stones are determined when extracted via elementalist.",
+  "max": 112,
+  "tr": "El nivel de las Piedras de habilidad se fija al extraerlas con el elementalista."
+ },
+ {
+  "i": 72,
+  "en": "Stone of Awakening allows Elemental stone extraction regardless of sync gauge.",
+  "max": 117,
+  "tr": "La Piedra del despertar permite extraer Piedras elementales sin importar la sincronía."
+ },
+ {
+  "i": 73,
+  "en": "Use Anya's skill stones for buffs and higher stats.",
+  "max": 76,
+  "tr": "Usa las Piedras de habilidad de Anya para obtener mejoras y más atributos."
+ },
+ {
+  "i": 74,
+  "en": "Acquire titles by clearing special hidden missions.",
+  "max": 76,
+  "tr": "Consigue títulos completando misiones ocultas especiales."
+ },
+ {
+  "i": 75,
+  "en": "Hidden treasure boxes are scattered throughout the map.",
+  "max": 82,
+  "tr": "Hay cofres del tesoro ocultos repartidos por el mapa."
+ },
+ {
+  "i": 76,
+  "en": "Clear Hard Mode to unlock a new ending.",
+  "max": 58,
+  "tr": "Supera el Modo Difícil para desbloquear un nuevo final."
+ },
+ {
+  "i": 77,
+  "en": "Collect all pieces of a set for a powerful buff.",
+  "max": 72,
+  "tr": "Reúne todas las piezas de un conjunto para una mejora poderosa."
+ },
+ {
+  "i": 78,
+  "en": "Use of 'Dragon Breath' item will increase an item's refinement by 3.",
+  "max": 102,
+  "tr": "Usar el objeto 'Aliento de dragón' sube 3 el refinado de un objeto."
+ },
+ {
+  "i": 79,
+  "en": "Use 'Two Way Portal' to instantly travel to town.",
+  "max": 73,
+  "tr": "Usa el 'Portal de ida y vuelta' para viajar al instante al pueblo."
+ },
+ {
+  "i": 80,
+  "en": "Equipment repair can be done anytime in EQUIP screen.",
+  "max": 79,
+  "tr": "Puedes reparar el equipo en cualquier momento en la pantalla EQUIPAR."
+ },
+ {
+  "i": 81,
+  "en": "Different regions have different types of mining ore.",
+  "max": 79,
+  "tr": "Cada región tiene distintos tipos de mineral."
+ },
+ {
+  "i": 82,
+  "en": "Extract more powerful skill stones as Anya levels up.",
+  "max": 79,
+  "tr": "Extrae Piedras de habilidad más poderosas a medida que Anya sube de nivel."
+ },
+ {
+  "i": 83,
+  "en": "Lower level monsters yield lower experience.",
+  "max": 66,
+  "tr": "Los monstruos de nivel bajo dan menos experiencia."
+ },
+ {
+  "i": 84,
+  "en": "Higher level monsters have a higher chance of resisting attacks.",
+  "max": 96,
+  "tr": "Los monstruos de nivel alto tienen más probabilidad de resistir ataques."
+ },
+ {
+  "i": 85,
+  "en": "Refine items at the Blacksmith for a chance at a performance boost.",
+  "max": 100,
+  "tr": "Refina objetos con el Herrero para intentar mejorar su rendimiento."
+ },
+ {
+  "i": 86,
+  "en": "Special maps have scenarios that prevent entry to other areas.",
+  "max": 93,
+  "tr": "Los mapas especiales tienen escenarios que impiden entrar a otras zonas."
+ },
+ {
+  "i": 87,
+  "en": "Completing subquests will assist greatly in completing the game.",
+  "max": 96,
+  "tr": "Completar misiones secundarias ayuda mucho a terminar el juego."
+ },
+ {
+  "i": 88,
+  "en": "Certain parts of the story will involve traveling without the fairy.",
+  "max": 102,
+  "tr": "En algunas partes de la historia viajarás sin el hada."
+ },
+ {
+  "i": 89,
+  "en": "There are class specific charge and dash special attacks.",
+  "max": 85,
+  "tr": "Cada clase tiene sus propios ataques especiales cargado y de embestida."
+ },
+ {
+  "i": 90,
+  "en": "Class specific special attacks consume a small amount of SP.",
+  "max": 90,
+  "tr": "Los ataques especiales de cada clase consumen un poco de SP."
+ },
+ {
+  "i": 91,
+  "en": "If you have too many items to carry, bag space extenders are available.",
+  "max": 106,
+  "tr": "Si llevas demasiados objetos, hay ampliaciones de espacio para la bolsa."
+ },
+ {
+  "i": 92,
+  "en": "Status healing potions cure all types of status ailments.",
+  "max": 85,
+  "tr": "Las pociones curativas de estado curan todo tipo de alteraciones."
+ },
+ {
+  "i": 93,
+  "en": "The Dark Merchant only appears at short times during the night.",
+  "max": 94,
+  "tr": "El Mercader oscuro solo aparece por breves momentos durante la noche."
+ }
+]

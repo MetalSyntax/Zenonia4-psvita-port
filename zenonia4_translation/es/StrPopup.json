@@ -1,0 +1,1700 @@
+[
+ {
+  "i": 0,
+  "en": "!C!cFFFFFFConnect to the network?!N(Standard data rates may apply)",
+  "max": 99,
+  "tr": "!C!cFFFFFF¿Conectarse a la red?!N(Pueden aplicar tarifas de datos)"
+ },
+ {
+  "i": 1,
+  "en": "!C!cFF2F2FNetwork connection failed.!N Please try again.",
+  "max": 84,
+  "tr": "!C!cFF2F2FFalló la conexión de red.!N Inténtalo de nuevo."
+ },
+ {
+  "i": 2,
+  "en": "!C!cFF2F2FThere is no saved game data.",
+  "max": 57,
+  "tr": "!C!cFF2F2FNo hay datos guardados."
+ },
+ {
+  "i": 3,
+  "en": "!C!cFFFFFFWill you upload your!N saved data to the server?!N!N!cFF0000The data will no longer be on your device.",
+  "max": 168,
+  "tr": "!C!cFFFFFF¿Subir tus!N datos guardados al servidor?!N!N!cFF0000Los datos ya no estarán en tu dispositivo."
+ },
+ {
+  "i": 4,
+  "en": "!C!cFFFFFFData upload successful.!NThe application will close.",
+  "max": 93,
+  "tr": "!C!cFFFFFFDatos subidos con éxito.!NLa aplicación se cerrará."
+ },
+ {
+  "i": 5,
+  "en": "!C!cFFFFFFData upload successful. ",
+  "max": 51,
+  "tr": "!C!cFFFFFFDatos subidos con éxito. "
+ },
+ {
+  "i": 6,
+  "en": "!C!cFFFFFFRetrieve saved data from server?!N!N!cFF2F2FOnce retrieved, data will be erased on server.",
+  "max": 150,
+  "tr": "!C!cFFFFFF¿Recuperar datos guardados del servidor?!N!N!cFF2F2FAl recuperarlos, se borrarán del servidor."
+ },
+ {
+  "i": 7,
+  "en": "!C!cFFFFFF!NData retrieval successful.!NApplication will now close.",
+  "max": 100,
+  "tr": "!C!cFFFFFF!NDatos recuperados con éxito.!NLa aplicación se cerrará."
+ },
+ {
+  "i": 8,
+  "en": "!C!cFF2F00Delete message?",
+  "max": 37,
+  "tr": "!C!cFF2F00¿Borrar mensaje?"
+ },
+ {
+  "i": 9,
+  "en": "!C!cFFFFFFMessage has been sent successfully.",
+  "max": 67,
+  "tr": "!C!cFFFFFFMensaje enviado con éxito."
+ },
+ {
+  "i": 10,
+  "en": "!C!cFFFFFFMesssage has been deleted.",
+  "max": 54,
+  "tr": "!C!cFFFFFFEl mensaje ha sido borrado."
+ },
+ {
+  "i": 11,
+  "en": "!C!cFFFFFFSuccessfully purchased.",
+  "max": 49,
+  "tr": "!C!cFFFFFFCompra realizada con éxito."
+ },
+ {
+  "i": 12,
+  "en": "!C!cFFFFFFThank you for your rating. Reward can be claimed at a town mailbox.",
+  "max": 115,
+  "tr": "!C!cFFFFFFGracias por tu calificación. Reclama la recompensa en un buzón del pueblo."
+ },
+ {
+  "i": 13,
+  "en": "!C!cFFFF00You have new mail. Mail can be checked via in-game mailbox.",
+  "max": 103,
+  "tr": "!C!cFFFF00Tienes correo nuevo. Revísalo en el buzón del juego."
+ },
+ {
+  "i": 14,
+  "en": "!C!cFFFFFFAttached gift has been moved to your inventory.",
+  "max": 85,
+  "tr": "!C!cFFFFFFEl regalo adjunto se movió a tu inventario."
+ },
+ {
+  "i": 15,
+  "en": "!C!cFF2F2FFood items cannot be gifted.",
+  "max": 57,
+  "tr": "!C!cFF2F2FLa comida no se puede regalar."
+ },
+ {
+  "i": 16,
+  "en": "!C!cFF2F2FThis item cannot be gifted.",
+  "max": 55,
+  "tr": "!C!cFF2F2FEste objeto no se puede regalar."
+ },
+ {
+  "i": 17,
+  "en": "!C!cFF2F2FUnrecognizable ID.",
+  "max": 42,
+  "tr": "!C!cFF2F2FID no reconocido."
+ },
+ {
+  "i": 18,
+  "en": "!CWould you like to purchase a !cFFFFFFStone of Awakening!cFFFFFF?!N",
+  "max": 102,
+  "tr": "!C¿Quieres comprar una !cFFFFFFPiedra del Despertar!cFFFFFF?!N"
+ },
+ {
+  "i": 19,
+  "en": "!C!cFFFFFFYou require a Stone of Aid.!N!cFFFFFFWould you like to purchase?!N",
+  "max": 114,
+  "tr": "!C!cFFFFFFNecesitas una Piedra de Ayuda.!N!cFFFFFF¿Quieres comprarla?!N"
+ },
+ {
+  "i": 20,
+  "en": "!C!cFFFFFFYou require a The ABYSS entry pass.!N!cFFFFFFWould you like to purchase?!N",
+  "max": 126,
+  "tr": "!C!cFFFFFFNecesitas un pase de entrada a The ABYSS.!N!cFFFFFF¿Quieres comprarlo?!N"
+ },
+ {
+  "i": 21,
+  "en": "!C!cFFFFFFThis requires an Origin of Life.!N!cFFFFFFWould you like to purchase?!N",
+  "max": 121,
+  "tr": "!C!cFFFFFFEsto requiere un Origen de la Vida.!N!cFFFFFF¿Quieres comprarlo?!N"
+ },
+ {
+  "i": 22,
+  "en": "!cFFFFFFGroup name has been created successfully.",
+  "max": 73,
+  "tr": "!cFFFFFFNombre de grupo creado con éxito."
+ },
+ {
+  "i": 23,
+  "en": "!cFFFFFFRetrieve Opponent data?!N!N(PVP Reward items will !cff1493not be received!cFFFFFF if bags are full.)!N",
+  "max": 165,
+  "tr": "!cFFFFFF¿Obtener datos del oponente?!N!N(Las recompensas PVP !cff1493no se recibirán!cFFFFFF si tu bolsa está llena.)!N"
+ },
+ {
+  "i": 24,
+  "en": "!C!cFFFFFFWould you like to register your current character to the server?",
+  "max": 111,
+  "tr": "!C!cFFFFFF¿Quieres registrar tu personaje actual en el servidor?"
+ },
+ {
+  "i": 25,
+  "en": "!C!cFFFFFFWould you like to update your character data?",
+  "max": 82,
+  "tr": "!C!cFFFFFF¿Quieres actualizar los datos de tu personaje?"
+ },
+ {
+  "i": 26,
+  "en": "!C!cFFFFFF[%s] Data has been updated.!N!NDownload opponent data?",
+  "max": 96,
+  "tr": "!C!cFFFFFFDatos de [%s] actualizados.!N!N¿Descargar datos del oponente?"
+ },
+ {
+  "i": 27,
+  "en": "!C!cFF0000Defeat!!N!cFFFFFFAdd opponent to revenge list? (Max 3)",
+  "max": 96,
+  "tr": "!C!cFF0000¡Derrota!!N!cFFFFFF¿Añadir oponente a la lista de venganza? (Máx. 3)"
+ },
+ {
+  "i": 28,
+  "en": "No saved data.",
+  "max": 26,
+  "tr": "No hay datos guardados."
+ },
+ {
+  "i": 29,
+  "en": "ID of gift recipient not recognized.",
+  "max": 54,
+  "tr": "ID del destinatario no reconocido."
+ },
+ {
+  "i": 30,
+  "en": "ID (number) not recognized.",
+  "max": 40,
+  "tr": "ID (número) no reconocido."
+ },
+ {
+  "i": 31,
+  "en": "You have reached your max allowed purchases for the month. Please try again next month.",
+  "max": 130,
+  "tr": "Alcanzaste el máximo de compras del mes. Inténtalo el próximo mes."
+ },
+ {
+  "i": 32,
+  "en": "You have reached your max allowed purchases for the day. Please try again tomorrow.",
+  "max": 124,
+  "tr": "Alcanzaste el máximo de compras del día. Inténtalo mañana."
+ },
+ {
+  "i": 33,
+  "en": "Hacker Alert!! Please report to our homepage (http://www.gamevil.com) message board.",
+  "max": 126,
+  "tr": "¡¡Alerta de hacker!! Infórmalo en el foro de nuestra web (http://www.gamevil.com)."
+ },
+ {
+  "i": 34,
+  "en": "You cannot send a letter to yourself.",
+  "max": 55,
+  "tr": "No puedes enviarte una carta a ti mismo."
+ },
+ {
+  "i": 35,
+  "en": "The ID has either been taken or is not allowed.",
+  "max": 70,
+  "tr": "El ID ya está en uso o no está permitido."
+ },
+ {
+  "i": 36,
+  "en": "Billing related (%d) has been blocked.",
+  "max": 57,
+  "tr": "Facturación (%d) bloqueada."
+ },
+ {
+  "i": 37,
+  "en": "User name already registered.",
+  "max": 43,
+  "tr": "Nombre de usuario ya registrado."
+ },
+ {
+  "i": 38,
+  "en": "Number already has been nominated.",
+  "max": 51,
+  "tr": "El número ya fue nominado."
+ },
+ {
+  "i": 39,
+  "en": "You have reached the limit of 10 nominations for the day.",
+  "max": 85,
+  "tr": "Alcanzaste el límite de 10 nominaciones diarias."
+ },
+ {
+  "i": 40,
+  "en": "Abnormal Blocking!! Please report to our homepage (http://www.gamevil.com) message board.",
+  "max": 133,
+  "tr": "¡¡Bloqueo anómalo!! Infórmalo en el foro de nuestra web (http://www.gamevil.com)."
+ },
+ {
+  "i": 41,
+  "en": "Save slots are full, cannot save game data.",
+  "max": 64,
+  "tr": "Ranuras de guardado llenas, no se puede guardar."
+ },
+ {
+  "i": 42,
+  "en": "Backup data not recognized.",
+  "max": 40,
+  "tr": "Datos de respaldo no reconocidos."
+ },
+ {
+  "i": 43,
+  "en": "Exceeded daily limit for Gold purchases.",
+  "max": 60,
+  "tr": "Superaste el límite diario de compras de oro."
+ },
+ {
+  "i": 44,
+  "en": "Cannot find ID.",
+  "max": 27,
+  "tr": "No se encuentra el ID."
+ },
+ {
+  "i": 45,
+  "en": "Network Error (%d)",
+  "max": 30,
+  "tr": "Error de red (%d)"
+ },
+ {
+  "i": 46,
+  "en": "!C!cFF2F2FNo data in save slot.",
+  "max": 46,
+  "tr": "!C!cFF2F2FNo hay datos en la ranura."
+ },
+ {
+  "i": 47,
+  "en": "!C!cFF2F2FNo data in save slot.!N!cFFFFFFStart new game?",
+  "max": 84,
+  "tr": "!C!cFF2F2FNo hay datos en la ranura.!N!cFFFFFF¿Empezar nueva partida?"
+ },
+ {
+  "i": 48,
+  "en": "!C!cFF2F2FData exists in save slot.!N!cFFFFFFOverwrite old data?",
+  "max": 96,
+  "tr": "!C!cFF2F2FYa hay datos en la ranura.!N!cFFFFFF¿Sobrescribir los datos?"
+ },
+ {
+  "i": 49,
+  "en": "!C!cFFFFFFDo you wish to save?",
+  "max": 45,
+  "tr": "!C!cFFFFFF¿Deseas guardar?"
+ },
+ {
+  "i": 50,
+  "en": "!C!cFFFFFFSave successful.",
+  "max": 39,
+  "tr": "!C!cFFFFFFGuardado con éxito."
+ },
+ {
+  "i": 51,
+  "en": "!C!cFF2F2FSave failed.",
+  "max": 34,
+  "tr": "!C!cFF2F2FError al guardar."
+ },
+ {
+  "i": 52,
+  "en": "!C!cFF2F2FCannot save here.",
+  "max": 40,
+  "tr": "!C!cFF2F2FNo puedes guardar aquí."
+ },
+ {
+  "i": 53,
+  "en": "!C!cFFFF00Please select resurrection method.",
+  "max": 66,
+  "tr": "!C!cFFFF00Elige el método de resurrección."
+ },
+ {
+  "i": 54,
+  "en": "!C!c000000Revive with penalty!N!cFF0000(Loss of %d%sExperience, %d%sGold, %d%sEquipment Durability)",
+  "max": 148,
+  "tr": "!C!c000000Revivir con penalización!N!cFF0000(Pierdes %d%s de EXP, %d%s de oro, %d%s de durabilidad)"
+ },
+ {
+  "i": 55,
+  "en": "!C!c000000Use Origin of Life!N!c2424AA(Revive on spot with no penalties)",
+  "max": 108,
+  "tr": "!C!c000000Usar Origen de la Vida!N!c2424AA(Revive aquí sin penalización)"
+ },
+ {
+  "i": 56,
+  "en": "!C!cFFFFFFRevive with !cFFFF00Origin of Life!cFFFFFF?",
+  "max": 79,
+  "tr": "!C!cFFFFFF¿Revivir con !cFFFF00Origen de la Vida!cFFFFFF?"
+ },
+ {
+  "i": 57,
+  "en": "!C!cFFFFFFHow can I help?",
+  "max": 37,
+  "tr": "!C!cFFFFFF¿En qué puedo ayudarte?"
+ },
+ {
+  "i": 58,
+  "en": "!C!cFFFFFFRest at the Inn?!N(!C!cFFFF00Cost: %d Gold!cFFFFFF)",
+  "max": 91,
+  "tr": "!C!cFFFFFF¿Descansar en la posada?!N(!C!cFFFF00Costo: %d de oro!cFFFFFF)"
+ },
+ {
+  "i": 59,
+  "en": "!C!cFFFFFFDesignate current town!c00FF00(%s)!cFFFFFF as home?",
+  "max": 91,
+  "tr": "!C!cFFFFFF¿Fijar el pueblo actual !c00FF00(%s)!cFFFFFF como hogar?"
+ },
+ {
+  "i": 60,
+  "en": "!C!cFFFFFFTransport to !c00FF00[%s]!cFFFFFF?!N(Use of portal costs !cFFFF00500 Gold!cFFFFFF.)",
+  "max": 139,
+  "tr": "!C!cFFFFFF¿Viajar a !c00FF00[%s]!cFFFFFF?!N(Usar el portal cuesta !cFFFF00500 de oro!cFFFFFF.)"
+ },
+ {
+  "i": 61,
+  "en": "!C!cFFFFFFPlease select your destination.",
+  "max": 61,
+  "tr": "!C!cFFFFFFElige tu destino."
+ },
+ {
+  "i": 62,
+  "en": "!C!c00FF00[%s]!cFFFFFF%s is now your home.",
+  "max": 63,
+  "tr": "!C!c00FF00[%s]!cFFFFFF%s es ahora tu hogar."
+ },
+ {
+  "i": 63,
+  "en": "!C!cFFFFFFTransport to !c00FF00[%s]!cFFFFFF?",
+  "max": 66,
+  "tr": "!C!cFFFFFF¿Viajar a !c00FF00[%s]!cFFFFFF?"
+ },
+ {
+  "i": 64,
+  "en": "!C!cFF2F2FTransport destination not recognized.",
+  "max": 70,
+  "tr": "!C!cFF2F2FDestino de viaje no reconocido."
+ },
+ {
+  "i": 65,
+  "en": "!cFF2F2FCannot use teleport scroll in this location.",
+  "max": 78,
+  "tr": "!cFF2F2FNo puedes usar el pergamino de teletransporte aquí."
+ },
+ {
+  "i": 66,
+  "en": "!cFF2F2FHometown has not been designated.",
+  "max": 61,
+  "tr": "!cFF2F2FNo has fijado un hogar."
+ },
+ {
+  "i": 67,
+  "en": "!cFF2F2FYou already have a designated hometown.",
+  "max": 70,
+  "tr": "!cFF2F2FYa tienes un hogar fijado."
+ },
+ {
+  "i": 68,
+  "en": "!C!cFF2F2FA Mining Pick already exists in your inventory.",
+  "max": 85,
+  "tr": "!C!cFF2F2FYa tienes un Pico de minería en el inventario."
+ },
+ {
+  "i": 69,
+  "en": "!C!cFF2F2FInsufficient gold.",
+  "max": 42,
+  "tr": "!C!cFF2F2FOro insuficiente."
+ },
+ {
+  "i": 70,
+  "en": "!C!cFF2F2F%d !cFFFFFFInsufficient gold.!N!C!cFFFF00Repair cost:%dGold",
+  "max": 103,
+  "tr": "!C!cFF2F2F%d !cFFFFFFOro insuficiente.!N!C!cFFFF00Costo de reparación:%d de oro"
+ },
+ {
+  "i": 71,
+  "en": "!C!cFF2F2FCannot unequip weapon.",
+  "max": 48,
+  "tr": "!C!cFF2F2FNo puedes desequipar el arma."
+ },
+ {
+  "i": 72,
+  "en": "!C!cFF2F2FItem cannot be equipped nor unequipped.",
+  "max": 73,
+  "tr": "!C!cFF2F2FEste objeto no se puede equipar ni desequipar."
+ },
+ {
+  "i": 73,
+  "en": "!C!cFF2F2FDestroy item?",
+  "max": 35,
+  "tr": "!C!cFF2F2F¿Destruir objeto?"
+ },
+ {
+  "i": 74,
+  "en": "!C!cFF2F2FCannot repair item further.",
+  "max": 55,
+  "tr": "!C!cFF2F2FNo se puede reparar más."
+ },
+ {
+  "i": 75,
+  "en": "!C!cFF2F2FCannot increase durability further.",
+  "max": 67,
+  "tr": "!C!cFF2F2FNo se puede aumentar más la durabilidad."
+ },
+ {
+  "i": 76,
+  "en": "!C!cFF2F2FDurability for this item cannot be increased.",
+  "max": 82,
+  "tr": "!C!cFF2F2FLa durabilidad de este objeto no se puede aumentar."
+ },
+ {
+  "i": 77,
+  "en": "!C!cFFFFFFAbandon current quest?",
+  "max": 48,
+  "tr": "!C!cFFFFFF¿Abandonar la misión actual?"
+ },
+ {
+  "i": 78,
+  "en": "!C!cFFFFFFPurchase [%s]?",
+  "max": 36,
+  "tr": "!C!cFFFFFF¿Comprar [%s]?"
+ },
+ {
+  "i": 79,
+  "en": "!C!cFFFFFFSell [%s]?",
+  "max": 32,
+  "tr": "!C!cFFFFFF¿Vender [%s]?"
+ },
+ {
+  "i": 80,
+  "en": "!C!N!cFFFFFFApply points?!N(This will save)",
+  "max": 64,
+  "tr": "!C!N!cFFFFFF¿Aplicar puntos?!N(Se guardará la partida)"
+ },
+ {
+  "i": 81,
+  "en": "!C!cFF2F2FCannot move to a different bag.",
+  "max": 61,
+  "tr": "!C!cFF2F2FNo puedes mover a otra bolsa."
+ },
+ {
+  "i": 82,
+  "en": "!C!cFF2F2FCannot use unidentified item.",
+  "max": 58,
+  "tr": "!C!cFF2F2FNo puedes usar objetos sin identificar."
+ },
+ {
+  "i": 83,
+  "en": "!C!cFF2F2FCannot equip items belonging to different class.",
+  "max": 87,
+  "tr": "!C!cFF2F2FNo puedes equipar objetos de otra clase."
+ },
+ {
+  "i": 84,
+  "en": "!C!cFF2F2FCannot purchase recipes meant for other classes.",
+  "max": 87,
+  "tr": "!C!cFF2F2FNo puedes comprar recetas de otras clases."
+ },
+ {
+  "i": 85,
+  "en": "!C!cFF2F2FCannot equip destroyed items.",
+  "max": 58,
+  "tr": "!C!cFF2F2FNo puedes equipar objetos destruidos."
+ },
+ {
+  "i": 86,
+  "en": "!C!cFF2F2FInsufficient level to equip item.",
+  "max": 64,
+  "tr": "!C!cFF2F2FNivel insuficiente para equipar el objeto."
+ },
+ {
+  "i": 87,
+  "en": "!C!cFF2F2FItem has already been repaired.",
+  "max": 61,
+  "tr": "!C!cFF2F2FEl objeto ya fue reparado."
+ },
+ {
+  "i": 88,
+  "en": "!C!cFFFFFFItem has been repaired. (Max durability decreased)",
+  "max": 90,
+  "tr": "!C!cFFFFFFObjeto reparado. (Durabilidad máx. reducida)"
+ },
+ {
+  "i": 89,
+  "en": "!C!cFFFFFFItem has been repaired.",
+  "max": 49,
+  "tr": "!C!cFFFFFFObjeto reparado."
+ },
+ {
+  "i": 90,
+  "en": "!C!cFF2F2FCannot abandon main quest.",
+  "max": 54,
+  "tr": "!C!cFF2F2FNo puedes abandonar la misión principal."
+ },
+ {
+  "i": 91,
+  "en": "!cFF2F2FCannot use item.",
+  "max": 36,
+  "tr": "!cFF2F2FNo puedes usar el objeto."
+ },
+ {
+  "i": 92,
+  "en": "!cFF2F2FQuest items cannot be used.",
+  "max": 52,
+  "tr": "!cFF2F2FLos objetos de misión no se pueden usar."
+ },
+ {
+  "i": 93,
+  "en": "!cFF2F2FCannot use item. (Max expansion achieved)",
+  "max": 73,
+  "tr": "!cFF2F2FNo puedes usar el objeto. (Ampliación máx. alcanzada)"
+ },
+ {
+  "i": 94,
+  "en": "!C!cFFFFFFStrengthening complete.",
+  "max": 49,
+  "tr": "!C!cFFFFFFRefuerzo completado."
+ },
+ {
+  "i": 95,
+  "en": "!C!cFF2F2FPlease enter needed item. (Title, content)",
+  "max": 78,
+  "tr": "!C!cFF2F2FCompleta lo necesario. (Título, contenido)"
+ },
+ {
+  "i": 96,
+  "en": "!C!cFF2F2FYou require an Examine Scroll.!NThey can be purchased via network store.",
+  "max": 123,
+  "tr": "!C!cFF2F2FNecesitas un Pergamino de examen.!NSe compra en la tienda en red."
+ },
+ {
+  "i": 97,
+  "en": "!C!cFF2F2FCannot save or access menu during Boss fight.!NProgress will be saved once entering.!N!cFFFFFFDo you wish to enter?",
+  "max": 187,
+  "tr": "!C!cFF2F2FNo puedes guardar ni abrir el menú en la pelea contra el jefe.!NSe guardará el progreso al entrar.!N!cFFFFFF¿Deseas entrar?"
+ },
+ {
+  "i": 98,
+  "en": "!C!cFFFFFF%s[%s] !NCombine has been successful. Received Item. %s",
+  "max": 97,
+  "tr": "!C!cFFFFFF%s[%s] !NCombinación exitosa. Objeto recibido. %s"
+ },
+ {
+  "i": 99,
+  "en": "!C!cFFFFFF%s!cFF2F2FNot enough bag space.",
+  "max": 61,
+  "tr": "!C!cFFFFFF%s!cFF2F2FNo hay espacio en la bolsa."
+ },
+ {
+  "i": 100,
+  "en": "!C!cFF2F2FCannot combine.",
+  "max": 37,
+  "tr": "!C!cFF2F2FNo se puede combinar."
+ },
+ {
+  "i": 101,
+  "en": "!C!cFF2F2FCannot sell.",
+  "max": 34,
+  "tr": "!C!cFF2F2FNo se puede vender."
+ },
+ {
+  "i": 102,
+  "en": "!cFFFF00[%s]!cFF2F2FCan only be used at [%s]",
+  "max": 66,
+  "tr": "!cFFFF00[%s]!cFF2F2FSolo se puede usar en [%s]"
+ },
+ {
+  "i": 103,
+  "en": "!C!cFF2F2FExceeded maximum allowed subquests (8 Total)",
+  "max": 81,
+  "tr": "!C!cFF2F2FLímite de submisiones superado (8 en total)"
+ },
+ {
+  "i": 104,
+  "en": "!C!cFFFF00Hard mode will now begin.!N!L!cFFFFFFUNIQUE class items are now available, as well as a different ending and new interactions.",
+  "max": 204,
+  "tr": "!C!cFFFF00Comienza el modo Difícil.!N!L!cFFFFFFAhora hay objetos de clase ÚNICO, un final distinto y nuevas interacciones."
+ },
+ {
+  "i": 105,
+  "en": "!C!cFFFF00Hell mode will now begin.!N!L!cFFFFFFThis mode is quest free and allows for free exploration. Challenge yourself against hellishly powerful monsters.",
+  "max": 238,
+  "tr": "!C!cFFFF00Comienza el modo Infierno.!N!L!cFFFFFFEste modo no tiene misiones y permite explorar libremente. Desafía a monstruos infernalmente poderosos."
+ },
+ {
+  "i": 106,
+  "en": "!cFFFF00Stat points have been reset.",
+  "max": 54,
+  "tr": "!cFFFF00Puntos de atributo reiniciados."
+ },
+ {
+  "i": 107,
+  "en": "!cFFFF00Skill points have been reset. ",
+  "max": 57,
+  "tr": "!cFFFF00Puntos de habilidad reiniciados. "
+ },
+ {
+  "i": 108,
+  "en": "!C!cFFFFFF%s!cFF2F2FQuest cannot be completed due to lack of bag space.",
+  "max": 106,
+  "tr": "!C!cFFFFFF%s!cFF2F2FNo puedes completar la misión: falta espacio en la bolsa."
+ },
+ {
+  "i": 109,
+  "en": "!C!cFF0000Cannot examine in this area.",
+  "max": 57,
+  "tr": "!C!cFF0000No puedes examinar en esta zona."
+ },
+ {
+  "i": 110,
+  "en": "!C!cFF2F2FNot enough bag space, too many combine recipes.",
+  "max": 85,
+  "tr": "!C!cFF2F2FNo hay espacio en la bolsa: demasiadas recetas de combinación."
+ },
+ {
+  "i": 111,
+  "en": "[%s] Combine recipe is full.",
+  "max": 42,
+  "tr": "Recetas de combinación [%s] llenas."
+ },
+ {
+  "i": 112,
+  "en": "!C!cFFFFFFReceived Item!N%s",
+  "max": 40,
+  "tr": "!C!cFFFFFFObjeto recibido!N%s"
+ },
+ {
+  "i": 113,
+  "en": "!C!cFF2F2FYou do not need anymore of this item.",
+  "max": 70,
+  "tr": "!C!cFF2F2FYa no necesitas más de este objeto."
+ },
+ {
+  "i": 114,
+  "en": "!C!cFF2F2FNot enough space for Sheathe Stone.",
+  "max": 67,
+  "tr": "!C!cFF2F2FNo hay espacio para la Piedra de engaste."
+ },
+ {
+  "i": 115,
+  "en": "Select item to be repaired.",
+  "max": 40,
+  "tr": "Elige el objeto a reparar."
+ },
+ {
+  "i": 116,
+  "en": "Selected item to be examined.",
+  "max": 43,
+  "tr": "Elige el objeto a examinar."
+ },
+ {
+  "i": 117,
+  "en": "Selecte item to be strengthened.",
+  "max": 48,
+  "tr": "Elige el objeto a reforzar."
+ },
+ {
+  "i": 118,
+  "en": "Select item to increase durability.",
+  "max": 52,
+  "tr": "Elige objeto para aumentar durabilidad."
+ },
+ {
+  "i": 119,
+  "en": "Select bag to expand.",
+  "max": 33,
+  "tr": "Elige la bolsa a ampliar."
+ },
+ {
+  "i": 120,
+  "en": "Select item to increase refining max price.",
+  "max": 64,
+  "tr": "Elige objeto para aumentar el máx. de refinado."
+ },
+ {
+  "i": 121,
+  "en": "Experience(%d%),Gold(%d%),Equipment Durability(%d%) has been lost.",
+  "max": 99,
+  "tr": "Perdiste experiencia(%d%), oro(%d%) y durabilidad del equipo(%d%)."
+ },
+ {
+  "i": 122,
+  "en": "You have been resurrected by use of Origin of Life.",
+  "max": 76,
+  "tr": "Has resucitado usando un Origen de la Vida."
+ },
+ {
+  "i": 123,
+  "en": "Not enough SP.",
+  "max": 26,
+  "tr": "SP insuficiente."
+ },
+ {
+  "i": 124,
+  "en": "Incorrect equip slot for item.",
+  "max": 45,
+  "tr": "Ranura de equipo incorrecta."
+ },
+ {
+  "i": 125,
+  "en": "Not enough [%s] bag space.",
+  "max": 39,
+  "tr": "Sin espacio en la bolsa [%s]."
+ },
+ {
+  "i": 126,
+  "en": "Has been completely destroyed.",
+  "max": 45,
+  "tr": "Ha sido destruido por completo."
+ },
+ {
+  "i": 127,
+  "en": "!C%s !cAFFF00Replacing…...!N!N!L",
+  "max": 49,
+  "tr": "!C%s !cAFFF00Reemplazando…...!N!N!L"
+ },
+ {
+  "i": 128,
+  "en": "!cFFFF00Game saved",
+  "max": 30,
+  "tr": "!cFFFF00Partida guardada"
+ },
+ {
+  "i": 129,
+  "en": "Cannot save in current state.",
+  "max": 43,
+  "tr": "No puedes guardar en este estado."
+ },
+ {
+  "i": 130,
+  "en": "Locked door has been opened.",
+  "max": 42,
+  "tr": "La puerta cerrada se ha abierto."
+ },
+ {
+  "i": 131,
+  "en": "%s!cFFFFFFAcquired.",
+  "max": 31,
+  "tr": "%s!cFFFFFF obtenido."
+ },
+ {
+  "i": 132,
+  "en": "%s!cFFFFFFAcquired.",
+  "max": 31,
+  "tr": "%s!cFFFFFF obtenido."
+ },
+ {
+  "i": 133,
+  "en": "!c00FFFFMelee class warrior wielding a!Nmassive sword with incredible power",
+  "max": 112,
+  "tr": "!c00FFFFGuerrero cuerpo a cuerpo que blande!Nuna espada enorme de poder increíble"
+ },
+ {
+  "i": 134,
+  "en": "!c00FFFFMelee class assassin versed in!Nquickness and dual bladed deadliness",
+  "max": 114,
+  "tr": "!c00FFFFAsesino cuerpo a cuerpo, experto en!Nrapidez y letales espadas dobles"
+ },
+ {
+  "i": 135,
+  "en": "!c00FFFFRanged class mechanical gunslinger!Ntoting a futuristic hand cannon",
+  "max": 112,
+  "tr": "!c00FFFFPistolero mecánico a distancia!Ncon un cañón de mano futurista"
+ },
+ {
+  "i": 136,
+  "en": "!c00FFFFRanged class mystical guardian!Ncommanding natural elements with totems",
+  "max": 118,
+  "tr": "!c00FFFFGuardián místico a distancia que!Ncontrola los elementos con tótems"
+ },
+ {
+  "i": 137,
+  "en": "!C!cFFFFFFDo you wish to continue combining?",
+  "max": 66,
+  "tr": "!C!cFFFFFF¿Deseas seguir combinando?"
+ },
+ {
+  "i": 138,
+  "en": "!C!c00FFFF!cFFFFFFCombination successful, received item.",
+  "max": 84,
+  "tr": "!C!c00FFFF!cFFFFFFCombinación exitosa, objeto recibido."
+ },
+ {
+  "i": 139,
+  "en": "!C!cFF0000Combining can only be done at the Blacksmith.",
+  "max": 82,
+  "tr": "!C!cFF0000Solo se puede combinar en la Herrería."
+ },
+ {
+  "i": 140,
+  "en": "!C!cFF0000You do not have the needed materials.",
+  "max": 70,
+  "tr": "!C!cFF0000No tienes los materiales necesarios."
+ },
+ {
+  "i": 141,
+  "en": "!C!c0000FF!cFFFFFFCombine failed, materials have been !cFF0000destroyed!cFFFFFF.",
+  "max": 120,
+  "tr": "!C!c0000FF!cFFFFFFLa combinación falló, los materiales fueron !cFF0000destruidos!cFFFFFF."
+ },
+ {
+  "i": 142,
+  "en": "!C!cFFFFFFDo you wish to continue refining?",
+  "max": 64,
+  "tr": "!C!cFFFFFF¿Deseas seguir refinando?"
+ },
+ {
+  "i": 143,
+  "en": "!C!cFFFF00!cFFFFFFRefine successful, item has been improved.",
+  "max": 90,
+  "tr": "!C!cFFFF00!cFFFFFFRefinado exitoso, el objeto ha mejorado."
+ },
+ {
+  "i": 144,
+  "en": "!C!cFF0000Cannot be refined any further.",
+  "max": 60,
+  "tr": "!C!cFF0000No se puede refinar más."
+ },
+ {
+  "i": 145,
+  "en": "!C!cFF0000This item cannot be refined.",
+  "max": 57,
+  "tr": "!C!cFF0000Este objeto no se puede refinar."
+ },
+ {
+  "i": 146,
+  "en": "!C!cFF0000Please select item to be refined.",
+  "max": 64,
+  "tr": "!C!cFF0000Elige el objeto a refinar."
+ },
+ {
+  "i": 147,
+  "en": "!C!c0000FF!cFFFFFFItem has been !cFF0000destroyed!cFFFFFF. !N Restore item?",
+  "max": 112,
+  "tr": "!C!c0000FF!cFFFFFFEl objeto fue !cFF0000destruido!cFFFFFF. !N ¿Restaurarlo?"
+ },
+ {
+  "i": 148,
+  "en": "!C!cFF2F2FNeed a Restoration Scroll.!N!cFFFFFFDo you wish to purchase?!N",
+  "max": 108,
+  "tr": "!C!cFF2F2FNecesitas un Pergamino de restauración.!N!cFFFFFF¿Deseas comprarlo?!N"
+ },
+ {
+  "i": 149,
+  "en": "!C!cFF0000Items must be a minimum of Magic class in order to be refined.",
+  "max": 108,
+  "tr": "!C!cFF0000Solo se pueden refinar objetos de clase Mágico o superior."
+ },
+ {
+  "i": 150,
+  "en": "!C!cFF0000Titles cannot be refined.",
+  "max": 52,
+  "tr": "!C!cFF0000Los títulos no se pueden refinar."
+ },
+ {
+  "i": 151,
+  "en": "!C!cFF0000Equip/Unequip is not allowed in the current map.",
+  "max": 87,
+  "tr": "!C!cFF0000No puedes equipar/desequipar en este mapa."
+ },
+ {
+  "i": 152,
+  "en": "!C!cFF0000Cannot acquire further experience in this mode.",
+  "max": 85,
+  "tr": "!C!cFF0000No puedes ganar más experiencia en este modo."
+ },
+ {
+  "i": 153,
+  "en": "!C!cFF0000Special quest maps do not allow saving or menu access. Entering will save game progress.!N!cFFFFFFDo you wish to enter?",
+  "max": 193,
+  "tr": "!C!cFF0000Los mapas de misión especial no permiten guardar ni usar el menú. Al entrar se guardará el progreso.!N!cFFFFFF¿Deseas entrar?"
+ },
+ {
+  "i": 154,
+  "en": "Euk!",
+  "max": 16,
+  "tr": "¡Uf!"
+ },
+ {
+  "i": 155,
+  "en": "Help me…",
+  "max": 21,
+  "tr": "Ayúdame…"
+ },
+ {
+  "i": 156,
+  "en": "Hurry!",
+  "max": 18,
+  "tr": "¡Rápido!"
+ },
+ {
+  "i": 157,
+  "en": "Go now!",
+  "max": 19,
+  "tr": "¡Vamos!"
+ },
+ {
+  "i": 158,
+  "en": "The Enemy!",
+  "max": 22,
+  "tr": "¡El enemigo!"
+ },
+ {
+  "i": 159,
+  "en": "Need backup!",
+  "max": 24,
+  "tr": "¡Refuerzos!"
+ },
+ {
+  "i": 160,
+  "en": "I'll get you!",
+  "max": 25,
+  "tr": "¡Te atraparé!"
+ },
+ {
+  "i": 161,
+  "en": "Kuuaaggh!",
+  "max": 21,
+  "tr": "¡Kuuaaggh!"
+ },
+ {
+  "i": 162,
+  "en": "kekeke…",
+  "max": 20,
+  "tr": "jejeje…"
+ },
+ {
+  "i": 163,
+  "en": "Help!",
+  "max": 17,
+  "tr": "¡Ayuda!"
+ },
+ {
+  "i": 164,
+  "en": "!C!cFF0000Cannot be done on equipped item.",
+  "max": 63,
+  "tr": "!C!cFF0000No se puede en un objeto equipado."
+ },
+ {
+  "i": 165,
+  "en": "!C!cFF0000Only same class items can be combined into sheathe stones.",
+  "max": 102,
+  "tr": "!C!cFF0000Solo objetos de la misma clase forman piedras de engaste."
+ },
+ {
+  "i": 166,
+  "en": "!C!cFF0000This item cannot be strenghthened via Sheathe Stone.",
+  "max": 93,
+  "tr": "!C!cFF0000Este objeto no se puede reforzar con Piedra de engaste."
+ },
+ {
+  "i": 167,
+  "en": "!C!cFF0000Minimum Magic class items can be used to create sheathe stones.!N(Legendary Items cannot be used)",
+  "max": 160,
+  "tr": "!C!cFF0000Solo objetos de clase Mágico o superior crean piedras de engaste.!N(No se pueden usar objetos legendarios)"
+ },
+ {
+  "i": 168,
+  "en": "!C!cFFFFFFUse items to create Sheathe Stone?",
+  "max": 66,
+  "tr": "!C!cFFFFFF¿Usar objetos para crear una Piedra de engaste?"
+ },
+ {
+  "i": 169,
+  "en": "!C!cFFFFFFExtract !cFFFF00Sync Energy!cFFFFFF to create a!N!cFF0000Rune/Skill stone!cFFFFFF?",
+  "max": 138,
+  "tr": "!C!cFFFFFF¿Extraer !cFFFF00Energía de sincronía!cFFFFFF para crear una!N!cFF0000piedra de runa/habilidad!cFFFFFF?"
+ },
+ {
+  "i": 170,
+  "en": "!C!cFFFFFFuse !cFFFF00%s!cFFFFFF to create a!N !cFF0000Rune/Skill stone!cFFFFFF?",
+  "max": 120,
+  "tr": "!C!cFFFFFF¿Usar !cFFFF00%s!cFFFFFF para crear una!N !cFF0000piedra de runa/habilidad!cFFFFFF?"
+ },
+ {
+  "i": 171,
+  "en": "!C!cFFFFFFNot enough stored sync energy to create Rune/Skillstone!N(Stone of Awakening allows for extraction regardless of sync gauge.)!N!cFF0000Purchase Stone of Awakening?",
+  "max": 259,
+  "tr": "!C!cFFFFFFNo hay suficiente energía de sincronía para crear la piedra de runa/habilidad!N(La Piedra del Despertar permite extraer sin importar el medidor.)!N!cFF0000¿Comprar Piedra del Despertar?"
+ },
+ {
+  "i": 172,
+  "en": "!C!cFFFFFFThis will destroy currently equipped Runestone and Skillstone(s). Do you wish to continue?",
+  "max": 150,
+  "tr": "!C!cFFFFFFEsto destruirá la piedra de runa y las piedras de habilidad equipadas. ¿Deseas continuar?"
+ },
+ {
+  "i": 173,
+  "en": "!C!cFFFFFFThis will destroy the current Skillstone. Do you wish to continue?",
+  "max": 114,
+  "tr": "!C!cFFFFFFEsto destruirá la piedra de habilidad actual. ¿Deseas continuar?"
+ },
+ {
+  "i": 174,
+  "en": "!C!cFF0000[Add Partner]!N!cFFFFFFAdding a parther higher than your own level will result in decreased assistance.(Permanent)!NContinue?",
+  "max": 202,
+  "tr": "!C!cFF0000[Añadir compañero]!N!cFFFFFFAñadir un compañero de mayor nivel que el tuyo reducirá su ayuda. (Permanente)!N¿Continuar?"
+ },
+ {
+  "i": 175,
+  "en": "!C!cFF0000[Add Partner Failed]!N!cFFFFFFNo available slots for a partner.!N Please erase one and try again.",
+  "max": 160,
+  "tr": "!C!cFF0000[Error al añadir compañero]!N!cFFFFFFNo hay ranuras libres para compañeros.!N Borra uno e inténtalo de nuevo."
+ },
+ {
+  "i": 176,
+  "en": "!C!cFF0000[Add Partner Failed]!N!cFFFFFFCannot add partner with level over %d.",
+  "max": 117,
+  "tr": "!C!cFF0000[Error al añadir compañero]!N!cFFFFFFNo puedes añadir un compañero de nivel mayor a %d."
+ },
+ {
+  "i": 177,
+  "en": "You can send a max of 10 letters to yourself. Try again after deleting. ",
+  "max": 108,
+  "tr": "Puedes enviarte un máximo de 10 cartas. Borra alguna e inténtalo de nuevo. "
+ },
+ {
+  "i": 178,
+  "en": "User does not have SMS activated.",
+  "max": 49,
+  "tr": "El usuario no tiene SMS activado."
+ },
+ {
+  "i": 179,
+  "en": "Recipient has an incompatible version, Gifting failed.",
+  "max": 81,
+  "tr": "El destinatario tiene una versión incompatible. Regalo fallido."
+ },
+ {
+  "i": 180,
+  "en": "!C!cFF2F2FLite version does not allow use of Mechanic Launcher and has access to 2 save slots.!N!cFFFFFFPurchase use of Mechanic Launcher and an additional save slot?!N!cFFFF00Do not close program during transaction)",
+  "max": 324,
+  "tr": "!C!cFF2F2FLa versión Lite no permite usar el Mechanic Launcher y tiene 2 ranuras de guardado.!N!cFFFFFF¿Comprar el Mechanic Launcher y una ranura extra?!N!cFFFF00No cierres el programa durante la transacción)"
+ },
+ {
+  "i": 181,
+  "en": "!C!cFFFFFFPurchase successful.",
+  "max": 45,
+  "tr": "!C!cFFFFFFCompra realizada."
+ },
+ {
+  "i": 182,
+  "en": "Purchase successful. Usage fees will not be charged this time. ",
+  "max": 94,
+  "tr": "Compra realizada. Esta vez no se cobrarán tarifas de uso. "
+ },
+ {
+  "i": 183,
+  "en": "Purchase failed, please try again.!NIf you have questions, try asking on the message board at http://www.gamevil.com.",
+  "max": 175,
+  "tr": "La compra falló, inténtalo de nuevo.!NSi tienes dudas, pregunta en el foro de http://www.gamevil.com."
+ },
+ {
+  "i": 184,
+  "en": "!C!c00FF00[Full Version Switch]!cFFFFFF!NSwitching to Full version will cost %s in usage fees.!cFFFF00Continue? ",
+  "max": 168,
+  "tr": "!C!c00FF00[Cambio a versión completa]!cFFFFFF!NCambiar a la versión completa cuesta %s en tarifas.!cFFFF00¿Continuar? "
+ },
+ {
+  "i": 185,
+  "en": "!C!cFFFFFFSwitching to Full version will cost %s in data transfer fees.!N(Data and usage)!N!C!cFF0000(Wired or WIFI connections notwithstanding)!N!cFFFF00Continue?",
+  "max": 244,
+  "tr": "!C!cFFFFFFCambiar a la versión completa cuesta %s en tarifas de datos.!N(Datos y uso)!N!C!cFF0000(Sin importar si es conexión cableada o WIFI)!N!cFFFF00¿Continuar?"
+ },
+ {
+  "i": 186,
+  "en": "!C!cFFFFFFSwitching to Full version will cost %s in usage fees.!cFFFF00Continue? ",
+  "max": 121,
+  "tr": "!C!cFFFFFFCambiar a la versión completa cuesta %s en tarifas.!cFFFF00¿Continuar? "
+ },
+ {
+  "i": 187,
+  "en": "!C!cFF2F2FFunction not supported in trial version.!NBuy full version?",
+  "max": 103,
+  "tr": "!C!cFF2F2FFunción no disponible en la versión de prueba.!N¿Comprar la versión completa?"
+ },
+ {
+  "i": 188,
+  "en": "!C!cFFFFFFSuccessfully switched to full version.",
+  "max": 72,
+  "tr": "!C!cFFFFFFCambio a versión completa realizado."
+ },
+ {
+  "i": 189,
+  "en": "Switch to Full Version successful. ",
+  "max": 52,
+  "tr": "Cambio a versión completa realizado. "
+ },
+ {
+  "i": 190,
+  "en": "Full version switch failed, please try again.!NIf you have questions, try asking on the message board at http://www.gamevil.com.",
+  "max": 192,
+  "tr": "El cambio a versión completa falló, inténtalo de nuevo.!NSi tienes dudas, pregunta en el foro de http://www.gamevil.com."
+ },
+ {
+  "i": 191,
+  "en": "!C!cFF2F2FNetwork connect failed. Try again?",
+  "max": 66,
+  "tr": "!C!cFF2F2FFalló la conexión de red. ¿Reintentar?"
+ },
+ {
+  "i": 192,
+  "en": "!C!cFF2F2FGXG Player does not support this function. ",
+  "max": 79,
+  "tr": "!C!cFF2F2FGXG Player no admite esta función. "
+ },
+ {
+  "i": 193,
+  "en": "!C!cFF2F2FThis function is not supported in this version.",
+  "max": 85,
+  "tr": "!C!cFF2F2FEsta función no está disponible en esta versión."
+ },
+ {
+  "i": 194,
+  "en": "!cFFFFFFNormal content can only be accessed by releasing contents from the home screen.",
+  "max": 130,
+  "tr": "!cFFFFFFEl contenido normal solo se accede liberando contenidos desde la pantalla de inicio."
+ },
+ {
+  "i": 195,
+  "en": "!C!cFFFFFFOK",
+  "max": 24,
+  "tr": "!C!cFFFFFFAceptar"
+ },
+ {
+  "i": 196,
+  "en": "!C!cFF0000< Usage guide >!N!N - This game does not require purchases to complete.",
+  "max": 121,
+  "tr": "!C!cFF0000< Guía de uso >!N!N - Este juego no requiere compras para completarse."
+ },
+ {
+  "i": 197,
+  "en": "ranking, sending mail, gifting and character backup will use standard data usage fees.",
+  "max": 129,
+  "tr": "El ranking, el correo, los regalos y el respaldo de personaje usan tarifas de datos estándar."
+ },
+ {
+  "i": 198,
+  "en": "Retrieval will also use standard data and minute usage fees.",
+  "max": 90,
+  "tr": "La recuperación también usa tarifas estándar de datos y minutos."
+ },
+ {
+  "i": 199,
+  "en": "< Information >",
+  "max": 27,
+  "tr": "< Información >"
+ },
+ {
+  "i": 200,
+  "en": "!C!c0000FF!N!N Please direct all questions and comments to the below contact.",
+  "max": 115,
+  "tr": "!C!c0000FF!N!N Envía tus dudas y comentarios al siguiente contacto."
+ },
+ {
+  "i": 201,
+  "en": "contact@gamevilusa.com",
+  "max": 34,
+  "tr": "contact@gamevilusa.com"
+ },
+ {
+  "i": 202,
+  "en": "!N!N!N!N!N!N!NHandset's S/W must be updated to the latest version to properly enjoy the game. ",
+  "max": 141,
+  "tr": "!N!N!N!N!N!N!NActualiza el software del teléfono a la última versión para disfrutar bien del juego. "
+ },
+ {
+  "i": 203,
+  "en": "!C Press any key!",
+  "max": 29,
+  "tr": "!C ¡Pulsa cualquier botón!"
+ },
+ {
+  "i": 204,
+  "en": "!C Touch the screen!",
+  "max": 32,
+  "tr": "!C ¡Toca la pantalla!"
+ },
+ {
+  "i": 205,
+  "en": "!C!cFF2F2FYou have surpassed the maximum allowed ZEN and cannot purchase this item.",
+  "max": 124,
+  "tr": "!C!cFF2F2FSuperaste el máximo de ZEN permitido y no puedes comprar este objeto."
+ },
+ {
+  "i": 206,
+  "en": "!C!cFF2F2FYou have surpassed the maximum allowed Gold and cannot purchase this item.",
+  "max": 126,
+  "tr": "!C!cFF2F2FSuperaste el máximo de oro permitido y no puedes comprar este objeto."
+ },
+ {
+  "i": 207,
+  "en": "!C!cFF2F2FNot enough Zen.",
+  "max": 37,
+  "tr": "!C!cFF2F2FZen insuficiente."
+ },
+ {
+  "i": 208,
+  "en": "!C!cFF2F2FWiFi is locked. !NPlease try again after unlocking Wifi.",
+  "max": 99,
+  "tr": "!C!cFF2F2FEl WiFi está bloqueado. !NDesbloquéalo e inténtalo de nuevo."
+ },
+ {
+  "i": 209,
+  "en": "!C!cFF2F2FPhone is in airplane mode. Please disable airplane mode and try again.",
+  "max": 120,
+  "tr": "!C!cFF2F2FEl teléfono está en modo avión. Desactívalo e inténtalo de nuevo."
+ },
+ {
+  "i": 210,
+  "en": "!C!cFF2F2FArea allows Roaming Data.",
+  "max": 52,
+  "tr": "!C!cFF2F2FLa zona permite datos en roaming."
+ },
+ {
+  "i": 211,
+  "en": "!C!cFF2F2FArea does not allow for Roaming data.",
+  "max": 70,
+  "tr": "!C!cFF2F2FLa zona no permite datos en roaming."
+ },
+ {
+  "i": 212,
+  "en": "!C!cFF2F2FAttempting to connect to the internet.",
+  "max": 72,
+  "tr": "!C!cFF2F2FIntentando conectar a internet."
+ },
+ {
+  "i": 213,
+  "en": "!C!cFF2F2FAlready connected to the internet.",
+  "max": 66,
+  "tr": "!C!cFF2F2FYa estás conectado a internet."
+ },
+ {
+  "i": 214,
+  "en": "!C!cFF2F2FRoaming data access is locked. Please try again after securing data access.",
+  "max": 127,
+  "tr": "!C!cFF2F2FLos datos en roaming están bloqueados. Inténtalo tras habilitar los datos."
+ },
+ {
+  "i": 215,
+  "en": "!C!cFF2F2FInternet connection failed (%d)",
+  "max": 61,
+  "tr": "!C!cFF2F2FFalló la conexión a internet (%d)"
+ },
+ {
+  "i": 216,
+  "en": "!C!cFFFFFF!NWatch the intro?",
+  "max": 42,
+  "tr": "!C!cFFFFFF!N¿Ver la introducción?"
+ },
+ {
+  "i": 217,
+  "en": "!cFF2F2FCannot make a call.",
+  "max": 40,
+  "tr": "!cFF2F2FNo se puede llamar."
+ },
+ {
+  "i": 218,
+  "en": "!C!cFFFFFFGame difficulty cannot be changed once selected.!NDo you wish to continue?",
+  "max": 126,
+  "tr": "!C!cFFFFFFLa dificultad no se puede cambiar una vez elegida.!N¿Deseas continuar?"
+ },
+ {
+  "i": 219,
+  "en": "!C!cFFFFFFSelect game difficulty.!N!cFF0000(Harder modes have stronger monsters, increased Gold drops, better item drops and higher exp rewards.)",
+  "max": 217,
+  "tr": "!C!cFFFFFFElige la dificultad.!N!cFF0000(Los modos difíciles tienen monstruos más fuertes, más oro, mejores objetos y más EXP.)"
+ },
+ {
+  "i": 220,
+  "en": "!cFF2F2FCannot gift quest items.",
+  "max": 48,
+  "tr": "!cFF2F2FNo puedes regalar objetos de misión."
+ },
+ {
+  "i": 221,
+  "en": "!cFF2F2FCannot gift purchased items.",
+  "max": 54,
+  "tr": "!cFF2F2FNo puedes regalar objetos comprados."
+ },
+ {
+  "i": 222,
+  "en": "!cFF2F2FCannot gift title items.",
+  "max": 48,
+  "tr": "!cFF2F2FNo puedes regalar títulos."
+ },
+ {
+  "i": 223,
+  "en": "!cFF2F2FDamaged save file. New character must be created.",
+  "max": 85,
+  "tr": "!cFF2F2FArchivo dañado. Debes crear un personaje nuevo."
+ },
+ {
+  "i": 224,
+  "en": "!cFF2F2FNo save file to upload to server.",
+  "max": 61,
+  "tr": "!cFF2F2FNo hay partida para subir al servidor."
+ },
+ {
+  "i": 225,
+  "en": "!C!cFF2F2F[Not enough memory]!N!Lneed %dKB of memory.!Nneeded memory:%dKB!Navailable memory:%dKB",
+  "max": 144,
+  "tr": "!C!cFF2F2F[Memoria insuficiente]!N!Lse necesitan %dKB de memoria.!Nnecesaria:%dKB!Ndisponible:%dKB"
+ },
+ {
+  "i": 226,
+  "en": "!C!cFF2F2F[Damaged File]!N!L!cFFFF00Customer Service contact@gamevilusa.com",
+  "max": 112,
+  "tr": "!C!cFF2F2F[Archivo dañado]!N!L!cFFFF00Atención al cliente contact@gamevilusa.com"
+ },
+ {
+  "i": 227,
+  "en": "!C!cFF2F2FQuit game and !Ngo to Main Menu?",
+  "max": 63,
+  "tr": "!C!cFF2F2F¿Salir del juego e !Nir al menú principal?"
+ },
+ {
+  "i": 228,
+  "en": "!C!cFF2F2FQuit game and go to live broadcast? If no is broadcast present, will goto home.",
+  "max": 133,
+  "tr": "!C!cFF2F2F¿Salir del juego e ir a la transmisión en vivo? Si no hay transmisión, irás al inicio."
+ },
+ {
+  "i": 229,
+  "en": "!C!cFF2F2FQuit game?",
+  "max": 32,
+  "tr": "!C!cFF2F2F¿Salir del juego?"
+ },
+ {
+  "i": 230,
+  "en": "!C!cFF0000Delete selected partner?",
+  "max": 51,
+  "tr": "!C!cFF0000¿Borrar el compañero elegido?"
+ },
+ {
+  "i": 231,
+  "en": "!C!cFF0000[Add Partner Error]!Nno available save slots.!Ndelete a partner and try again.",
+  "max": 132,
+  "tr": "!C!cFF0000[Error al añadir compañero]!NNo hay ranuras libres.!NBorra un compañero e inténtalo de nuevo."
+ },
+ {
+  "i": 232,
+  "en": "!C!cFF0000Cannot receive gift, item bag full.!N Please organize your bag.",
+  "max": 109,
+  "tr": "!C!cFF0000No puedes recibir el regalo, la bolsa está llena.!N Organiza tu bolsa."
+ },
+ {
+  "i": 233,
+  "en": "!C!cFFFFFFProceed with selected class?",
+  "max": 57,
+  "tr": "!C!cFFFFFF¿Continuar con la clase elegida?"
+ },
+ {
+  "i": 234,
+  "en": "!C!cFF2F2FNo available partners.!N Please add a partner.",
+  "max": 84,
+  "tr": "!C!cFF2F2FNo hay compañeros disponibles.!N Añade un compañero."
+ },
+ {
+  "i": 235,
+  "en": "Please try again after upgrading the firmware.",
+  "max": 69,
+  "tr": "Actualiza el firmware e inténtalo de nuevo."
+ },
+ {
+  "i": 236,
+  "en": "!C!cFFFFFF!N%dYear%dMonth%dDay %02dHour%02dMinutes!NPlaytime:%dHours%dMinutes!N!cFF0000%s(Level%d)",
+  "max": 147,
+  "tr": "!C!cFFFFFF!N%d/%d/%d %02d:%02d!NTiempo de juego: %dh %dmin!N!cFF0000%s(Nivel %d)"
+ },
+ {
+  "i": 237,
+  "en": "!cFFFF00!CConnecting to 1588-4263!N!cFF0000!N(Standard usage rates may apply)",
+  "max": 115,
+  "tr": "!cFFFF00!CConectando al 1588-4263!N!cFF0000!N(Pueden aplicar tarifas estándar)"
+ },
+ {
+  "i": 238,
+  "en": "!C!cFFFFFFCall?!N!cFFFF00!C(1588-4263)!NStandard usage rates may apply",
+  "max": 105,
+  "tr": "!C!cFFFFFF¿Llamar?!N!cFFFF00!C(1588-4263)!NPueden aplicar tarifas estándar"
+ },
+ {
+  "i": 239,
+  "en": "!C!cFFFFFFUse of Origin of Life",
+  "max": 46,
+  "tr": "!C!cFFFFFFUsar Origen de la Vida"
+ },
+ {
+  "i": 240,
+  "en": "!C!cFFFF00(Revive on spot without penalties)",
+  "max": 66,
+  "tr": "!C!cFFFF00(Revive aquí sin penalización)"
+ },
+ {
+  "i": 241,
+  "en": "!C!cFFFFFFRevive with penalties",
+  "max": 46,
+  "tr": "!C!cFFFFFFRevivir con penalización"
+ },
+ {
+  "i": 242,
+  "en": "!C!cFF0000(Experience%d%s, Gold%d%s, Durability%d%s Loss)",
+  "max": 85,
+  "tr": "!C!cFF0000(Pierdes EXP %d%s, oro %d%s, durabilidad %d%s)"
+ },
+ {
+  "i": 243,
+  "en": "!C!cFFFFFFGo to Main Menu",
+  "max": 37,
+  "tr": "!C!cFFFFFFIr al menú principal"
+ },
+ {
+  "i": 244,
+  "en": "!C!cFFFFFFNeed !cFF0000%d GOLD!cFFFFFF.",
+  "max": 58,
+  "tr": "!C!cFFFFFFNecesitas !cFF0000%d de ORO!cFFFFFF."
+ },
+ {
+  "i": 245,
+  "en": "!cFFFF00Current max bag slots:%2d!Navailable bag slots:%2d!N!cFF00FFAdditions past the max allowed slots are invalid.!N!N!cFFFFFFUse the item?!N(Bag slots after use:%d)",
+  "max": 252,
+  "tr": "!cFFFF00Ranuras máx. de bolsa:%2d!NRanuras disponibles:%2d!N!cFF00FFLas adiciones por encima del máximo no valen.!N!N!cFFFFFF¿Usar el objeto?!N(Ranuras tras usarlo:%d)"
+ },
+ {
+  "i": 246,
+  "en": "!cFFFF00Current Cash",
+  "max": 32,
+  "tr": "!cFFFF00Saldo actual"
+ },
+ {
+  "i": 247,
+  "en": "Standard usage rates may apply.",
+  "max": 46,
+  "tr": "Pueden aplicar tarifas estándar."
+ },
+ {
+  "i": 248,
+  "en": "(Do not close application during transaction)",
+  "max": 67,
+  "tr": "(No cierres la aplicación durante la transacción)"
+ },
+ {
+  "i": 249,
+  "en": "!cFFFF00(Usage rates\"",
+  "max": 33,
+  "tr": "!cFFFF00(Tarifa\""
+ },
+ {
+  "i": 250,
+  "en": "dollars)!N(tax not included)\", \"(Standard usage rates may apply)",
+  "max": 96,
+  "tr": "dólares)!N(sin impuestos)\", \"(Pueden aplicar tarifas estándar)"
+ },
+ {
+  "i": 251,
+  "en": "!cFF0000(Wired/WIFI connections will function differently.)",
+  "max": 88,
+  "tr": "!cFF0000(Las conexiones cableadas/WIFI funcionan distinto.)"
+ },
+ {
+  "i": 252,
+  "en": "dollars)\", \"(Standard usage rates may apply)",
+  "max": 66,
+  "tr": "dólares)\", \"(Pueden aplicar tarifas estándar)"
+ },
+ {
+  "i": 253,
+  "en": "!C!cFF0000%d!cFFFFFF users!Nregistered !cF89A00%s!cFFFFFF's character.",
+  "max": 105,
+  "tr": "!C!cFF0000%d!cFFFFFF usuarios!Nregistraron el personaje de !cF89A00%s!cFFFFFF."
+ },
+ {
+  "i": 254,
+  "en": "!C!cF89A00[Gift has arrived.]",
+  "max": 43,
+  "tr": "!C!cF89A00[Ha llegado un regalo.]"
+ },
+ {
+  "i": 255,
+  "en": "!cFF0000(Not received: %d)",
+  "max": 39,
+  "tr": "!cFF0000(No recibidos: %d)"
+ },
+ {
+  "i": 256,
+  "en": "!C!cFFFFFFRandom Treasure Chest*%dAcquired!N%s",
+  "max": 69,
+  "tr": "!C!cFFFFFFCofre del tesoro aleatorio*%d obtenido!N%s"
+ },
+ {
+  "i": 257,
+  "en": "!C!cF89A00No items available.",
+  "max": 43,
+  "tr": "!C!cF89A00No hay objetos disponibles."
+ },
+ {
+  "i": 258,
+  "en": "!C!cFFFFFFMoney !cFF0000%dGOLD!cFFFFFF will be spent.!NContinue?",
+  "max": 96,
+  "tr": "!C!cFFFFFFSe gastarán !cFF0000%d de ORO!cFFFFFF.!N¿Continuar?"
+ },
+ {
+  "i": 259,
+  "en": "!cFFFFFF%02d ~ %02d allows for free entry. To enter outside of these times, a !cFF00FF[The ABYSS Entry Pass]!cFFFFFF will be spent.",
+  "max": 196,
+  "tr": "!cFFFFFFDe %02d a %02d la entrada es gratis. Fuera de ese horario se gastará un !cFF00FF[Pase de entrada a The ABYSS]!cFFFFFF."
+ },
+ {
+  "i": 260,
+  "en": "!C!cFFFFFFYou are victorious.",
+  "max": 43,
+  "tr": "!C!cFFFFFF¡Has ganado!"
+ },
+ {
+  "i": 261,
+  "en": "!C!cFFFFFFYou have been defeated.",
+  "max": 49,
+  "tr": "!C!cFFFFFFHas sido derrotado."
+ },
+ {
+  "i": 262,
+  "en": "!C!c5D5D5DNo acquired items.",
+  "max": 42,
+  "tr": "!C!c5D5D5DNo obtuviste objetos."
+ },
+ {
+  "i": 263,
+  "en": "!C!cFFFFFFAdd to revenge list? (Max 4)",
+  "max": 57,
+  "tr": "!C!cFFFFFF¿Añadir a la lista de venganza? (Máx. 4)"
+ },
+ {
+  "i": 264,
+  "en": "!C!cFF0000(3G/WIFI connections will function differently.)",
+  "max": 87,
+  "tr": "!C!cFF0000(Las conexiones 3G/WIFI funcionan distinto.)"
+ },
+ {
+  "i": 265,
+  "en": "!C!cFF2F2FYou already have this recipe.",
+  "max": 58,
+  "tr": "!C!cFF2F2FYa tienes esta receta."
+ },
+ {
+  "i": 266,
+  "en": "!cFFFFFFRecovery successful.",
+  "max": 42,
+  "tr": "!cFFFFFFRecuperación exitosa."
+ },
+ {
+  "i": 267,
+  "en": "!cFF0000Recovery failed!!",
+  "max": 37,
+  "tr": "!cFF0000¡¡Recuperación fallida!!"
+ },
+ {
+  "i": 268,
+  "en": "World map not supported in current area.",
+  "max": 60,
+  "tr": "El mapa del mundo no está disponible en esta zona."
+ },
+ {
+  "i": 269,
+  "en": "!C!cFF00FFSkill Point Purchase: %d!N!NSpend !c00FF00%d ZEN !cFFFFFF to purchase a skill point?!N(Saved upon purchase)",
+  "max": 175,
+  "tr": "!C!cFF00FFCompra de punto de habilidad: %d!N!N¿Gastar !c00FF00%d ZEN !cFFFFFF para comprar un punto de habilidad?!N(Se guarda al comprar)"
+ },
+ {
+  "i": 270,
+  "en": "!C!cFF2F2FCurrent version gifts 10 Origin of Life on game start, and does not support further purchases.",
+  "max": 156,
+  "tr": "!C!cFF2F2FEsta versión regala 10 Origen de la Vida al empezar y no permite más compras."
+ },
+ {
+  "i": 271,
+  "en": "!C!cFF2F2FIncorrect Password.",
+  "max": 43,
+  "tr": "!C!cFF2F2FContraseña incorrecta."
+ },
+ {
+  "i": 272,
+  "en": "!C!cFF0000Real Server->!c00FFFFTest Server!cFFFFFF Copy data?",
+  "max": 91,
+  "tr": "!C!cFF0000Servidor real->!c00FFFFServidor de prueba!cFFFFFF ¿Copiar datos?"
+ },
+ {
+  "i": 273,
+  "en": "!C!cFF0000Test Server->!c00FFFFReal Server!cFFFFFF Copy data? ",
+  "max": 93,
+  "tr": "!C!cFF0000Servidor de prueba->!c00FFFFServidor real!cFFFFFF ¿Copiar datos? "
+ },
+ {
+  "i": 274,
+  "en": "Server Data(Real server->Test server) Copy successful",
+  "max": 79,
+  "tr": "Datos del servidor (real->prueba) copiados con éxito"
+ },
+ {
+  "i": 275,
+  "en": "Server Data(Test Server->Real Server) Copy successful",
+  "max": 79,
+  "tr": "Datos del servidor (prueba->real) copiados con éxito"
+ },
+ {
+  "i": 276,
+  "en": "!C!cFFFFFFNormal mode ends here.!N Great job!",
+  "max": 67,
+  "tr": "!C!cFFFFFFEl modo Normal termina aquí.!N ¡Buen trabajo!"
+ },
+ {
+  "i": 277,
+  "en": "LGT employees cannot use, please understand.!NQuestions? contact zou@gavaplus.co.kr",
+  "max": 124,
+  "tr": "Los empleados de LGT no pueden usarlo, disculpa.!N¿Dudas? Contacta a zou@gavaplus.co.kr"
+ },
+ {
+  "i": 278,
+  "en": "BIGI customers cannot connect to the network. ",
+  "max": 69,
+  "tr": "Los clientes BIGI no pueden conectarse a la red. "
+ },
+ {
+  "i": 279,
+  "en": "!C!cFF2F2FThis version does allow in app purchases.",
+  "max": 76,
+  "tr": "!C!cFF2F2FEsta versión no permite compras en la app."
+ },
+ {
+  "i": 280,
+  "en": "!C!cFFFFFFQuality!c00FFFF'Lowest' !cFFFFFF setting is there for network speed purposes. Expect to see a 1-3 frame difference, depending on your handset. Settings can be accessed in !c00FFFFPlay Sound!cFFFFFF and !c00FFFFGraphic Reduction!cFFFFFF.",
+  "max": 369,
+  "tr": "!C!cFFFFFFLa calidad!c00FFFF'Mínima' !cFFFFFFexiste para mejorar la velocidad de red. Puede variar 1-3 cuadros según tu dispositivo. Ajústalo en !c00FFFFSonido!cFFFFFF y !c00FFFFReducción gráfica!cFFFFFF."
+ },
+ {
+  "i": 281,
+  "en": "!C!cFF2F2FFunction not available for use in No Save areas.",
+  "max": 87,
+  "tr": "!C!cFF2F2FFunción no disponible en zonas sin guardado."
+ },
+ {
+  "i": 282,
+  "en": "!cFFFFFFExtreme Action RPG! Thanks for playing ZENONIA 4!!NHere is !cFF00001,000 ZEN !cFFFFFFas a bonus to our special players!!NTry purchasing some special items in !c00FFFFNetwork Shop !cFFFFFFwith your free ZEN!!N!N<TIP>!NKeep checking your inbox for free event items through !c00FF00[SYSTEM] - [REWARDS]!cFFFFFF.",
+  "max": 474,
+  "tr": "!cFFFFFF¡Action RPG extremo! ¡Gracias por jugar ZENONIA 4!!NAquí tienes !cFF00001,000 ZEN !cFFFFFFde regalo para nuestros jugadores especiales!!N¡Compra objetos especiales en la !c00FFFFTienda en red !cFFFFFFcon tu ZEN gratis!!N!N<CONSEJO>!NRevisa tu buzón para obtener objetos de evento gratis en !c00FF00[SYSTEM] - [REWARDS]!cFFFFFF."
+ }
+]

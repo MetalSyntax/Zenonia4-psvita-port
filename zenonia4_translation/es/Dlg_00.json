@@ -1,0 +1,2582 @@
+[
+ {
+  "i": 0,
+  "en": "!CThis... dream again!",
+  "max": 34,
+  "tr": "!C¡Este sueño otra vez!"
+ },
+ {
+  "i": 1,
+  "en": "!CWhat are they upto...",
+  "max": 35,
+  "tr": "!C¿Qué estarán tramando...?"
+ },
+ {
+  "i": 2,
+  "en": "!CDoesn't look good...!N!N!CHe's in danger!",
+  "max": 64,
+  "tr": "!CNo se ve bien...!N!N!C¡Está en peligro!"
+ },
+ {
+  "i": 3,
+  "en": "!CWh..what?! This guy is..",
+  "max": 39,
+  "tr": "!C¿Q-qué? ¡Este tipo es...!"
+ },
+ {
+  "i": 4,
+  "en": "!CIncredibly strong!",
+  "max": 32,
+  "tr": "!C¡Increíblemente fuerte!"
+ },
+ {
+  "i": 5,
+  "en": "!CThere are just too many...",
+  "max": 42,
+  "tr": "!CSon demasiados..."
+ },
+ {
+  "i": 6,
+  "en": "!CHey!  Get out of here!",
+  "max": 36,
+  "tr": "!C¡Oye! ¡Sal de aquí!"
+ },
+ {
+  "i": 7,
+  "en": "You look like you could use some help.",
+  "max": 57,
+  "tr": "Parece que te vendría bien una mano."
+ },
+ {
+  "i": 8,
+  "en": "!CIs he an ally?",
+  "max": 28,
+  "tr": "!C¿Será un aliado?"
+ },
+ {
+  "i": 9,
+  "en": "There's no end to these punks!",
+  "max": 45,
+  "tr": "¡Estos rufianes no se acaban nunca!"
+ },
+ {
+  "i": 10,
+  "en": "I'll keep these guys busy...!NGo ahead and...",
+  "max": 67,
+  "tr": "Los mantendré ocupados...!NVe y..."
+ },
+ {
+  "i": 11,
+  "en": "!CImpossible!  There's too many!",
+  "max": 48,
+  "tr": "!C¡Imposible! ¡Son demasiados!"
+ },
+ {
+  "i": 12,
+  "en": "Well...",
+  "max": 19,
+  "tr": "Bueno..."
+ },
+ {
+  "i": 13,
+  "en": "Don't worry about me... Go you fool!",
+  "max": 54,
+  "tr": "No te preocupes por mí... ¡Vete, tonto!"
+ },
+ {
+  "i": 14,
+  "en": "Yo buckethead!  If you and your cronies want to follow that guy...!N...You'll have to deal with my sword.!N!NCome at me!!",
+  "max": 181,
+  "tr": "¡Oye, cabeza de cubo! Si tú y tus secuaces quieren seguir a ese tipo...!N...tendrán que pasar por mi espada.!N!N¡Vengan por mí!"
+ },
+ {
+  "i": 15,
+  "en": "!C!cFFFF00Chapter 1.Seeking Truth!cFFFFFF",
+  "max": 61,
+  "tr": "!C!cFFFF00Capítulo 1. En busca de la verdad!cFFFFFF"
+ },
+ {
+  "i": 16,
+  "en": "Regret? ?",
+  "max": 21,
+  "tr": "¿Regret? ¿?"
+ },
+ {
+  "i": 17,
+  "en": "RE! GU! RET!",
+  "max": 24,
+  "tr": "¡RE! ¡GU! ¡RET!"
+ },
+ {
+  "i": 18,
+  "en": "Y..yes?  Dad?  ",
+  "max": 27,
+  "tr": "S-sí... ¿Papá?  "
+ },
+ {
+  "i": 19,
+  "en": "You weren't still sleeping, were you?",
+  "max": 55,
+  "tr": "No seguías durmiendo, ¿verdad?"
+ },
+ {
+  "i": 20,
+  "en": "Um... of course not!  !NI was just.. uh, studying!  ",
+  "max": 78,
+  "tr": "Eh... ¡claro que no!  !NSolo estaba... este, estudiando.  "
+ },
+ {
+  "i": 21,
+  "en": "No need for excuses.!NThere isn't much to do in this tiny town anyway...!N",
+  "max": 111,
+  "tr": "No necesitas excusas.!NDe todos modos, hay poco que hacer en este pueblito...!N"
+ },
+ {
+  "i": 22,
+  "en": "Hehe no kidding.!NHey if you're bored, can you teach me your sword technique?!NPlease???",
+  "max": 132,
+  "tr": "Jeje, ni que lo digas.!NOye, si estás aburrido, ¿puedes enseñarme tu técnica de espada?!N¿¿¿Por favor???"
+ },
+ {
+  "i": 23,
+  "en": "Son, we live in peaceful times...!NWhy do you want to learn my sword technique?",
+  "max": 118,
+  "tr": "Hijo, vivimos tiempos de paz...!N¿Para qué quieres aprender mi técnica de espada?"
+ },
+ {
+  "i": 24,
+  "en": "I'm tired of hunting slimes...!Nand I want to face the haunted monsters I hear about deep in Eraes Forest.!N",
+  "max": 162,
+  "tr": "Estoy harto de cazar slimes...!Ny quiero enfrentarme a los monstruos embrujados de los que oigo hablar en lo profundo de Eraes Forest.!N"
+ },
+ {
+  "i": 25,
+  "en": "You insolent brat!!NHow many times have I told you never to mention that place?!",
+  "max": 120,
+  "tr": "¡Mocoso insolente!!N¿Cuántas veces te he dicho que jamás menciones ese lugar?"
+ },
+ {
+  "i": 26,
+  "en": "Oh.... right.",
+  "max": 25,
+  "tr": "Ah... claro."
+ },
+ {
+  "i": 27,
+  "en": "(Geez I can't say anything...)!N(He gets like this whenever I mention Eraes Forest)",
+  "max": 124,
+  "tr": "(Vaya, no puedo decir nada...)!N(Se pone así cada vez que menciono Eraes Forest)"
+ },
+ {
+  "i": 28,
+  "en": "If you're so bored,",
+  "max": 31,
+  "tr": "Si estás tan aburrido,"
+ },
+ {
+  "i": 29,
+  "en": "Visit Mrs. Tender at the house below ours.!NShe wanted to see you for something...!N...and never mention Eraes Forest ever again.",
+  "max": 193,
+  "tr": "visita a la señora Tender, en la casa de abajo.!NQuería verte por algo...!N...y jamás vuelvas a mencionar Eraes Forest."
+ },
+ {
+  "i": 30,
+  "en": "Good morning Mrs. Tender.",
+  "max": 37,
+  "tr": "Buenos días, señora Tender."
+ },
+ {
+  "i": 31,
+  "en": "Oh Regret!  You're here!",
+  "max": 36,
+  "tr": "¡Oh, Regret! ¡Qué bueno que viniste!"
+ },
+ {
+  "i": 32,
+  "en": "Yes, my dad mentioned you wanted to see me.",
+  "max": 64,
+  "tr": "Sí, mi papá dijo que quería verme."
+ },
+ {
+  "i": 33,
+  "en": "Yes yes. You know Billy?  The shop owner down the road?!NHe always mines Bronze for me.!NUnfortunately he injured his leg last week and I'm all out of Bronze.!NDo you think you can get me some instead?",
+  "max": 301,
+  "tr": "Sí, sí. ¿Conoces a Billy? ¿El dueño de la tienda del camino?!NSiempre me consigue Bronce de la mina.!NPor desgracia se lastimó la pierna la semana pasada y me quedé sin Bronce.!N¿Crees que podrías conseguírmelo tú?"
+ },
+ {
+  "i": 34,
+  "en": "Bronze, you say?",
+  "max": 28,
+  "tr": "¿Bronce, dice?"
+ },
+ {
+  "i": 35,
+  "en": "Yep. If you head to North Eraes Forest, you'll see Shiny Ore.!NMine those for bronze.",
+  "max": 127,
+  "tr": "Sí. Si vas al norte de Eraes Forest, verás Mineral brillante.!NMinéalo para sacar bronce."
+ },
+ {
+  "i": 36,
+  "en": "Well... I suppose I could...",
+  "max": 42,
+  "tr": "Bueno... supongo que podría..."
+ },
+ {
+  "i": 37,
+  "en": "If you do, I got some of my famous meat loaf with your name on it!",
+  "max": 99,
+  "tr": "¡Si lo haces, tengo mi famoso pastel de carne con tu nombre!"
+ },
+ {
+  "i": 38,
+  "en": "Ah...  !NNo, that won't be necessary.",
+  "max": 55,
+  "tr": "Ah...  !NNo, no hace falta."
+ },
+ {
+  "i": 39,
+  "en": "Not a fan of meat loaf. huh...  ",
+  "max": 48,
+  "tr": "No te gusta el pastel de carne, ¿eh?  "
+ },
+ {
+  "i": 40,
+  "en": "How about... a girlfriend!!NI hear Billy's daughter is back from her vacation!",
+  "max": 117,
+  "tr": "¿Y qué tal... una novia?!N¡Dicen que la hija de Billy volvió de sus vacaciones!"
+ },
+ {
+  "i": 41,
+  "en": "!!!......Bronze, here I come!",
+  "max": 43,
+  "tr": "¡¡¡......Bronce, allá voy!"
+ },
+ {
+  "i": 42,
+  "en": "You'll need a Mining Pick, here you can take this one.!NAs for Mining, just stand in front of the node and press the Attack Key.!NI need 5 pieces. Think you can handle it?",
+  "max": 256,
+  "tr": "Necesitarás un Pico de minero, toma este.!NPara minar, párate frente al filón y pulsa la tecla de Ataque.!NNecesito 5 piezas. ¿Crees que puedas?"
+ },
+ {
+  "i": 43,
+  "en": "Yes yes - I'm on my way!",
+  "max": 36,
+  "tr": "¡Sí, sí, ya voy!"
+ },
+ {
+  "i": 44,
+  "en": "Where's that kid running off to now?",
+  "max": 54,
+  "tr": "¿Adónde va corriendo ese muchacho ahora?"
+ },
+ {
+  "i": 45,
+  "en": "Oh it's nothing important.",
+  "max": 39,
+  "tr": "Ah, no es nada importante."
+ },
+ {
+  "i": 46,
+  "en": "Anyway... do you have what I asked?",
+  "max": 52,
+  "tr": "En fin... ¿trajiste lo que te pedí?"
+ },
+ {
+  "i": 47,
+  "en": "Ah yes... one second..",
+  "max": 34,
+  "tr": "Ah, sí... un segundo..."
+ },
+ {
+  "i": 48,
+  "en": "Here you go.  Ice pack and bandages.",
+  "max": 54,
+  "tr": "Aquí tienes. Bolsa de hielo y vendas."
+ },
+ {
+  "i": 49,
+  "en": "Thanks a lot.!NI always seem to be in your debt. !NAfter learning Jujitsu from her trip to Brazil, my daughter is always asking me to be her sparring partner.!NShe really has a talent for it!",
+  "max": 286,
+  "tr": "Mil gracias.!NSiempre termino en deuda contigo.!NDespués de aprender Jujitsu en su viaje a Brasil, mi hija siempre me pide que sea su compañero de práctica.!N¡Tiene mucho talento!"
+ },
+ {
+  "i": 50,
+  "en": "Oh really?  Ha ha... hehehe...!N(Now I feel bad for Regret...)",
+  "max": 93,
+  "tr": "¿En serio? Ja, ja... jeje...!N(Ahora me da pena Regret...)"
+ },
+ {
+  "i": 51,
+  "en": "Done! 5 pieces of Bronze.!NMining is easier than I thought!!NQuite the upper body exercise.",
+  "max": 136,
+  "tr": "¡Listo! 5 piezas de Bronce.!N¡Minar es más fácil de lo que pensé!!NUn buen ejercicio para la parte superior del cuerpo."
+ },
+ {
+  "i": 52,
+  "en": "Let's head back to town!",
+  "max": 36,
+  "tr": "¡Volvamos al pueblo!"
+ },
+ {
+  "i": 53,
+  "en": "It's getting dark already...!NBetter hurry.",
+  "max": 64,
+  "tr": "Ya está oscureciendo...!NMejor me apuro."
+ },
+ {
+  "i": 54,
+  "en": "Dad!",
+  "max": 16,
+  "tr": "¡Papá!"
+ },
+ {
+  "i": 55,
+  "en": "This is no place for you.!NGo back to where you belong!",
+  "max": 82,
+  "tr": "Este no es lugar para ti.!N¡Vuelve a donde perteneces!"
+ },
+ {
+  "i": 56,
+  "en": "If you won't let him go...!NI must end you!!",
+  "max": 66,
+  "tr": "Si no lo dejas ir...!N¡tendré que acabar contigo!"
+ },
+ {
+  "i": 57,
+  "en": "STOP!!!",
+  "max": 19,
+  "tr": "¡¡¡ALTO!!!"
+ },
+ {
+  "i": 58,
+  "en": "Try all you want...!NYou'll never get out of here.",
+  "max": 75,
+  "tr": "Inténtalo cuanto quieras...!NNunca saldrás de aquí."
+ },
+ {
+  "i": 59,
+  "en": "Stop right there!",
+  "max": 29,
+  "tr": "¡Alto ahí!"
+ },
+ {
+  "i": 60,
+  "en": "Hey now.  Calm down.",
+  "max": 32,
+  "tr": "Oye, oye. Cálmate."
+ },
+ {
+  "i": 61,
+  "en": "Who are you??!NAnd why are you attacking my dad!",
+  "max": 72,
+  "tr": "¿¿Quién eres??!N¡¿Y por qué atacas a mi papá?!"
+ },
+ {
+  "i": 62,
+  "en": "Wait you...!NThe man from my dreams!",
+  "max": 54,
+  "tr": "Espera, tú...!N¡El hombre de mis sueños!"
+ },
+ {
+  "i": 63,
+  "en": "I'm you from the future.. !NHere to change my fate.!NListen carefully to what I say next.",
+  "max": 133,
+  "tr": "Soy tú del futuro..!NVine a cambiar mi destino.!NEscucha con atención lo que voy a decirte."
+ },
+ {
+  "i": 64,
+  "en": "So you're me from the future,!NTelling me that I'm already dead... and I'm living in a fantasy in my mind?!NAnd you expect me to believe this?!?  You're crazy!!",
+  "max": 240,
+  "tr": "¿Así que eres yo del futuro,!Ny me dices que ya estoy muerto... y que vivo en una fantasía de mi mente?!N¿Y esperas que te crea?!? ¡Estás loco!"
+ },
+ {
+  "i": 65,
+  "en": "Urrgh...",
+  "max": 20,
+  "tr": "Urrgh..."
+ },
+ {
+  "i": 66,
+  "en": "(He's badly hurt!!)",
+  "max": 31,
+  "tr": "(¡Está muy herido!)"
+ },
+ {
+  "i": 67,
+  "en": "Regret, I have no time for details.!NAwaken from your trance!  Your unconscious knows the truth.",
+  "max": 144,
+  "tr": "Regret, no tengo tiempo para detalles.!N¡Despierta de tu trance! Tu subconsciente conoce la verdad."
+ },
+ {
+  "i": 68,
+  "en": "!CWait for me, my dear Chael...",
+  "max": 46,
+  "tr": "!CEspérame, mi querida Chael..."
+ },
+ {
+  "i": 69,
+  "en": "!Cthis time I won't fail, I promise.",
+  "max": 54,
+  "tr": "!CEsta vez no fallaré, lo prometo."
+ },
+ {
+  "i": 70,
+  "en": "!Cit seems my time in this world is up...",
+  "max": 61,
+  "tr": "!CParece que mi tiempo en este mundo se acabó..."
+ },
+ {
+  "i": 71,
+  "en": "Thanks to you...!NYou have a lot of explaining to do.",
+  "max": 79,
+  "tr": "Gracias a ti...!NMe debes muchas explicaciones."
+ },
+ {
+  "i": 72,
+  "en": "!C!cFF0000Urgghaah!",
+  "max": 31,
+  "tr": "!C!cFF0000¡Urgghaah!"
+ },
+ {
+  "i": 73,
+  "en": "I....!NDied.",
+  "max": 24,
+  "tr": "Yo...!NMurí."
+ },
+ {
+  "i": 74,
+  "en": "Regained your memory, Regret?",
+  "max": 43,
+  "tr": "¿Recuperaste la memoria, Regret?"
+ },
+ {
+  "i": 75,
+  "en": "You sacrificed yourself to defeat Dark Lord Antione...!Nand as a result, became trapped here in the Land of the Fallen.",
+  "max": 178,
+  "tr": "Te sacrificaste para derrotar al Señor Oscuro Antione...!Ny por eso quedaste atrapado aquí, en Land of the Fallen."
+ },
+ {
+  "i": 76,
+  "en": "Soon after, another Dark Lord named Shaturu arose and terrorized the masses.!NHis forces trampled the land... and the world fell in crisis yet again.",
+  "max": 223,
+  "tr": "Poco después surgió otro Señor Oscuro, Shaturu, que aterrorizó a las masas.!NSus fuerzas arrasaron la tierra... y el mundo cayó en crisis una vez más."
+ },
+ {
+  "i": 77,
+  "en": "The Great Creator sent a fairy named Anya to this place to revive me, after which I found myself in our world again.",
+  "max": 174,
+  "tr": "El Gran Creador envió a un hada llamada Anya a este lugar para revivirme, y después me encontré de nuevo en nuestro mundo."
+ },
+ {
+  "i": 78,
+  "en": "But I failed in vanquishing Shaturu...!Nand just moments prior to my defeat, Anya turned back time to bring me here.",
+  "max": 174,
+  "tr": "Pero fracasé en derrotar a Shaturu...!Ny justo antes de mi derrota, Anya hizo retroceder el tiempo para traerme aquí."
+ },
+ {
+  "i": 79,
+  "en": "Listen, the Dark Lord got me pretty good, I won't last much longer...  !NI'm going to transfer what's left of my power to you.!NSucceed where I failed, defeat Shaturu and set things straight!",
+  "max": 286,
+  "tr": "Escucha, el Señor Oscuro me dio una buena paliza, no duraré mucho...  !NVoy a transferirte lo que queda de mi poder.!N¡Triunfa donde yo fallé, derrota a Shaturu y arregla las cosas!"
+ },
+ {
+  "i": 80,
+  "en": "Arrgh...",
+  "max": 20,
+  "tr": "Arrgh..."
+ },
+ {
+  "i": 81,
+  "en": "!C!cFFFFFFHe explains the situation.",
+  "max": 54,
+  "tr": "!C!cFFFFFFÉl explica la situación."
+ },
+ {
+  "i": 82,
+  "en": "!C!cFFFFFFThe Dark Lord got me pretty good... I won't last much longer.",
+  "max": 106,
+  "tr": "!C!cFFFFFFEl Señor Oscuro me dio una buena paliza... no duraré mucho."
+ },
+ {
+  "i": 83,
+  "en": "!C!cFFFFFFI'm going to transfer what's left of my power to you.",
+  "max": 94,
+  "tr": "!C!cFFFFFFVoy a transferirte lo que queda de mi poder."
+ },
+ {
+  "i": 84,
+  "en": "This is crazy talk! !NAnyway it was nice meeting you and all, but I have matters to attend to...!NGood luck and goodbye!",
+  "max": 180,
+  "tr": "¡Esto es una locura! !NBueno, fue un gusto conocerte y todo eso, pero tengo asuntos que atender...!N¡Buena suerte y adiós!"
+ },
+ {
+  "i": 85,
+  "en": "Keuuugh..",
+  "max": 21,
+  "tr": "Keuuugh.."
+ },
+ {
+  "i": 86,
+  "en": "What?!  This place is...",
+  "max": 36,
+  "tr": "¿Qué? ¡Este lugar es...!"
+ },
+ {
+  "i": 87,
+  "en": "Finally seeing straight?",
+  "max": 36,
+  "tr": "¿Por fin ves bien?"
+ },
+ {
+  "i": 88,
+  "en": "Anya...?",
+  "max": 20,
+  "tr": "¿Anya...?"
+ },
+ {
+  "i": 89,
+  "en": "Anya? Is that my name?",
+  "max": 34,
+  "tr": "¿Anya? ¿Ese es mi nombre?"
+ },
+ {
+  "i": 90,
+  "en": "I don't know what happened to you, but this place always looked like this.!NYou must have been hallucinating.",
+  "max": 163,
+  "tr": "No sé qué te pasó, pero este lugar siempre fue así.!NDebes haber estado alucinando."
+ },
+ {
+  "i": 91,
+  "en": "I'm out of my imaginary world...!NWhy do I still look like a young boy?",
+  "max": 106,
+  "tr": "Salí de mi mundo imaginario...!N¿Por qué sigo viéndome como un niño?"
+ },
+ {
+  "i": 92,
+  "en": "Why are you asking me??!NMy head feels like a train ran over it...!NI can't remember anything!!",
+  "max": 142,
+  "tr": "¿¿Por qué me lo preguntas a mí??!NSiento la cabeza como si me hubiera pasado un tren por encima...!N¡No recuerdo nada!"
+ },
+ {
+  "i": 93,
+  "en": "That strange man from the future...!Nsaid he came here when a fairy turned back time.!NHe went on to mention how he failed to defeat Dark Lord Shaturu, and that now I must do it.",
+  "max": 267,
+  "tr": "Ese extraño hombre del futuro...!Ndijo que vino aquí cuando un hada hizo retroceder el tiempo.!NTambién dijo que fracasó en derrotar al Señor Oscuro Shaturu, y que ahora me toca hacerlo a mí."
+ },
+ {
+  "i": 94,
+  "en": "Shaturu? What's that?!NI have no idea what's going on!  Gah!",
+  "max": 90,
+  "tr": "¿Shaturu? ¿Qué es eso?!N¡No tengo idea de lo que está pasando! ¡Gah!"
+ },
+ {
+  "i": 95,
+  "en": "Anya!",
+  "max": 17,
+  "tr": "¡Anya!"
+ },
+ {
+  "i": 96,
+  "en": "Eeek~!!NWhat the heck are those!",
+  "max": 48,
+  "tr": "¡Iiiih!!N¡¿Qué rayos son esas cosas?!"
+ },
+ {
+  "i": 97,
+  "en": "Kehehehehe....",
+  "max": 26,
+  "tr": "Kehehehehe...."
+ },
+ {
+  "i": 98,
+  "en": "Anya!  Get behind me now!",
+  "max": 37,
+  "tr": "¡Anya! ¡Ponte detrás de mí, ya!"
+ },
+ {
+  "i": 99,
+  "en": "No sweat.",
+  "max": 21,
+  "tr": "Sin problema."
+ },
+ {
+  "i": 100,
+  "en": "What did those things want?",
+  "max": 40,
+  "tr": "¿Qué querían esas cosas?"
+ },
+ {
+  "i": 101,
+  "en": "I remember him saying everything around me is a lie...!Nand that all will make sense once I awaken.!NDoes this mean... the villagers are...!NUgh, this is insane!",
+  "max": 241,
+  "tr": "Recuerdo que dijo que todo a mi alrededor es mentira...!Ny que todo tendrá sentido cuando despierte.!N¿Significa eso... que los aldeanos son...?!NUgh, ¡esto es una locura!"
+ },
+ {
+  "i": 102,
+  "en": "What a disturbing place.!NI suppose we can stick together till we get out of here.",
+  "max": 123,
+  "tr": "Qué lugar tan inquietante.!NSupongo que podemos seguir juntos hasta salir de aquí."
+ },
+ {
+  "i": 103,
+  "en": "Good thinking.!NBut how are we supposed to do that?",
+  "max": 76,
+  "tr": "Buena idea.!NPero ¿cómo se supone que lo hagamos?"
+ },
+ {
+  "i": 104,
+  "en": "Wait, that man!",
+  "max": 27,
+  "tr": "¡Espera, ese hombre!"
+ },
+ {
+  "i": 105,
+  "en": "Huh?",
+  "max": 16,
+  "tr": "¿Eh?"
+ },
+ {
+  "i": 106,
+  "en": "That man from Eraes village, the one who was fighting with future... you!",
+  "max": 109,
+  "tr": "Ese hombre de la aldea de Eraes, el que peleaba con el tú... del futuro."
+ },
+ {
+  "i": 107,
+  "en": "You mean... dad??!?",
+  "max": 31,
+  "tr": "¿Te refieres a... papá??!?"
+ },
+ {
+  "i": 108,
+  "en": "Ugh you just don't get it do you?!NThat guy isn't your dad at all!!NHe's a deceiver using your memory to hide himself... a Monster!",
+  "max": 196,
+  "tr": "Ugh, ¿de verdad no lo entiendes?!N¡Ese tipo no es tu papá para nada!!N¡Es un impostor que usa tus recuerdos para esconderse... un Monstruo!"
+ },
+ {
+  "i": 109,
+  "en": "Yeah...  if we're gonna get out of here, we better find that guy!",
+  "max": 97,
+  "tr": "Sí...  ¡si queremos salir de aquí, más vale encontrar a ese tipo!"
+ },
+ {
+  "i": 110,
+  "en": "Can you remember anything?!NAnything at all?",
+  "max": 66,
+  "tr": "¿Recuerdas algo?!N¿Lo que sea?"
+ },
+ {
+  "i": 111,
+  "en": "Hmmmmm....",
+  "max": 22,
+  "tr": "Mmmmm...."
+ },
+ {
+  "i": 112,
+  "en": "We can't just start wandering around aimlessly, now can we?!",
+  "max": 90,
+  "tr": "No podemos andar vagando sin rumbo, ¿o sí?"
+ },
+ {
+  "i": 113,
+  "en": "Oh! East of Town!!",
+  "max": 30,
+  "tr": "¡Oh! ¡Al este del pueblo!"
+ },
+ {
+  "i": 114,
+  "en": "East of town?",
+  "max": 25,
+  "tr": "¿Al este del pueblo?"
+ },
+ {
+  "i": 115,
+  "en": "He always told me never to go to the forest East of town.!NSomething important has to be there, I'm sure of it!!N",
+  "max": 169,
+  "tr": "Siempre me decía que nunca fuera al bosque al este del pueblo.!N¡Algo importante tiene que haber ahí, estoy seguro!!N"
+ },
+ {
+  "i": 116,
+  "en": "So you're not completely useless after all...!NLead the way!",
+  "max": 90,
+  "tr": "Así que no eres tan inútil después de todo...!N¡Guíame!"
+ },
+ {
+  "i": 117,
+  "en": "Whoa...Creatures live in the dreariest of places.",
+  "max": 73,
+  "tr": "Vaya... Las criaturas viven en los lugares más sombríos."
+ },
+ {
+  "i": 118,
+  "en": "I'm getting a powerful energy read from these guys...!NI hope that monster dad of yours taught you some moves!",
+  "max": 165,
+  "tr": "Percibo una energía poderosa en estos tipos...!N¡Espero que ese papá monstruo tuyo te haya enseñado algunos movimientos!"
+ },
+ {
+  "i": 119,
+  "en": "Nobody here...!NShould we head back to the village?",
+  "max": 76,
+  "tr": "Aquí no hay nadie...!N¿Volvemos a la aldea?"
+ },
+ {
+  "i": 120,
+  "en": "Wait!",
+  "max": 17,
+  "tr": "¡Espera!"
+ },
+ {
+  "i": 121,
+  "en": "It's a seal!",
+  "max": 24,
+  "tr": "¡Es un sello!"
+ },
+ {
+  "i": 122,
+  "en": ".....Seal?",
+  "max": 22,
+  "tr": ".....¿Sello?"
+ },
+ {
+  "i": 123,
+  "en": "I feel a powerful energy emanating from this stone monument.",
+  "max": 90,
+  "tr": "Siento una energía poderosa que emana de este monumento de piedra."
+ },
+ {
+  "i": 124,
+  "en": "Umm....what?",
+  "max": 24,
+  "tr": "Eeeh... ¿qué?"
+ },
+ {
+  "i": 125,
+  "en": "You... are so... SLOW!!NIt means until we destroy it, we're not going anywhere!",
+  "max": 118,
+  "tr": "Eres... tan... ¡¡LENTO!!N¡Significa que hasta que lo destruyamos, no iremos a ninguna parte!"
+ },
+ {
+  "i": 126,
+  "en": "Are you sure that's the only way?",
+  "max": 49,
+  "tr": "¿Seguro que es la única manera?"
+ },
+ {
+  "i": 127,
+  "en": "Hrm...",
+  "max": 18,
+  "tr": "Hmm..."
+ },
+ {
+  "i": 128,
+  "en": "Wh..what's happening...!NYou can't see it, but this stone resists my energy.!NI... don't know what else to do!",
+  "max": 165,
+  "tr": "Q-qué pasa...!NNo puedes verlo, pero esta piedra resiste mi energía.!N¡No sé qué más hacer!"
+ },
+ {
+  "i": 129,
+  "en": "Let's see,!NLook, attacking it isn't going to do anything.  !NRemoving this seal requires not physical strength, but Magic.",
+  "max": 184,
+  "tr": "A ver,!NMira, atacarlo no servirá de nada.  !NRomper este sello no requiere fuerza física, sino Magia."
+ },
+ {
+  "i": 130,
+  "en": "If I can just access some spirit energy, I should be able to overcome it.!NOnly if I had some Spirit Dust...",
+  "max": 162,
+  "tr": "Si logro acceder a algo de energía espiritual, podré superarlo.!NSi tuviera Polvo espiritual..."
+ },
+ {
+  "i": 131,
+  "en": "Spirit Dust?!NI think some of those monsters we fought earlier had it...!NHow many do you need?",
+  "max": 142,
+  "tr": "¿Polvo espiritual?!NCreo que algunos de esos monstruos que enfrentamos antes lo tenían...!N¿Cuántos necesitas?"
+ },
+ {
+  "i": 132,
+  "en": "Not much...!NBut if I'm to channel the ancestral forces of Heaven and Earth, I'll need 5 pieces.!NI'm going to start meditating, hurry before your monster-dad shows up!",
+  "max": 252,
+  "tr": "No muchos...!NPero si voy a canalizar las fuerzas ancestrales del Cielo y la Tierra, necesitaré 5 piezas.!NVoy a empezar a meditar, ¡date prisa antes de que aparezca tu papá monstruo!"
+ },
+ {
+  "i": 133,
+  "en": "Anya!!!NHere you go, Spirit Dust.",
+  "max": 49,
+  "tr": "¡¡¡Anya!!!NToma, Polvo espiritual."
+ },
+ {
+  "i": 134,
+  "en": "Yeah, this should do it!",
+  "max": 36,
+  "tr": "¡Sí, con esto bastará!"
+ },
+ {
+  "i": 135,
+  "en": "Uhmm,!NAre you almost done.... yet?!NAn...ya??",
+  "max": 69,
+  "tr": "Eeeh,!N¿ya casi terminas... todavía?!N¿An...ya??"
+ },
+ {
+  "i": 136,
+  "en": "...Ack!  Stop interrupting me!!NDo you think it's EASY channeling angry spirits??!NGet away from me while I concentrate!  Geez!",
+  "max": 190,
+  "tr": "...¡Ack! ¡Deja de interrumpirme!!N¿Crees que es FÁCIL canalizar espíritus furiosos??!N¡Aléjate de mí mientras me concentro! ¡Caramba!"
+ },
+ {
+  "i": 138,
+  "en": "REGRET!!",
+  "max": 20,
+  "tr": "¡¡REGRET!!"
+ },
+ {
+  "i": 139,
+  "en": "D..Dad!!NAnd Mrs. Tender... and Mr. Billy.",
+  "max": 63,
+  "tr": "¡P-Papá!!NY la señora Tender... y el señor Billy."
+ },
+ {
+  "i": 140,
+  "en": "That evil flying creature is warping your fragile little mind!",
+  "max": 93,
+  "tr": "¡Esa criatura voladora malvada está pervirtiendo tu frágil mente!"
+ },
+ {
+  "i": 141,
+  "en": "Regret... don't be fooled by the fairy.!NBe a good boy and come this way.",
+  "max": 109,
+  "tr": "Regret... no te dejes engañar por el hada.!NSé un buen chico y ven por aquí."
+ },
+ {
+  "i": 142,
+  "en": "B..but....",
+  "max": 22,
+  "tr": "P-pero...."
+ },
+ {
+  "i": 143,
+  "en": "Child, did you not hear me?!",
+  "max": 42,
+  "tr": "Niño, ¿no me oíste?"
+ },
+ {
+  "i": 144,
+  "en": "Yeeek!",
+  "max": 18,
+  "tr": "¡Iiiih!"
+ },
+ {
+  "i": 145,
+  "en": "Wh..who are you!",
+  "max": 28,
+  "tr": "¿Q-quién eres?"
+ },
+ {
+  "i": 146,
+  "en": "It's me Regret!!NYour dad, Dupre!!NSnap out of it!",
+  "max": 75,
+  "tr": "¡Soy yo, Regret!!N¡Tu papá, Dupre!!N¡Reacciona!"
+ },
+ {
+  "i": 147,
+  "en": "No... My father's name was Pardon.!NHe abandoned the Knight Templar to raise me, !Nand adopted the name Pardon to avoid suspicion...!Nand he never ran from his enemy like a pansy!",
+  "max": 268,
+  "tr": "No... Mi padre se llamaba Pardon.!NAbandonó a los Templarios para criarme,!Ny adoptó el nombre de Pardon para no levantar sospechas...!N¡y jamás huyó de su enemigo como un cobarde!"
+ },
+ {
+  "i": 148,
+  "en": "...Silly fool!!NSo your memory returned, has it?!NTrust me when I say... you'll soon wish it hadn't!",
+  "max": 150,
+  "tr": "...¡Qué tonto!!N¿Así que volvió tu memoria?!NCréeme... ¡pronto desearás que no lo hubiera hecho!"
+ },
+ {
+  "i": 149,
+  "en": "Now face the wrath of the Fallen Realm warden...!NI, Azimet, will be your judge and executioner!",
+  "max": 144,
+  "tr": "Ahora enfrenta la ira del guardián del Fallen Realm...!N¡Yo, Azimet, seré tu juez y verdugo!"
+ },
+ {
+  "i": 150,
+  "en": "So this is what you really look like... ",
+  "max": 60,
+  "tr": "Así que esto es lo que realmente eres... "
+ },
+ {
+  "i": 151,
+  "en": "and to think, I was enslaved by the likes of you... I'm taking you down!",
+  "max": 108,
+  "tr": "y pensar que fui esclavizado por alguien como tú... ¡voy a derribarte!"
+ },
+ {
+  "i": 152,
+  "en": "Ha ha ha ha ha!",
+  "max": 27,
+  "tr": "¡Ja, ja, ja, ja, ja!"
+ },
+ {
+  "i": 153,
+  "en": "Defeat?  Me?!NHehehe..!NAll things in our world flow by the will of the Great Creator.",
+  "max": 129,
+  "tr": "¿Derrota? ¿Yo?!NJeje..!NTodo en nuestro mundo fluye por voluntad del Gran Creador."
+ },
+ {
+  "i": 154,
+  "en": "Will of the Great Creator...?",
+  "max": 43,
+  "tr": "¿Voluntad del Gran Creador...?"
+ },
+ {
+  "i": 155,
+  "en": "To live in your happiest life moment in all of eternity, trapped within the vestiges of your own mind...!NThis... is your destiny!",
+  "max": 195,
+  "tr": "Vivir el momento más feliz de tu vida por toda la eternidad, atrapado en los vestigios de tu propia mente...!NEse... es tu destino."
+ },
+ {
+  "i": 156,
+  "en": "Why?!!NWhy me?!NAnd where the heck is this?",
+  "max": 64,
+  "tr": "¡¿Por qué?!N¿Por qué yo?!N¿Y dónde rayos estamos?"
+ },
+ {
+  "i": 157,
+  "en": "HAHAHA! Don't hurt yourself by thinking too hard now!!NJust know this - after I beat you for your insolence in a few moments, you'll wake up not remembering any of this. !NYou will think I'm your father again, and you will be happy... FOREVER.",
+  "max": 364,
+  "tr": "¡JAJAJA! ¡No te lastimes pensando demasiado!!NSolo sabe esto: cuando te derrote por tu insolencia en unos instantes, despertarás sin recordar nada de esto. !NVolverás a creer que soy tu padre, y serás feliz... PARA SIEMPRE."
+ },
+ {
+  "i": 158,
+  "en": "No... NO!  I must find the truth.!NIf you won't tell me, then... well, I'll just have to make you!",
+  "max": 147,
+  "tr": "No... ¡NO! Debo encontrar la verdad.!NSi tú no me la dices, entonces... ¡tendré que obligarte!"
+ },
+ {
+  "i": 159,
+  "en": "With what?  Your cute human arms?!!NHAHAHAHA! This is the Land of the Fallen!  !NI am all powerful here.  I'm sorry but there just is no way!",
+  "max": 211,
+  "tr": "¿Con qué? ¿Con tus lindos bracitos humanos?!NJAJAJAJA ¡Esto es Land of the Fallen!  !NAquí soy todopoderoso. ¡Lo siento, pero no hay forma!"
+ },
+ {
+  "i": 160,
+  "en": "We'll just see about that.",
+  "max": 39,
+  "tr": "Ya lo veremos."
+ },
+ {
+  "i": 161,
+  "en": "Th...this can't be...!NI... the warden of the Dark Lord's souls...!NHere, I am God!!!NURRRGGHAAAA!",
+  "max": 147,
+  "tr": "E-esto no puede ser...!NYo... el guardián de las almas del Señor Oscuro...!N¡Aquí, yo soy Dios!!NURRRGGHAAAA!"
+ },
+ {
+  "i": 162,
+  "en": "..Dark Lord's souls..?!N(Does this mean Ladon's energy really lives within me...like future-me said?)",
+  "max": 151,
+  "tr": "..¿Almas del Señor Oscuro..?!N(¿Significa que la energía de Ladon realmente vive en mí... como dijo el yo del futuro?)"
+ },
+ {
+  "i": 163,
+  "en": "Your power... where does it come from?!NIs it the soul energy of Ladon?",
+  "max": 106,
+  "tr": "Tu poder... ¿de dónde viene?!N¿Es la energía del alma de Ladon?"
+ },
+ {
+  "i": 164,
+  "en": "No... it has nothing to do with Ladon.!NI am Regret, son of Knight Templar Pardon, and it is why you lost to me!!N",
+  "max": 171,
+  "tr": "No... no tiene nada que ver con Ladon.!NSoy Regret, hijo del Templario Pardon, y por eso perdiste contra mí.!N"
+ },
+ {
+  "i": 165,
+  "en": "Hurgh...!NThe Dark energy within me was what held together the Land of the Fallen...!N..and as I perish, so will this island.!NYou may have defeated the seal, but our fates... will be the same.",
+  "max": 289,
+  "tr": "Hurgh...!NLa energía oscura dentro de mí mantenía unida Land of the Fallen...!N..y al perecer yo, también perecerá esta isla.!NPuede que hayas vencido al sello, pero nuestro destino... será el mismo."
+ },
+ {
+  "i": 166,
+  "en": "Wait... what?  This can't be!",
+  "max": 43,
+  "tr": "Espera... ¿qué? ¡Esto no puede ser!"
+ },
+ {
+  "i": 167,
+  "en": "Anya!  We have to get out of here!",
+  "max": 51,
+  "tr": "¡Anya! ¡Tenemos que salir de aquí!"
+ },
+ {
+  "i": 168,
+  "en": "I... don't know!!NI haven't the slightest idea how!!N",
+  "max": 79,
+  "tr": "¡Yo... no sé!!N¡No tengo la menor idea de cómo!!N"
+ },
+ {
+  "i": 169,
+  "en": "No use looking for an escape.!NWhat lies for us next, is pure nothingness...",
+  "max": 114,
+  "tr": "Es inútil buscar una salida.!NLo que nos espera es la pura nada..."
+ },
+ {
+  "i": 170,
+  "en": "Eeeek!",
+  "max": 18,
+  "tr": "¡Iiiih!"
+ },
+ {
+  "i": 171,
+  "en": "Regret... I'll see you... in HELL!",
+  "max": 51,
+  "tr": "Regret... ¡nos vemos... en el INFIERNO!"
+ },
+ {
+  "i": 172,
+  "en": "AUUUGGHH!",
+  "max": 21,
+  "tr": "¡AUUUGGHH!"
+ },
+ {
+  "i": 173,
+  "en": "Ackkk~ NOO!",
+  "max": 23,
+  "tr": "¡Ackkk~ NOOO!"
+ },
+ {
+  "i": 174,
+  "en": "!cFF80FFI can't die, not like this!!cFFFFFF!N!cFF80FFI still have much to do.!cFFFFFF",
+  "max": 127,
+  "tr": "!cFF80FF¡No puedo morir, no así!!cFFFFFF!N!cFF80FFAún me queda mucho por hacer.!cFFFFFF"
+ },
+ {
+  "i": 175,
+  "en": "!C!cFFFF00Chapter 2. Man on a Mission!cFFFFFF",
+  "max": 67,
+  "tr": "!C!cFFFF00Capítulo 2. Un hombre con una misión!cFFFFFF"
+ },
+ {
+  "i": 176,
+  "en": "Euk... Ow...!NWhat the heck just happened?!",
+  "max": 64,
+  "tr": "Euk... Ay...!N¡¿Qué rayos acaba de pasar?!"
+ },
+ {
+  "i": 177,
+  "en": "Anya?!NANNYAA~~!!",
+  "max": 29,
+  "tr": "¿Anya?!N¡¡ANYAAA~~!!"
+ },
+ {
+  "i": 178,
+  "en": "Urrrgh..  bregggh...",
+  "max": 32,
+  "tr": "Urrrgh..  bregggh..."
+ },
+ {
+  "i": 179,
+  "en": "Wh..what's going on?  Anya?",
+  "max": 40,
+  "tr": "¿Q-qué pasa?  ¿Anya?"
+ },
+ {
+  "i": 180,
+  "en": "Anya? Is that my name?!NUmm.. who are you?",
+  "max": 63,
+  "tr": "¿Anya? ¿Ese es mi nombre?!NEh... ¿quién eres?"
+ },
+ {
+  "i": 181,
+  "en": "What the heck?!NAnya, what's wrong?",
+  "max": 52,
+  "tr": "¿Qué rayos?!NAnya, ¿qué te pasa?"
+ },
+ {
+  "i": 182,
+  "en": "(This is just like when we first met..)",
+  "max": 58,
+  "tr": "(Es igual que cuando nos conocimos...)"
+ },
+ {
+  "i": 183,
+  "en": "Oooh... My head... hurts so bad!",
+  "max": 48,
+  "tr": "Oooh... ¡Me duele... muchísimo la cabeza!"
+ },
+ {
+  "i": 184,
+  "en": "(Where is this and how did we get here?)!N(I better explain the situation to Anya first.)",
+  "max": 133,
+  "tr": "(¿Dónde estamos y cómo llegamos aquí?)!N(Mejor le explico la situación a Anya primero.)"
+ },
+ {
+  "i": 185,
+  "en": "Anya, listen carefully.!NYou came to me with me-from-the-future. ",
+  "max": 97,
+  "tr": "Anya, escucha con atención.!NViniste a mí junto con el yo del futuro. "
+ },
+ {
+  "i": 186,
+  "en": "Say what?!?!NYou-from-the-future???!NI'm sorry but I don't talk to crazies.",
+  "max": 112,
+  "tr": "¡¿Qué dices?!?!N¡¿Tú del futuro???!NLo siento, pero no hablo con locos."
+ },
+ {
+  "i": 187,
+  "en": "I know it's hard to believe... and I don't have time for details.!NWe have to stick together and defeat Dark Lord Shaturu.",
+  "max": 183,
+  "tr": "Sé que es difícil de creer... y no tengo tiempo para detalles.!NTenemos que ir juntos y derrotar al Señor Oscuro Shaturu."
+ },
+ {
+  "i": 188,
+  "en": "Okay, first of all, who the heck are you?!!NDark Lord Shaturu, you say?!NWhy can't I ever meet normal people!!N",
+  "max": 166,
+  "tr": "A ver, primero que nada, ¡¿quién rayos eres?!N¡¿El Señor Oscuro Shaturu, dices?!N¡¿Por qué nunca conozco gente normal?!!N"
+ },
+ {
+  "i": 189,
+  "en": "Yeah... about that, I'm not exactly sure myself.",
+  "max": 72,
+  "tr": "Sí... sobre eso, ni yo estoy muy seguro."
+ },
+ {
+  "i": 190,
+  "en": "Well, it was nice to meet you and all, !Nbut my mother taught me to not get involved in other's people's problems. !NSo...Goodbye and good luck!",
+  "max": 216,
+  "tr": "Bueno, fue un gusto conocerte y todo, !Npero mi madre me enseñó a no meterme en los problemas ajenos. !NAsí que... ¡adiós y buena suerte!"
+ },
+ {
+  "i": 191,
+  "en": "Ack!",
+  "max": 16,
+  "tr": "¡Ack!"
+ },
+ {
+  "i": 192,
+  "en": "Anya!",
+  "max": 17,
+  "tr": "¡Anya!"
+ },
+ {
+  "i": 193,
+  "en": "Anya!!NGet a hold of yourself!",
+  "max": 45,
+  "tr": "¡Anya!!N¡Reacciona!"
+ },
+ {
+  "i": 194,
+  "en": "(Her body is burning up!)!N(She needs help fast...)!N(There must be a village nearby.)",
+  "max": 129,
+  "tr": "(¡Su cuerpo está ardiendo!)!N(Necesita ayuda rápido...)!N(Debe haber una aldea cerca.)"
+ },
+ {
+  "i": 195,
+  "en": "!cFFFF00- Welcome to the Town of Adonis -!cFFFFFF",
+  "max": 73,
+  "tr": "!cFFFF00- Bienvenido a la Ciudad de Adonis -!cFFFFFF"
+ },
+ {
+  "i": 196,
+  "en": "(This is the Town of Adonis?)",
+  "max": 43,
+  "tr": "(¿Esta es la Ciudad de Adonis?)"
+ },
+ {
+  "i": 197,
+  "en": "(Wh...what happened?)",
+  "max": 33,
+  "tr": "(¿Q-qué pasó?)"
+ },
+ {
+  "i": 198,
+  "en": "Excuse me,!NCan I ask you something?",
+  "max": 54,
+  "tr": "Disculpe,!N¿puedo preguntarle algo?"
+ },
+ {
+  "i": 199,
+  "en": "I wandered in by accident, and was surprised at how beautiful the town was...!NWhat's the name of this town?",
+  "max": 162,
+  "tr": "Entré por casualidad y me sorprendió lo hermosa que es la ciudad...!N¿Cómo se llama este lugar?"
+ },
+ {
+  "i": 200,
+  "en": "Why you must be a tourist!!NTown of Adonis is the name, welcome!!NWe are famous for having many tourists... heehee",
+  "max": 171,
+  "tr": "¡Debes de ser turista!!NSe llama Ciudad de Adonis, ¡bienvenido!!NSomos famosos por tener muchos turistas... jeje"
+ },
+ {
+  "i": 201,
+  "en": "(It really is the town of Adonis!)!N(But how... did it change so much?)!N(Everything is so different from what I remember...)",
+  "max": 187,
+  "tr": "(¡Realmente es la ciudad de Adonis!)!N(Pero ¿cómo... cambió tanto?)!N(Todo es muy distinto a como lo recuerdo...)"
+ },
+ {
+  "i": 202,
+  "en": "Why do you look so confused?!NIs something wrong?",
+  "max": 73,
+  "tr": "¿Por qué pones esa cara de confusión?!N¿Pasa algo?"
+ },
+ {
+  "i": 203,
+  "en": "Oh...no, it's nothing.!NI was just thinking, it's a bit different from what I've heard.!NI've been told it's a tiny country village...",
+  "max": 201,
+  "tr": "Oh... no, no es nada.!NSolo pensaba que es algo distinta a lo que me contaron.!NMe dijeron que era una aldea campesina diminuta..."
+ },
+ {
+  "i": 204,
+  "en": "Really?  You know some strange people.!NUnder the governance of the Holy Tribe, most villages were transformed into beautiful towns.!NOur town has been this way for a little over 2 years now.",
+  "max": 286,
+  "tr": "¿En serio? Conoces gente rara.!NBajo el gobierno de la Tribu Sagrada, la mayoría de las aldeas se transformaron en hermosas ciudades.!NNuestra ciudad es así desde hace poco más de 2 años."
+ },
+ {
+  "i": 205,
+  "en": "(The Holy Period was only 2 years ago?)",
+  "max": 58,
+  "tr": "(¿El Período Sagrado fue hace solo 2 años?)"
+ },
+ {
+  "i": 206,
+  "en": "Ah yes... I have been out of the country too long.!NI'm sorry but could you tell me the date?",
+  "max": 139,
+  "tr": "Ah, claro... Llevo demasiado tiempo fuera del país.!NLo siento, ¿podría decirme la fecha?"
+ },
+ {
+  "i": 207,
+  "en": "Tsk... you youngins nowadays don't know anything.!NThe year is 342!!NStop running around and read some books!",
+  "max": 163,
+  "tr": "Tsk... los jovencitos de hoy no saben nada.!N¡Estamos en el año 342!!N¡Deja de andar corriendo y lee algunos libros!"
+ },
+ {
+  "i": 209,
+  "en": "Something wrong?",
+  "max": 28,
+  "tr": "¿Pasa algo?"
+ },
+ {
+  "i": 210,
+  "en": "You look pale as a ghost.!NAre you feeling ok?",
+  "max": 69,
+  "tr": "Estás pálido como un fantasma.!N¿Te sientes bien?"
+ },
+ {
+  "i": 211,
+  "en": "Ah yes... I feel fine.!NThank you.",
+  "max": 51,
+  "tr": "Ah, sí... estoy bien.!NGracias."
+ },
+ {
+  "i": 212,
+  "en": "Well I have pressing matters to attend to... good day.",
+  "max": 81,
+  "tr": "Bueno, tengo asuntos urgentes que atender... buen día."
+ },
+ {
+  "i": 213,
+  "en": "(So young and so clueless... tsk tsk)",
+  "max": 55,
+  "tr": "(Tan joven y tan despistado... tsk tsk)"
+ },
+ {
+  "i": 214,
+  "en": "What's going on?!NThe year I lived with Chael was 359...",
+  "max": 84,
+  "tr": "¿Qué está pasando?!NEl año en que viví con Chael era el 359..."
+ },
+ {
+  "i": 215,
+  "en": "Why this means...!NI'm in the past!!NI wonder why Anya brought me to this time.",
+  "max": 118,
+  "tr": "Esto significa...!N¡Estoy en el pasado!!NMe pregunto por qué Anya me trajo a esta época."
+ },
+ {
+  "i": 216,
+  "en": "Oh right... Anya needs help!",
+  "max": 42,
+  "tr": "Ah, cierto... ¡Anya necesita ayuda!"
+ },
+ {
+  "i": 217,
+  "en": "Now let's see, Anya is a fairy, and I know she has control over the elements...!NA ha~ an Elementalist should know what to do!",
+  "max": 189,
+  "tr": "A ver, Anya es un hada, y sé que controla los elementos...!N¡Ajá~ un Elementalista sabrá qué hacer!"
+ },
+ {
+  "i": 218,
+  "en": "Are you the town Elementalist?",
+  "max": 45,
+  "tr": "¿Eres el Elementalista de la ciudad?"
+ },
+ {
+  "i": 219,
+  "en": "Yes, I sure am.!NHow can I help you?",
+  "max": 54,
+  "tr": "Sí, el mismo.!N¿En qué puedo ayudarte?"
+ },
+ {
+  "i": 220,
+  "en": "My friend needs help... Please.",
+  "max": 46,
+  "tr": "Mi amiga necesita ayuda... Por favor."
+ },
+ {
+  "i": 221,
+  "en": "A fairy!  How do you...!NWait, more importantly... her condition!",
+  "max": 97,
+  "tr": "¡Un hada! ¿Cómo...!NEspera, más importante... ¡su condición!"
+ },
+ {
+  "i": 222,
+  "en": "How bad is it?",
+  "max": 26,
+  "tr": "¿Qué tan grave es?"
+ },
+ {
+  "i": 223,
+  "en": "I can't say for sure but it seems she exerted too much energy.!NIf we leave her like this, she's sure to perish.",
+  "max": 168,
+  "tr": "No puedo asegurarlo, pero parece que gastó demasiada energía.!NSi la dejamos así, seguro morirá."
+ },
+ {
+  "i": 224,
+  "en": "Pe..perish?!!NIs there anything we can do to save her?",
+  "max": 81,
+  "tr": "¡¿M-morir?!N¿Podemos hacer algo para salvarla?"
+ },
+ {
+  "i": 225,
+  "en": "Well there is one.!NThere's a plant that grows in South Eraes Forest called Liferoot that has healing properties.!NNormally I'd get them myself, but monsters suddenly appeared in the area and now it's too dangerous.  !NIt won't be easy.",
+  "max": 354,
+  "tr": "Bueno, hay una cosa.!NEn South Eraes Forest crece una planta llamada Raíz vital que tiene propiedades curativas.!NNormalmente iría yo mismo, pero aparecieron monstruos de repente por la zona y ahora es muy peligroso.  !NNo será fácil."
+ },
+ {
+  "i": 226,
+  "en": "I'll go get some.!NHow many do you need?",
+  "max": 60,
+  "tr": "Iré a buscar algunas.!N¿Cuántas necesitas?"
+ },
+ {
+  "i": 227,
+  "en": "Only a small portion of the Liferoot is usable...!NI'll need at least 8.",
+  "max": 108,
+  "tr": "Solo una pequeña parte de la Raíz vital es aprovechable...!NNecesitaré al menos 8."
+ },
+ {
+  "i": 228,
+  "en": "Liferoot..",
+  "max": 22,
+  "tr": "Raíz vital.."
+ },
+ {
+  "i": 229,
+  "en": "Please hurry.!NI don't know how much longer I can keep her alive.",
+  "max": 97,
+  "tr": "Por favor, date prisa.!NNo sé cuánto tiempo más puedo mantenerla con vida."
+ },
+ {
+  "i": 230,
+  "en": "I remember when the Holy Tribe governed, all the monsters went away...",
+  "max": 105,
+  "tr": "Recuerdo que cuando gobernaba la Tribu Sagrada, todos los monstruos desaparecieron..."
+ },
+ {
+  "i": 231,
+  "en": "What happened here?",
+  "max": 31,
+  "tr": "¿Qué pasó aquí?"
+ },
+ {
+  "i": 232,
+  "en": "No...!NLet's focus on reviving Anya for now!",
+  "max": 66,
+  "tr": "No...!N¡Concentrémonos en revivir a Anya por ahora!"
+ },
+ {
+  "i": 233,
+  "en": "I'm back.!NHere, Liferoot!",
+  "max": 39,
+  "tr": "Ya volví.!N¡Toma, Raíz vital!"
+ },
+ {
+  "i": 234,
+  "en": "You made it just in time.",
+  "max": 37,
+  "tr": "Llegaste justo a tiempo."
+ },
+ {
+  "i": 235,
+  "en": "Here we go... It'll be done in a minute.",
+  "max": 60,
+  "tr": "Allá vamos... Estará listo en un minuto."
+ },
+ {
+  "i": 236,
+  "en": "Well, I've done all that I can.!NHer life is in the hands of the Great Creator now.",
+  "max": 124,
+  "tr": "Bueno, he hecho todo lo que podía.!NSu vida está en manos del Gran Creador ahora."
+ },
+ {
+  "i": 237,
+  "en": "Anya!!NPlease... please wake up...",
+  "max": 51,
+  "tr": "¡Anya!!NPor favor... por favor, despierta..."
+ },
+ {
+  "i": 238,
+  "en": "Anya!!",
+  "max": 18,
+  "tr": "¡¡Anya!!"
+ },
+ {
+  "i": 239,
+  "en": "Thank you for the kind words.!NI'll figure out what to do next. !NLet's go, Anya!!N",
+  "max": 124,
+  "tr": "Gracias por las amables palabras.!NYa veré qué hacer después. !N¡Vamos, Anya!!N"
+ },
+ {
+  "i": 240,
+  "en": "Ugh.. What happened?!NDon't... remember...anything... at all...",
+  "max": 94,
+  "tr": "Ugh.. ¿Qué pasó?!NNo... recuerdo... nada... de nada..."
+ },
+ {
+  "i": 241,
+  "en": "Anya!  Did you lose your memory again?",
+  "max": 57,
+  "tr": "¡Anya! ¿Perdiste la memoria otra vez?"
+ },
+ {
+  "i": 242,
+  "en": "Anya?  Is that my name?",
+  "max": 35,
+  "tr": "¿Anya? ¿Ese es mi nombre?"
+ },
+ {
+  "i": 243,
+  "en": "I don't know exactly what happened, but it seems you spent an incredible amount of energy.!NI mean for an emissary of the Great Creator to be in a condition like that...",
+  "max": 253,
+  "tr": "No sé exactamente qué pasó, pero parece que gastaste una cantidad increíble de energía.!NQuiero decir, que una emisaria del Gran Creador esté en ese estado..."
+ },
+ {
+  "i": 244,
+  "en": "Emissary of the Great Creator...?",
+  "max": 49,
+  "tr": "¿Emisaria del Gran Creador...?"
+ },
+ {
+  "i": 245,
+  "en": "You.. really don't know anything, do you?!NFairies were awakened by the Great Creator as loyal, magical companions, !Nand were sent to people of brave and epic destinies in times of crisis.!NPeople with fairies as companions are fated to change the world.",
+  "max": 382,
+  "tr": "Realmente... no sabes nada, ¿verdad?!NEl Gran Creador despertó a las hadas como compañeras mágicas y leales, !Ny las envió a personas de destinos valientes y épicos en tiempos de crisis.!NLas personas con hadas como compañeras están destinadas a cambiar el mundo."
+ },
+ {
+  "i": 246,
+  "en": "This little blond punk is gonna save the world?",
+  "max": 70,
+  "tr": "¿Este rubiecito va a salvar el mundo?"
+ },
+ {
+  "i": 247,
+  "en": "Yes.  I don't know how you lost your memory, but your two fates are intertwined to do exactly that.!NThat is the will of the Great Creator... and your destiny.",
+  "max": 238,
+  "tr": "Sí.  No sé cómo perdiste la memoria, pero sus dos destinos están entrelazados para hacer justamente eso.!NEs la voluntad del Gran Creador... y su destino."
+ },
+ {
+  "i": 248,
+  "en": "So... what do I have to do?",
+  "max": 40,
+  "tr": "Entonces... ¿qué tengo que hacer?"
+ },
+ {
+  "i": 249,
+  "en": "That much I do not know.!NIt seems figuring out what to do next is your first assignment.",
+  "max": 133,
+  "tr": "Eso no lo sé.!NParece que averiguar qué hacer ahora es tu primera tarea."
+ },
+ {
+  "i": 250,
+  "en": "Don't worry so much.!NWith the Fairy's Abilities, anything is possible.",
+  "max": 106,
+  "tr": "No te preocupes tanto.!NCon las Habilidades del Hada, todo es posible."
+ },
+ {
+  "i": 251,
+  "en": "Fairy's abilities, you say?",
+  "max": 40,
+  "tr": "¿Habilidades del Hada, dices?"
+ },
+ {
+  "i": 252,
+  "en": "You and your fairy are telepathically synced, and she can collect your spent energy.  !NAnd with that collected energy, she can extract Runestones or Skillstones.!NRunestones are classified into Fire/Frost/Holy/Dark and add status effects to your attacks, while Skillstones automatically contribute to battle stats.",
+  "max": 472,
+  "tr": "Tú y tu hada están sincronizados telepáticamente, y ella puede recolectar tu energía gastada.  !NY con esa energía recolectada, puede extraer Piedras rúnicas o Piedras de habilidad.!NLas Piedras rúnicas se clasifican en Fuego/Hielo/Sagrado/Oscuro y añaden efectos de estado a tus ataques, mientras que las Piedras de habilidad aportan automáticamente a tus estadísticas de combate."
+ },
+ {
+  "i": 253,
+  "en": "Oooh... sounds complicated.",
+  "max": 40,
+  "tr": "Oooh... suena complicado."
+ },
+ {
+  "i": 254,
+  "en": "It might be hard now, but once you extract from synced energy, it will all make sense.!NHere, take a Stone of Awakening.!NThese Stones of Awakening allow for extraction of Skillstones even if the sync gauge isn't full.",
+  "max": 327,
+  "tr": "Puede ser difícil ahora, pero cuando extraigas de la energía sincronizada, todo cobrará sentido.!NToma, una Piedra del Despertar.!NEstas Piedras del Despertar permiten extraer Piedras de habilidad aunque el medidor de sincronía no esté lleno."
+ },
+ {
+  "i": 255,
+  "en": "Wow!  Thank you.!NBut... why are you being so kind?",
+  "max": 76,
+  "tr": "¡Vaya! Gracias.!NPero... ¿por qué eres tan amable?"
+ },
+ {
+  "i": 256,
+  "en": "Fairies only appear in times of deep crisis.  !NAnd it's thanks to heroes with fairies that we even have a history to read about...!NLike the Holy Tribe.",
+  "max": 229,
+  "tr": "Las hadas solo aparecen en tiempos de profunda crisis.  !NY gracias a los héroes con hadas tenemos incluso una historia que leer...!NComo la Tribu Sagrada."
+ },
+ {
+  "i": 257,
+  "en": "Great Creator...!NWhat is this great journey you have planned?!NI pray you watch over us.",
+  "max": 133,
+  "tr": "Gran Creador...!N¿Cuál es este gran viaje que has planeado?!NRuego que nos protejas."
+ },
+ {
+  "i": 258,
+  "en": "Hmph... Why me!",
+  "max": 27,
+  "tr": "Hmph... ¡¿Por qué yo?!"
+ },
+ {
+  "i": 259,
+  "en": "Where are we supposed to start?!NI don't even get why we were sent to this time.",
+  "max": 120,
+  "tr": "¿Por dónde se supone que empecemos?!NNi siquiera entiendo por qué nos enviaron a esta época."
+ },
+ {
+  "i": 260,
+  "en": "Somebody help me..!",
+  "max": 31,
+  "tr": "¡Que alguien me ayude..!"
+ },
+ {
+  "i": 261,
+  "en": "Our child...!",
+  "max": 25,
+  "tr": "¡Nuestra hija...!"
+ },
+ {
+  "i": 262,
+  "en": "Please... take a deep breath and tell me what happened.",
+  "max": 82,
+  "tr": "Por favor... respire hondo y dígame qué pasó."
+ },
+ {
+  "i": 263,
+  "en": "Our child... was kidnapped!!NI was gathering ingredients for supper, when suddenly monsters appeared... and...",
+  "max": 165,
+  "tr": "¡Nuestra hija... fue secuestrada!!NEstaba juntando ingredientes para la cena cuando de repente aparecieron monstruos... y..."
+ },
+ {
+  "i": 264,
+  "en": "Which way did they go?!",
+  "max": 35,
+  "tr": "¡¿Por dónde se fueron?!"
+ },
+ {
+  "i": 265,
+  "en": "Entrance of Eraes Forest, south of here!  !NMy husband went after them, but he's not much of a fighter.!NPlease help, I beg you!",
+  "max": 192,
+  "tr": "¡A la entrada de Eraes Forest, al sur de aquí!  !NMi esposo fue tras ellos, pero no es muy buen luchador.!N¡Por favor ayuden, se lo ruego!"
+ },
+ {
+  "i": 266,
+  "en": "Hey now... you're not thinking of getting involved, are you?!NThis is no time for distractions, you know?",
+  "max": 157,
+  "tr": "Oye, oye... no pensarás meterte, ¿verdad?!NNo es momento para distracciones, ¿sabes?"
+ },
+ {
+  "i": 267,
+  "en": "Well, I can't just ignore her!!NMy father taught me, 'He who cannot save a person, cannot save the world.'!",
+  "max": 160,
+  "tr": "¡No puedo ignorarla!!NMi padre me enseñó: 'Quien no puede salvar a una persona, no puede salvar al mundo'."
+ },
+ {
+  "i": 268,
+  "en": "Pshh... acting all heroic aren't you now...",
+  "max": 64,
+  "tr": "Pshh... qué heroico te pones ahora..."
+ },
+ {
+  "i": 269,
+  "en": "Are you Jessica's husband?",
+  "max": 39,
+  "tr": "¿Es usted el esposo de Jessica?"
+ },
+ {
+  "i": 270,
+  "en": "Sir!  Please come to your senses!",
+  "max": 49,
+  "tr": "¡Señor! ¡Por favor, recupere el sentido!"
+ },
+ {
+  "i": 271,
+  "en": "Uuurgh.. you have to help... !NMy daughter...",
+  "max": 67,
+  "tr": "Uuurgh.. tienen que ayudar... !NMi hija..."
+ },
+ {
+  "i": 272,
+  "en": "I heard the news from your wife.!NWhich way did they go?",
+  "max": 84,
+  "tr": "Escuché la noticia de su esposa.!N¿Por dónde se fueron?"
+ },
+ {
+  "i": 273,
+  "en": "W..West... they went west.!NUgly wolflike things... ",
+  "max": 78,
+  "tr": "A-al oeste... se fueron al oeste.!NCosas feas como lobos... "
+ },
+ {
+  "i": 274,
+  "en": "Urk!",
+  "max": 16,
+  "tr": "¡Urk!"
+ },
+ {
+  "i": 275,
+  "en": "(He's not looking too good..)",
+  "max": 43,
+  "tr": "(No se ve nada bien..)"
+ },
+ {
+  "i": 276,
+  "en": "I'll be fine... hurry and find my daughter... pl....ease....",
+  "max": 90,
+  "tr": "Estaré bien... apresúrense y encuentren a mi hija... por....favor...."
+ },
+ {
+  "i": 277,
+  "en": "Sir??!NSIR!!!",
+  "max": 25,
+  "tr": "¿¿Señor??!N¡¡¡SEÑOR!!!"
+ },
+ {
+  "i": 278,
+  "en": "May his soul rest in peace..!NLet's save the baby.",
+  "max": 75,
+  "tr": "Que su alma descanse en paz..!NSalvemos a la bebé."
+ },
+ {
+  "i": 279,
+  "en": "He said West, right?",
+  "max": 32,
+  "tr": "Dijo al oeste, ¿verdad?"
+ },
+ {
+  "i": 280,
+  "en": "Regret!  Over there!",
+  "max": 32,
+  "tr": "¡Regret! ¡Por allá!"
+ },
+ {
+  "i": 281,
+  "en": "Waaahh~",
+  "max": 19,
+  "tr": "Waaahh~"
+ },
+ {
+  "i": 282,
+  "en": "Found you!",
+  "max": 22,
+  "tr": "¡Te encontré!"
+ },
+ {
+  "i": 283,
+  "en": "But... only the baby? !NWhere are the monsters?",
+  "max": 70,
+  "tr": "Pero... ¿solo la bebé? !N¿Dónde están los monstruos?"
+ },
+ {
+  "i": 284,
+  "en": "Who goes there?",
+  "max": 27,
+  "tr": "¿Quién anda ahí?"
+ },
+ {
+  "i": 285,
+  "en": "How dare you go after Master Ladon's property...",
+  "max": 72,
+  "tr": "Cómo se atreven a ir tras la propiedad del Amo Ladon..."
+ },
+ {
+  "i": 286,
+  "en": "Did he just say Ladon??!NI thought I sealed that guy away...",
+  "max": 90,
+  "tr": "¿Dijo Ladon??!NCreí que había sellado a ese tipo..."
+ },
+ {
+  "i": 287,
+  "en": "Keke... he will rise again soon...!NRight after Master Frodo sacrifices this baby in offering!",
+  "max": 141,
+  "tr": "Keke... pronto se alzará de nuevo...!N¡Justo después de que el Amo Frodo sacrifique a esta bebé como ofrenda!"
+ },
+ {
+  "i": 288,
+  "en": "(Ladon will rise again?!!)!NJust what the heck are you guys planning?!",
+  "max": 105,
+  "tr": "(¡¿Ladon se alzará de nuevo?!)!N¡¿Qué rayos están planeando ustedes?!"
+ },
+ {
+  "i": 289,
+  "en": "KAHAHAHAHA!  For a boy who's about to die soon, you sure do ask a lot of questions!  BOYS!",
+  "max": 135,
+  "tr": "¡KAHAHAHAHA! ¡Para ser un chico que está a punto de morir, haces muchas preguntas! ¡MUCHACHOS!"
+ },
+ {
+  "i": 290,
+  "en": "Here they come!",
+  "max": 27,
+  "tr": "¡Ahí vienen!"
+ },
+ {
+  "i": 291,
+  "en": "GET HIM!",
+  "max": 20,
+  "tr": "¡ATRÁPENLO!"
+ },
+ {
+  "i": 292,
+  "en": "Anya!  Take care of the baby!",
+  "max": 43,
+  "tr": "¡Anya! ¡Cuida a la bebé!"
+ },
+ {
+  "i": 293,
+  "en": "*Gasp**pant* what a battle...!NHe was on a different level from the other monsters I've faced.",
+  "max": 141,
+  "tr": "*Ufff**jadeo* qué batalla...!NEstaba en otro nivel comparado con los otros monstruos que he enfrentado."
+ },
+ {
+  "i": 294,
+  "en": "No kidding...  I've never seen you fight so hard!  *giggle*",
+  "max": 88,
+  "tr": "Ni que lo digas...  ¡Nunca te había visto pelear tan duro!  *risita*"
+ },
+ {
+  "i": 295,
+  "en": "How's the baby?",
+  "max": 27,
+  "tr": "¿Cómo está la bebé?"
+ },
+ {
+  "i": 296,
+  "en": "Don't worry, she's fine.",
+  "max": 36,
+  "tr": "No te preocupes, está bien."
+ },
+ {
+  "i": 297,
+  "en": "Thank goodness.",
+  "max": 27,
+  "tr": "Menos mal."
+ },
+ {
+  "i": 298,
+  "en": "Look at her baby face!  Giggling and laughing while I'm fighting for my life...!NThe nerve!",
+  "max": 136,
+  "tr": "¡Mira su carita de bebé!  Riendo y soltando risitas mientras yo peleo por mi vida...!N¡Qué descaro!"
+ },
+ {
+  "i": 299,
+  "en": "Oh c'mon... she's a baby!",
+  "max": 37,
+  "tr": "Ay, vamos... ¡es una bebé!"
+ },
+ {
+  "i": 300,
+  "en": "!CWaaah!",
+  "max": 20,
+  "tr": "!C¡Waaah!"
+ },
+ {
+  "i": 301,
+  "en": "(Chael..)",
+  "max": 21,
+  "tr": "(Chael..)"
+ },
+ {
+  "i": 302,
+  "en": "I will raise you child...!NAs of this moment, I am your father.",
+  "max": 94,
+  "tr": "Te criaré, pequeño...!NDesde este momento, soy tu padre."
+ },
+ {
+  "i": 303,
+  "en": "Gurgle *spit*",
+  "max": 25,
+  "tr": "Gluglú *escupe*"
+ },
+ {
+  "i": 304,
+  "en": "Chael... seems like a fitting name.!NMy son... Chael.",
+  "max": 79,
+  "tr": "Chael... parece un nombre adecuado.!NMi hijo... Chael."
+ },
+ {
+  "i": 305,
+  "en": "What are you daydreaming about now!!NLet's head back to town before his minions show up!!",
+  "max": 133,
+  "tr": "¡¿En qué sueñas despierto ahora?!N¡Volvamos al pueblo antes de que lleguen sus secuaces!"
+ },
+ {
+  "i": 306,
+  "en": "Yeah... you're right.",
+  "max": 33,
+  "tr": "Sí... tienes razón."
+ },
+ {
+  "i": 307,
+  "en": "(Chael...)",
+  "max": 22,
+  "tr": "(Chael...)"
+ },
+ {
+  "i": 308,
+  "en": "BABY!!!!",
+  "max": 20,
+  "tr": "¡¡¡¡BEBÉ!!!!"
+ },
+ {
+  "i": 309,
+  "en": "Huk... I'm sorry.!NI'm sorry...  *sob*",
+  "max": 57,
+  "tr": "Huk... Lo siento.!NLo siento...  *sollozo*"
+ },
+ {
+  "i": 310,
+  "en": "Ma'am, I'm very sorry, but..your husband didn't make it.",
+  "max": 84,
+  "tr": "Señora, lo lamento mucho, pero... su esposo no sobrevivió."
+ },
+ {
+  "i": 311,
+  "en": "Ian...",
+  "max": 18,
+  "tr": "Ian..."
+ },
+ {
+  "i": 312,
+  "en": "...Thank you.!NGotta take the bad with the good, right?  Thank you for saving my baby.",
+  "max": 129,
+  "tr": "...Gracias.!NHay que aceptar lo malo con lo bueno, ¿verdad?  Gracias por salvar a mi bebé."
+ },
+ {
+  "i": 313,
+  "en": "Ian will be watching over us from heaven...!NI'll raise her to be as brave as her daddy was.",
+  "max": 138,
+  "tr": "Ian nos cuidará desde el cielo...!NLa criaré para que sea tan valiente como lo fue su papá."
+ },
+ {
+  "i": 315,
+  "en": "What the - ",
+  "max": 23,
+  "tr": "¿Qué demo - "
+ },
+ {
+  "i": 316,
+  "en": "My gold pouch...  it's gone!",
+  "max": 42,
+  "tr": "Mi bolsa de oro...  ¡desapareció!"
+ },
+ {
+  "i": 317,
+  "en": "Blurrgh - Stop right there!",
+  "max": 40,
+  "tr": "Blurrgh - ¡Alto ahí!"
+ },
+ {
+  "i": 318,
+  "en": "Over there!",
+  "max": 23,
+  "tr": "¡Por allá!"
+ },
+ {
+  "i": 319,
+  "en": "(Just like that, he's gone..)!N(It would have been nice to know to his name.)",
+  "max": 115,
+  "tr": "(Así sin más, se fue..)!N(Habría sido bueno saber su nombre.)"
+ },
+ {
+  "i": 320,
+  "en": "For a little runt, he sure runs fast...",
+  "max": 58,
+  "tr": "Para ser un enano, corre rápido..."
+ },
+ {
+  "i": 321,
+  "en": "Not only do we not know what to do, now we lose our money??  !NGreat, just great!!",
+  "max": 123,
+  "tr": "¿¿No solo no sabemos qué hacer, sino que ahora perdemos el dinero??  !N¡Genial, simplemente genial!"
+ },
+ {
+  "i": 322,
+  "en": "He couldn't have gone far.  !NLet's look around.",
+  "max": 72,
+  "tr": "No puede haber ido lejos.  !NBusquemos por aquí."
+ },
+ {
+  "i": 323,
+  "en": "Gotcha!",
+  "max": 19,
+  "tr": "¡Te atrapé!"
+ },
+ {
+  "i": 324,
+  "en": "Doh!",
+  "max": 16,
+  "tr": "¡Rayos!"
+ },
+ {
+  "i": 325,
+  "en": "You thought you could hide, did ya? !NYou're in for a world of hurt now!",
+  "max": 108,
+  "tr": "Creíste que podías esconderte, ¿eh? !N¡Ahora vas a sufrir!"
+ },
+ {
+  "i": 326,
+  "en": "WAAAAAHHHH~",
+  "max": 23,
+  "tr": "WAAAAAHHHH~"
+ },
+ {
+  "i": 327,
+  "en": "Hey now...!NI didn't meant it like that... don't cry!",
+  "max": 79,
+  "tr": "Oye, oye...!NNo quise decirlo así... ¡no llores!"
+ },
+ {
+  "i": 328,
+  "en": "WAAAAAAAAAAAAAAAAAHHH",
+  "max": 33,
+  "tr": "WAAAAAAAAAAAAAAAAAHHH"
+ },
+ {
+  "i": 329,
+  "en": "Uhhm...",
+  "max": 19,
+  "tr": "Eeeh..."
+ },
+ {
+  "i": 330,
+  "en": "Still, you shouldn't be going around stealing other people's things...",
+  "max": 105,
+  "tr": "Aun así, no deberías andar robando las cosas de otros..."
+ },
+ {
+  "i": 331,
+  "en": "I'm sorry sir... *sob*",
+  "max": 34,
+  "tr": "Lo siento, señor... *sollozo*"
+ },
+ {
+  "i": 332,
+  "en": "So that's what you wanted?",
+  "max": 39,
+  "tr": "¿Así que eso era lo que querías?"
+ },
+ {
+  "i": 333,
+  "en": "Yes.. I wanted those Adas shoes...",
+  "max": 51,
+  "tr": "Sí.. quería esos zapatos Adas..."
+ },
+ {
+  "i": 334,
+  "en": "Adas??",
+  "max": 18,
+  "tr": "¿¿Adas??"
+ },
+ {
+  "i": 335,
+  "en": "Yep... they're really popular right now.. *sniff*!NAll the cool kids have them except ... *sniff*!N..for me..WAAAAAHHH!",
+  "max": 178,
+  "tr": "Sí... están muy de moda ahora.. *sniff*!NTodos los chicos geniales los tienen menos... *sniff*!N..yo..WAAAAAHHH!"
+ },
+ {
+  "i": 336,
+  "en": "Euk! Not again...",
+  "max": 29,
+  "tr": "¡Euk! Otra vez no..."
+ },
+ {
+  "i": 337,
+  "en": "This is no time for me to be talking to children...",
+  "max": 76,
+  "tr": "No es momento de ponerme a hablar con niños..."
+ },
+ {
+  "i": 338,
+  "en": "Alright, I understand.!NI'll buy those shoes for you this time, so stop crying.",
+  "max": 118,
+  "tr": "Está bien, entiendo.!NEsta vez te compraré esos zapatos, así que deja de llorar."
+ },
+ {
+  "i": 339,
+  "en": "Oing?  Really?!NAre you serious?",
+  "max": 48,
+  "tr": "¿Oing? ¿De verdad?!N¿En serio?"
+ },
+ {
+  "i": 340,
+  "en": "(I hope I'm not getting scammed here...)",
+  "max": 60,
+  "tr": "(Espero que no me estén estafando...)"
+ },
+ {
+  "i": 341,
+  "en": "Thank you so much mister!",
+  "max": 37,
+  "tr": "¡Muchas gracias, señor!"
+ },
+ {
+  "i": 342,
+  "en": "No prob...!NNow you go and be a good boy now!",
+  "max": 67,
+  "tr": "De nada...!N¡Ahora pórtate bien!"
+ },
+ {
+  "i": 343,
+  "en": "Yes sir!  I'll be a real good boy now!!NHeeheeheehee!",
+  "max": 79,
+  "tr": "¡Sí, señor! ¡Me portaré muy bien!!NJijijijiji!"
+ },
+ {
+  "i": 344,
+  "en": "Well I must be on my way.",
+  "max": 37,
+  "tr": "Bueno, debo seguir mi camino."
+ },
+ {
+  "i": 345,
+  "en": "Mister... wait!",
+  "max": 27,
+  "tr": "¡Señor... espere!"
+ },
+ {
+  "i": 346,
+  "en": "Take this...",
+  "max": 24,
+  "tr": "Toma esto..."
+ },
+ {
+  "i": 347,
+  "en": "Hmm?  What's this?",
+  "max": 30,
+  "tr": "¿Hmm? ¿Qué es esto?"
+ },
+ {
+  "i": 348,
+  "en": "A present!!NI found it a while ago, but I have no need for it.!NIt's yours now.  Babye!",
+  "max": 130,
+  "tr": "¡Un regalo!!NLo encontré hace un tiempo, pero no me sirve.!NAhora es tuyo. ¡Chao!"
+ },
+ {
+  "i": 349,
+  "en": "An old battered scroll...!NGee kid, thanks for the junk...",
+  "max": 87,
+  "tr": "Un viejo pergamino maltrecho...!NGracias por la basura, chico..."
+ },
+ {
+  "i": 350,
+  "en": "Let's have a looksie at the scroll, shall we?",
+  "max": 67,
+  "tr": "Echemos un vistazo al pergamino, ¿te parece?"
+ },
+ {
+  "i": 351,
+  "en": "It's blank!",
+  "max": 23,
+  "tr": "¡Está en blanco!"
+ },
+ {
+  "i": 352,
+  "en": "Whoop wait...!NI think I see some letters forming.",
+  "max": 75,
+  "tr": "¡Uy, espera...!NCreo que se están formando unas letras."
+ },
+ {
+  "i": 353,
+  "en": "Kingdom of Andra, year 369..!NThe Dark Lord Shaturu sent his Dark Army across the land.!NAfter locating the Mark of Ladon, he unsealed the lord from his prison...!N...and proceeded to consume Ladon's dark energy. !NThe Dark Lords powers grew... eventually conquering all, even the mightiest Holy warriors.",
+  "max": 457,
+  "tr": "Reino de Andra, año 369..!NEl Señor Oscuro Shaturu envió su Ejército Oscuro por toda la tierra.!NTras localizar la Marca de Ladon, liberó al señor de su prisión...!N...y procedió a consumir la energía oscura de Ladon. !NLos poderes del Señor Oscuro crecieron... hasta conquistarlo todo, incluso a los más poderosos guerreros sagrados."
+ },
+ {
+  "i": 354,
+  "en": "Ladon was not meant to awaken.!NYou must prevent Shaturu from consuming Ladon's power.!NThe Mark of Ladon must not fall in Dark Hands.",
+  "max": 201,
+  "tr": "Ladon no debía despertar.!NDebes impedir que Shaturu consuma el poder de Ladon.!NLa Marca de Ladon no debe caer en manos oscuras."
+ },
+ {
+  "i": 355,
+  "en": "Find the Mark of Ladon hidden in Eraes Forest!",
+  "max": 69,
+  "tr": "¡Encuentra la Marca de Ladon oculta en Eraes Forest!"
+ },
+ {
+  "i": 356,
+  "en": "What is this, some kind of prophecy?",
+  "max": 54,
+  "tr": "¿Qué es esto, una especie de profecía?"
+ },
+ {
+  "i": 357,
+  "en": "No, this is something different.!NSomeone from the future is writing to us. !NThis scroll must have time bending abilities...",
+  "max": 187,
+  "tr": "No, es algo distinto.!NAlguien del futuro nos está escribiendo. !NEste pergamino debe tener la capacidad de doblar el tiempo..."
+ },
+ {
+  "i": 358,
+  "en": "Writing to us, eh?!NWho... when..!N...HOW?",
+  "max": 63,
+  "tr": "¿Nos escribe, eh?!N¿Quién... cuándo..!N...CÓMO?"
+ },
+ {
+  "i": 359,
+  "en": "I don't know either...!NBut I can sense its urgency.!NWait, instead of figuring out who's writing to us, we should be looking for the Mark of Ladon.",
+  "max": 222,
+  "tr": "Yo tampoco lo sé...!NPero siento su urgencia.!NEspera, en vez de averiguar quién nos escribe, deberíamos buscar la Marca de Ladon."
+ },
+ {
+  "i": 360,
+  "en": "I suppose... !NBut where to begin?",
+  "max": 51,
+  "tr": "Supongo... !NPero ¿por dónde empezar?"
+ },
+ {
+  "i": 361,
+  "en": "When we rescued that baby...!NRemember?",
+  "max": 58,
+  "tr": "Cuando rescatamos a ese bebé...!N¿Recuerdas?"
+ },
+ {
+  "i": 362,
+  "en": "Right... that monster mentioned... Ladon!",
+  "max": 61,
+  "tr": "Cierto... ese monstruo mencionó... ¡Ladon!"
+ },
+ {
+  "i": 363,
+  "en": "Yeah. I have no doubt the Mark of Ladon is what they were looking for.!NIt must be near that area!",
+  "max": 147,
+  "tr": "Sí. No tengo dudas de que la Marca de Ladon es lo que buscaban.!N¡Debe de estar cerca de esa zona!"
+ },
+ {
+  "i": 364,
+  "en": "We must have been sent to the past, to prevent Shaturu from awakening Ladon!",
+  "max": 114,
+  "tr": "¡Debimos ser enviados al pasado para impedir que Shaturu despierte a Ladon!"
+ },
+ {
+  "i": 365,
+  "en": "I got a bad feeling about this...!NLet's hurry, Regret!",
+  "max": 82,
+  "tr": "Tengo un mal presentimiento...!N¡Apurémonos, Regret!"
+ },
+ {
+  "i": 366,
+  "en": "The road... is blocked!!NIs this not the right way??",
+  "max": 78,
+  "tr": "¡El camino... está bloqueado!!N¿No será por aquí??"
+ },
+ {
+  "i": 367,
+  "en": "No, the Mark is definitely around...!NWhy else would there be so much monsters in the area?",
+  "max": 136,
+  "tr": "No, la Marca sí está cerca...!N¿Por qué más habría tantos monstruos en la zona?"
+ },
+ {
+  "i": 368,
+  "en": "Alright...!NCan I smash it to bits now?",
+  "max": 58,
+  "tr": "Bien...!N¿Ya puedo hacerlo pedazos?"
+ },
+ {
+  "i": 369,
+  "en": "Th..this stone...!NNot a dent...",
+  "max": 48,
+  "tr": "E-esta piedra...!NNi una abolladura..."
+ },
+ {
+  "i": 370,
+  "en": "Ok then, I will use a different technique!",
+  "max": 63,
+  "tr": "Bien, ¡usaré otra técnica!"
+ },
+ {
+  "i": 371,
+  "en": "Wait!  Regret!!NI'm pretty sure this stone can't be broken with physical attacks.!N",
+  "max": 124,
+  "tr": "¡Espera! ¡Regret!!NEstoy casi segura de que esta piedra no se rompe con ataques físicos.!N"
+ },
+ {
+  "i": 372,
+  "en": "Then... what?",
+  "max": 25,
+  "tr": "Entonces... ¿qué?"
+ },
+ {
+  "i": 373,
+  "en": "Lean on that bottom stone by pressing the attack button.",
+  "max": 84,
+  "tr": "Apóyate en la piedra de abajo pulsando el botón de ataque."
+ },
+ {
+  "i": 374,
+  "en": "Good job.  Now, Push that rock to that device!",
+  "max": 69,
+  "tr": "Buen trabajo.  Ahora, ¡empuja esa roca hacia ese dispositivo!"
+ },
+ {
+  "i": 375,
+  "en": "Ok!  This I can do.",
+  "max": 31,
+  "tr": "Bien. ¡Esto sí puedo hacerlo!"
+ },
+ {
+  "i": 376,
+  "en": "Oh ho!  The stone behind disappeared!",
+  "max": 55,
+  "tr": "¡Oh, oh! ¡La piedra de atrás desapareció!"
+ },
+ {
+  "i": 377,
+  "en": "Someone's idea of a magic barrier.!NMay seem elaborate, but could be solved with a little thinking.",
+  "max": 148,
+  "tr": "La idea de alguien de una barrera mágica.!NPuede parecer elaborada, pero se resuelve pensando un poco."
+ },
+ {
+  "i": 378,
+  "en": "Got it!  I understand the concept... I'll figure something out!",
+  "max": 94,
+  "tr": "¡Entendido! Ya capto el concepto... ¡algo se me ocurrirá!"
+ },
+ {
+  "i": 379,
+  "en": "Anya!  Over there!",
+  "max": 30,
+  "tr": "¡Anya! ¡Por allá!"
+ },
+ {
+  "i": 380,
+  "en": "Yeah... This familiar energy..!NThis has to be the Mark of Ladon!",
+  "max": 97,
+  "tr": "Sí... Esta energía familiar..!N¡Esta debe de ser la Marca de Ladon!"
+ },
+ {
+  "i": 381,
+  "en": "Ok... destroy this, and...",
+  "max": 39,
+  "tr": "Bien... destruyamos esto, y..."
+ },
+ {
+  "i": 382,
+  "en": "Who's there?!NShow yourself!",
+  "max": 42,
+  "tr": "¿Quién anda ahí?!N¡Muéstrate!"
+ },
+ {
+  "i": 383,
+  "en": "Kekeke... how did you know...",
+  "max": 43,
+  "tr": "Kekeke... cómo supiste..."
+ },
+ {
+  "i": 384,
+  "en": "(Monster!)",
+  "max": 22,
+  "tr": "(¡Monstruo!)"
+ },
+ {
+  "i": 385,
+  "en": "How very rude of you to intrude on my resurrection ceremony...!NDo you even have any idea how long I prepared for this day?!",
+  "max": 186,
+  "tr": "Qué grosero de tu parte interrumpir mi ceremonia de resurrección...!N¿Tienes idea de cuánto tiempo preparé este día?"
+ },
+ {
+  "i": 386,
+  "en": "Resurrection ceremony?!NYou weren't resurrecting Ladon... were you?",
+  "max": 100,
+  "tr": "¿Ceremonia de resurrección?!NNo estabas resucitando a Ladon... ¿o sí?"
+ },
+ {
+  "i": 387,
+  "en": "So.. the little one knows Master Ladon...!NThen surely you must be aware how powerful I, Frodo must be!!NMaster Ladon has imbued me with his energy!  ",
+  "max": 225,
+  "tr": "Vaya.. el pequeño conoce al Amo Ladon...!N¡Entonces sin duda sabrás cuán poderoso debo de ser yo, Frodo!!N¡El Amo Ladon me ha imbuido con su energía!  "
+ },
+ {
+  "i": 388,
+  "en": "For a monster with no mouth, you sure do talk a lot.!NLet's do this!  ",
+  "max": 105,
+  "tr": "Para ser un monstruo sin boca, hablas mucho.!N¡Acabemos con esto!  "
+ },
+ {
+  "i": 389,
+  "en": "dynamic/MenuBack.pzx",
+  "max": 32,
+  "tr": "dynamic/MenuBack.pzx"
+ },
+ {
+  "i": 390,
+  "en": "Wake up!",
+  "max": 20,
+  "tr": "¡Despierta!"
+ },
+ {
+  "i": 391,
+  "en": "I need to check with the patrol soldiers for information.",
+  "max": 85,
+  "tr": "Debo consultar a los soldados de la patrulla para obtener información."
+ },
+ {
+  "i": 392,
+  "en": "This... is the end!",
+  "max": 31,
+  "tr": "¡Este... es el fin!"
+ },
+ {
+  "i": 393,
+  "en": "N... NO!!NAfter years of searching...!NI was so close...  close to resurrecting him...",
+  "max": 129,
+  "tr": "¡N... NO!!NDespués de años de búsqueda...!NEstaba tan cerca...  tan cerca de resucitarlo..."
+ },
+ {
+  "i": 394,
+  "en": "RRUUUUUAAAUGH!",
+  "max": 26,
+  "tr": "¡RRUUUUUAAAUGH!"
+ },
+ {
+  "i": 395,
+  "en": "Now... just need to destroy the mark...",
+  "max": 58,
+  "tr": "Ahora... solo falta destruir la marca..."
+ },
+ {
+  "i": 396,
+  "en": "!C!cFFFF00Chapter 3. World in Crisis!cFFFFFF",
+  "max": 66,
+  "tr": "!C!cFFFF00Capítulo 3. Un mundo en crisis!cFFFFFF"
+ },
+ {
+  "i": 397,
+  "en": "It's all over...",
+  "max": 28,
+  "tr": "Todo ha terminado..."
+ },
+ {
+  "i": 398,
+  "en": "Hey, the scroll... it's glowing!",
+  "max": 48,
+  "tr": "¡Oye, el pergamino... está brillando!"
+ },
+ {
+  "i": 399,
+  "en": "Kingdom of Andra, year 369..!NDark Lord Shaturu sent out his dark forces to locate the Mark of Ladon, to resurrect and consume his energy.!NHowever... he was not able to find it. ",
+  "max": 268,
+  "tr": "Reino de Andra, año 369..!NEl Señor Oscuro Shaturu envió sus fuerzas oscuras a localizar la Marca de Ladon, para resucitarlo y consumir su energía.!NSin embargo... no logró encontrarla. "
+ },
+ {
+  "i": 400,
+  "en": "BUT... eventually he found another source of power... and with it, covered the entire world in darkness.",
+  "max": 156,
+  "tr": "PERO... al final encontró otra fuente de poder... y con ella cubrió el mundo entero de oscuridad."
+ },
+ {
+  "i": 401,
+  "en": "Not even the Heavenly Realm was safe from his wrath...!NEven the mightiest of heroes... were no match for his Dark powers.",
+  "max": 183,
+  "tr": "Ni siquiera el Reino Celestial estuvo a salvo de su ira...!NIncluso los héroes más poderosos... no fueron rival para sus poderes Oscuros."
+ },
+ {
+  "i": 402,
+  "en": "No one knows what Shaturu consumed to gain such power, but...!NIn order to save the world, Shaturu must not consume it!",
+  "max": 178,
+  "tr": "Nadie sabe qué consumió Shaturu para obtener tal poder, pero...!N¡para salvar el mundo, Shaturu no debe consumirlo!"
+ },
+ {
+  "i": 403,
+  "en": "What the heck, !Nthis scroll keeps changing its message!",
+  "max": 84,
+  "tr": "¡Qué rayos, !Neste pergamino sigue cambiando su mensaje!"
+ },
+ {
+  "i": 404,
+  "en": "Huh?",
+  "max": 16,
+  "tr": "¿Eh?"
+ },
+ {
+  "i": 405,
+  "en": "The writing on the scroll changed! !NBasically it says - instead of consuming Ladon, Shaturu consumed something else, and took over the world...",
+  "max": 216,
+  "tr": "¡La escritura del pergamino cambió! !NBásicamente dice que, en lugar de consumir a Ladon, Shaturu consumió otra cosa y se apoderó del mundo..."
+ },
+ {
+  "i": 406,
+  "en": "He consumed something else?!NSo all this time finding and destroying the Mark of Ladon... was for NOTHING?!?!?",
+  "max": 165,
+  "tr": "¿Consumió otra cosa?!NEntonces todo este tiempo buscando y destruyendo la Marca de Ladon... ¡¿¡¿fue por NADA?!?!?"
+ },
+ {
+  "i": 407,
+  "en": "Oh, and it also says...!Nbefore Shaturu consumes this unknown power, he must be stopped.",
+  "max": 132,
+  "tr": "Ah, y también dice...!Nque antes de que Shaturu consuma ese poder desconocido, hay que detenerlo."
+ },
+ {
+  "i": 408,
+  "en": "Shaturu hasn't even surfaced in our world yet...!NHow are we supposed to stop what isn't here?",
+  "max": 141,
+  "tr": "Shaturu ni siquiera ha emergido en nuestro mundo todavía...!N¿Cómo vamos a detener lo que aún no está aquí?"
+ },
+ {
+  "i": 409,
+  "en": "Anya... maybe...",
+  "max": 28,
+  "tr": "Anya... quizás..."
+ },
+ {
+  "i": 410,
+  "en": "It has to be it... !NIf we use your fairy powers to transfer to the time Shaturu surfaces, !Nwe can beat him then and save the world!!NI'm pretty sure that's what the scroll writer guy wants.",
+  "max": 286,
+  "tr": "¡Tiene que ser eso... !NSi usamos tus poderes de hada para viajar a la época en que Shaturu emerge, !Npodremos vencerlo entonces y salvar el mundo!!NEstoy casi seguro de que eso es lo que quiere el tipo que escribió el pergamino."
+ },
+ {
+  "i": 411,
+  "en": "My... fairy powers?",
+  "max": 31,
+  "tr": "¿Mis... poderes de hada?"
+ },
+ {
+  "i": 412,
+  "en": "Anya, you don't remember, !NBut you traversed space and time to transport me from the Land of the Fallen to here. !NI have no doubt you can take me to the future! ",
+  "max": 244,
+  "tr": "Anya, no lo recuerdas, !Npero atravesaste el espacio y el tiempo para traerme de Land of the Fallen hasta aquí. !N¡No dudo que puedes llevarme al futuro! "
+ },
+ {
+  "i": 413,
+  "en": "Traverse space... and time??!NTell me, when did you escape from the mental institution?",
+  "max": 130,
+  "tr": "¿Atravesar el espacio... y el tiempo??!NDime, ¿cuándo escapaste del manicomio?"
+ },
+ {
+  "i": 414,
+  "en": "There is no other way.!NAnya, we have to try.!NPlease... trust me.",
+  "max": 99,
+  "tr": "No hay otra manera.!NAnya, tenemos que intentarlo.!NPor favor... confía en mí."
+ },
+ {
+  "i": 415,
+  "en": "How am I supposed to use an ability that I'm not even aware of!",
+  "max": 94,
+  "tr": "¡¿Cómo voy a usar una habilidad que ni siquiera conozco?!"
+ },
+ {
+  "i": 416,
+  "en": "Anya... please...",
+  "max": 29,
+  "tr": "Anya... por favor..."
+ },
+ {
+  "i": 417,
+  "en": "Psh...fine.... OKAY!",
+  "max": 32,
+  "tr": "Psh...está bien.... ¡BUENO!"
+ },
+ {
+  "i": 418,
+  "en": "Dear portal...!NPlease open...",
+  "max": 45,
+  "tr": "Querido portal...!NPor favor, ábrete..."
+ },
+ {
+  "i": 419,
+  "en": "SEE!  What did I tell you!!NI have no such powers.",
+  "max": 75,
+  "tr": "¡VES! ¡¿Qué te dije?!NNo tengo tales poderes."
+ },
+ {
+  "i": 420,
+  "en": "Anya!!  Stop messing around and concentrate... hard!",
+  "max": 78,
+  "tr": "¡¡Anya!!  ¡Deja de hacer tonterías y concéntrate... con fuerza!"
+ },
+ {
+  "i": 421,
+  "en": "...FINE!",
+  "max": 20,
+  "tr": "...¡BUENO!"
+ },
+ {
+  "i": 422,
+  "en": "Uurrr..",
+  "max": 19,
+  "tr": "Uurrr.."
+ },
+ {
+  "i": 423,
+  "en": "Anya!",
+  "max": 17,
+  "tr": "¡Anya!"
+ },
+ {
+  "i": 424,
+  "en": "Wharrgarbl!",
+  "max": 23,
+  "tr": "¡Wharrgarbl!"
+ },
+ {
+  "i": 425,
+  "en": "Great Creator...  divine and powerful...!NArchitect of all time and space...",
+  "max": 114,
+  "tr": "Gran Creador...  divino y poderoso...!NArquitecto de todo tiempo y espacio..."
+ },
+ {
+  "i": 426,
+  "en": "Should a supernatural ability to traverse space-time lie within me...!NBand through this person, it is thine will to save our world...!NShould my purpose be, to protect and assist...",
+  "max": 273,
+  "tr": "Si dentro de mí yace una habilidad sobrenatural para atravesar el espacio-tiempo...!NUnida a esta persona, es tu voluntad salvar nuestro mundo...!NSi mi propósito es proteger y ayudar..."
+ },
+ {
+  "i": 427,
+  "en": "I humbly ask, O Great Creator...!NTo open a portal to the time of Shaturu's surfacing!",
+  "max": 129,
+  "tr": "Humildemente te pido, oh Gran Creador...!N¡que abras un portal a la época en que Shaturu emerge!"
+ },
+ {
+  "i": 428,
+  "en": "Did it work?",
+  "max": 24,
+  "tr": "¿Funcionó?"
+ },
+ {
+  "i": 429,
+  "en": "Anya!!",
+  "max": 18,
+  "tr": "¡¡Anya!!"
+ },
+ {
+  "i": 430,
+  "en": "(As I expected, Anya isn't looking so good.)!N(Let's head to a town to heal her!)",
+  "max": 121,
+  "tr": "(Como esperaba, Anya no se ve nada bien.)!N(¡Vamos a un pueblo para curarla!)"
+ },
+ {
+  "i": 431,
+  "en": "Wh..what happened here?!NDeva Castle is in ruins...!NDid we travel to too late a time?",
+  "max": 129,
+  "tr": "¿Q-qué pasó aquí?!NDeva Castle está en ruinas...!N¿Viajamos a una época demasiado tardía?"
+ },
+ {
+  "i": 432,
+  "en": "E..Excuse me...",
+  "max": 27,
+  "tr": "D-Disculpe..."
+ }
+]

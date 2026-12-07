@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "en": "[Game Introduction]",
+  "max": 31,
+  "tr": "[Introducción]"
+ },
+ {
+  "i": 1,
+  "en": "[Controls]",
+  "max": 22,
+  "tr": "[Controles]"
+ },
+ {
+  "i": 2,
+  "en": "[User Interface]",
+  "max": 28,
+  "tr": "[Interfaz]"
+ },
+ {
+  "i": 3,
+  "en": "[Class]",
+  "max": 19,
+  "tr": "[Clase]"
+ },
+ {
+  "i": 4,
+  "en": "[Stats]",
+  "max": 19,
+  "tr": "[Atributos]"
+ },
+ {
+  "i": 5,
+  "en": "[Status Screen]",
+  "max": 27,
+  "tr": "[Pantalla de estado]"
+ },
+ {
+  "i": 6,
+  "en": "[Game Mode]",
+  "max": 23,
+  "tr": "[Modo de juego]"
+ },
+ {
+  "i": 7,
+  "en": "[Skills]",
+  "max": 20,
+  "tr": "[Habilidades]"
+ },
+ {
+  "i": 8,
+  "en": "[Items]",
+  "max": 19,
+  "tr": "[Objetos]"
+ },
+ {
+  "i": 9,
+  "en": "[Unique and Legendary Items]",
+  "max": 42,
+  "tr": "[Objetos únicos y legendarios]"
+ },
+ {
+  "i": 10,
+  "en": "[System]",
+  "max": 20,
+  "tr": "[Sistema]"
+ },
+ {
+  "i": 11,
+  "en": "[System]",
+  "max": 20,
+  "tr": "[Sistema]"
+ },
+ {
+  "i": 12,
+  "en": "[System]",
+  "max": 20,
+  "tr": "[Sistema]"
+ },
+ {
+  "i": 13,
+  "en": "[System]",
+  "max": 20,
+  "tr": "[Sistema]"
+ },
+ {
+  "i": 14,
+  "en": "[System]",
+  "max": 20,
+  "tr": "[Sistema]"
+ },
+ {
+  "i": 15,
+  "en": "[Quests]",
+  "max": 20,
+  "tr": "[Misiones]"
+ },
+ {
+  "i": 16,
+  "en": "[Status Effects]",
+  "max": 28,
+  "tr": "[Estados alterados]"
+ },
+ {
+  "i": 17,
+  "en": "[Community]",
+  "max": 23,
+  "tr": "[Comunidad]"
+ },
+ {
+  "i": 18,
+  "en": "[Game Contact]",
+  "max": 26,
+  "tr": "[Contacto]"
+ },
+ {
+  "i": 19,
+  "en": "[Notice]",
+  "max": 20,
+  "tr": "[Aviso]"
+ }
+]

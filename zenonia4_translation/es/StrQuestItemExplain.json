@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "en": "Swirling with souls, it radiates an intense cold.",
+  "max": 73,
+  "tr": "Rebosa de almas e irradia un frío intenso."
+ },
+ {
+  "i": 1,
+  "en": "A flower that grows in Eraes Forest.",
+  "max": 54,
+  "tr": "Una flor que crece en Eraes Forest."
+ },
+ {
+  "i": 2,
+  "en": "A flower that grows in Adoram Forest",
+  "max": 54,
+  "tr": "Una flor que crece en Adoram Forest"
+ },
+ {
+  "i": 3,
+  "en": "A sapphire stone infused with Archmage Zelos' magical energies.",
+  "max": 94,
+  "tr": "Un zafiro imbuido con la energía mágica del Archimago Zelos."
+ },
+ {
+  "i": 8,
+  "en": "A large chicken belonging to Sharon of the Town of Adonis.",
+  "max": 87,
+  "tr": "Una gallina grande que pertenece a Sharon, del Town of Adonis."
+ },
+ {
+  "i": 9,
+  "en": "A letter of recommendation for joining the Royal Guard, needed by Kan.",
+  "max": 105,
+  "tr": "Una carta de recomendación para unirse a la Guardia Real; Kan la necesita."
+ },
+ {
+  "i": 10,
+  "en": "A soft, succulent meat dropped by Giant Turtles, needed by old lady Catherine of Deva Castle.",
+  "max": 139,
+  "tr": "Carne suave y suculenta de las Tortugas gigantes; la anciana Catherine de Deva Castle la necesita."
+ },
+ {
+  "i": 11,
+  "en": "A piece of 1000 year old ice, cold and refreshing. Take it to Johnny Runner.",
+  "max": 114,
+  "tr": "Un trozo de hielo de 1000 años, frío y refrescante. Llévalo a Johnny Runner."
+ },
+ {
+  "i": 12,
+  "en": "A letter of longing, written by a lonesome wife. Deliver it to Leon of Aria Castle.",
+  "max": 124,
+  "tr": "Una carta de añoranza, escrita por una esposa solitaria. Entrégala a Leon de Aria Castle."
+ },
+ {
+  "i": 13,
+  "en": "A letter of love, written by a soldier to his wife. Take it to Aria of Deva Castle.",
+  "max": 124,
+  "tr": "Una carta de amor, escrita por un soldado a su esposa. Llévala a Aria de Deva Castle."
+ },
+ {
+  "i": 14,
+  "en": "An material needed to make warm coats for soldiers. Deliver to Gail.",
+  "max": 102,
+  "tr": "Material para hacer abrigos para los soldados. Entrégalo a Gail."
+ },
+ {
+  "i": 15,
+  "en": "A bright cave flower rumored to have incredible healing properties. Take it to Nicky.",
+  "max": 127,
+  "tr": "Una brillante flor de cueva que dicen que tiene increíbles poderes curativos. Llévala a Nicky."
+ },
+ {
+  "i": 16,
+  "en": "A material needed to recreate Limited Edition Adas shoes. Give it to Adas of the Town of Adonis.",
+  "max": 144,
+  "tr": "Material para recrear los zapatos Adas de edición limitada. Dáselo a Adas del Town of Adonis."
+ },
+ {
+  "i": 17,
+  "en": "A necklace found inside the Hidden Dungeon. Let's ask Momo if it's his.",
+  "max": 106,
+  "tr": "Un collar hallado en el Hidden Dungeon. Preguntemos a Momo si es suyo."
+ },
+ {
+  "i": 18,
+  "en": "A stone slab with the history of the Hidden Dungeon written on it. Give it to Searcher.",
+  "max": 130,
+  "tr": "Una losa de piedra con la historia del Hidden Dungeon escrita en ella. Dásela a Searcher."
+ },
+ {
+  "i": 19,
+  "en": "A material needed to rebuild Coelraum. Deliver them to Arkan.",
+  "max": 91,
+  "tr": "Material para reconstruir Coelraum. Entrégalo a Arkan."
+ }
+]

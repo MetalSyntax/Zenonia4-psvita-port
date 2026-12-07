@@ -23,6 +23,7 @@
 #include <psp2/io/stat.h>
 
 #include "audio.h"
+#include "config.h"
 #include "font.h"
 #ifdef ZENONIA_GPU_QUADS
 #include "gpu_quads.h"
@@ -251,6 +252,22 @@ static int zenonia_resolve_asset_path(const char *name, char *out, size_t out_si
     if (access(out, F_OK) == 0) return 1;
 
     return 0;
+}
+
+// Text language (config.c): eng/data/X and the story dialogue
+// script/eng_dlg120208_2341.zt1 are served from <dir>/data/ when that file
+// exists (translation pack), otherwise English. Load-time only.
+static const char *zenonia_lang_asset(const char *name, char *buf, size_t size) {
+    const char *dir = config_lang_dir(cfg_lang);
+    char full[256];
+    if (!dir) return name;
+    if (strncmp(name, "eng/data/", 9) == 0)
+        snprintf(buf, size, "%s/data/%s", dir, name + 9);
+    else if (strcmp(name, "script/eng_dlg120208_2341.zt1") == 0)
+        snprintf(buf, size, "%s/data/%s", dir, name + 7);
+    else
+        return name;
+    return zenonia_resolve_asset_path(buf, full, sizeof(full)) ? buf : name;
 }
 
 // Registro hash O(1) de punteros devueltos por readAssets (evita Data Abort con punteros dummy como 0x42424242 de FalsoJNI)
@@ -541,7 +558,8 @@ jobject Zenonia_readAssets(jmethodID id, va_list args) {
     const char *name = (const char *) filename;
     if (!name) return NULL;
 
-    char path[256];
+    char path[256], lang_name[128];
+    name = zenonia_lang_asset(name, lang_name, sizeof(lang_name));
     if (!zenonia_resolve_asset_path(name, path, sizeof(path))) {
         game_log("[Java] readAssets: not found (tried bare and assets/-prefixed): %s\n", name);
         return NULL;
@@ -615,6 +633,8 @@ jint Zenonia_isAssetExist(jmethodID id, va_list args) {
     jstring filename = va_arg(args, jstring);
     const char *name = (const char *) filename;
     if (!name) return 0;
+    char lang_name[128];
+    name = zenonia_lang_asset(name, lang_name, sizeof(lang_name));
 
     static int ie_log = 0;
     int do_log = ie_log < 200;
@@ -1143,13 +1163,23 @@ static JavaDynArray *g_gfa_pixels16_jda = NULL;
 // --- Decodificadores de string (NexusFont recibe UTF-8 (jstring), UTF-16LE
 // o EUC-KR/KSC5601 segun la funcion) ---
 
+static const uint16_t gfa_accents[] = { // composed by font.c
+    0xE1, 0xE9, 0xED, 0xF3, 0xFA, 0xF1, 0xFC, 0xE7, 0xE3, 0xF5, 0xE2, 0xEA, 0xF4, 0xE0,
+    0xC1, 0xC9, 0xCD, 0xD3, 0xDA, 0xD1, 0xDC, 0xC7, 0xC3, 0xD5, 0xC2, 0xCA, 0xD4, 0xC0,
+};
+
 static int gfa_decode_utf8(const char *s, uint32_t *out, int max) {
     int n = 0;
     const unsigned char *p = (const unsigned char *) s;
     while (*p && n < max) {
         uint32_t cp;
         if (*p < 0x80) { cp = *p++; }
-        else if ((*p & 0xE0) == 0xC0 && (p[1] & 0xC0) == 0x80) {
+        else if (*p == 0xC9 && p[1] >= 0xA1 &&
+                 p[1] < 0xA1 + sizeof(gfa_accents) / sizeof(gfa_accents[0])) {
+            cp = gfa_accents[p[1] - 0xA1]; p += 2;
+        } else if (*p == 0xA2 && (p[1] == 0xAE || p[1] == 0xAF)) {
+            cp = (p[1] == 0xAE) ? 0x00A1 : 0x00BF; p += 2;
+        } else if ((*p & 0xE0) == 0xC0 && (p[1] & 0xC0) == 0x80) {
             cp = ((*p & 0x1F) << 6) | (p[1] & 0x3F); p += 2;
         } else if ((*p & 0xF0) == 0xE0 && (p[1] & 0xC0) == 0x80 && (p[2] & 0xC0) == 0x80) {
             cp = ((*p & 0x0F) << 12) | ((p[1] & 0x3F) << 6) | (p[2] & 0x3F); p += 3;
@@ -1188,6 +1218,10 @@ static int gfa_decode_euckr(const unsigned char *b, int nbytes, uint32_t *out, i
             unsigned char t = b[i + 1];
             if (t >= 0x41 && t <= 0xFE) {
                 uint32_t u = ksc5601_to_ucs2[(c - 0x81) * 190 + (t - 0x41)];
+                // User-defined row 0xC9 (unused by the game): accented letters
+                // of the ES/PT packs, order = ACCENTS in scripts/zt1_lang.py.
+                if (c == 0xC9 && t >= 0xA1 && t < 0xA1 + sizeof(gfa_accents) / sizeof(gfa_accents[0]))
+                    u = gfa_accents[t - 0xA1];
                 out[n++] = u ? u : '?';
                 i += 2;
                 continue;
