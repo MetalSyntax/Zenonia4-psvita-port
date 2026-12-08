@@ -14,7 +14,9 @@
 /** Game actions: each one is a key code the engine receives through handleCletEvent. */
 typedef enum {
     ACT_UP, ACT_DOWN, ACT_LEFT, ACT_RIGHT,
-    ACT_OK, ACT_BACK, ACT_SKIP, ACT_MAP, ACT_SAVE,
+    ACT_OK, ACT_BACK, ACT_SAVE,
+    ACT_QUICK1, ACT_QUICK2, ACT_QUICK3, ACT_QUICK4, ACT_SWITCH,
+    ACT_MAP,
     ACT_COUNT
 } action_id;
 

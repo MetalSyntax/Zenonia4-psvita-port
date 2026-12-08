@@ -468,6 +468,7 @@ add_executable(${PROJECT_NAME}
   ./loader/font.c
   ./loader/config.c
   ./loader/vitamenu.c
+  ./loader/touchmap.c
   ./loader/sprite_parallel.c
   ./loader/htmltext.c
   ./loader/htmlview.c

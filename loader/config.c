@@ -36,27 +36,31 @@ static const struct { const char *key, *label, *dir; } langs[LANG_COUNT] = {
 const char *config_lang_label(int lang) { return langs[lang].label; }
 const char *config_lang_dir(int lang) { return langs[lang].dir; }
 
-/* Key codes: NexusHal.java MH_KEY_* (the engine also accepts them from its own touch buttons). */
+/* Key codes: NexusHal.java MH_KEY_* / DAT_001985ac (verified in libgameDSO.so). */
 static const struct { const char *id, *label; int hal; uint32_t def; } actions[ACT_COUNT] = {
-    [ACT_UP]    = { "UP",    "Move up",                 -1,  SCE_CTRL_UP },
-    [ACT_DOWN]  = { "DOWN",  "Move down",               -2,  SCE_CTRL_DOWN },
-    [ACT_LEFT]  = { "LEFT",  "Move left",               -3,  SCE_CTRL_LEFT },
-    [ACT_RIGHT] = { "RIGHT", "Move right",              -4,  SCE_CTRL_RIGHT },
-    [ACT_OK]    = { "OK",    "Attack / OK",             -5,  SCE_CTRL_CROSS },
-    [ACT_BACK]  = { "BACK",  "Back / Cancel / Menu",    -16, SCE_CTRL_CIRCLE },
-    [ACT_SKIP]  = { "SKIP",  "Skip / Special (#)",      35,  SCE_CTRL_TRIANGLE },
-    [ACT_MAP]   = { "MAP",   "Map / Quick item",        -6,  SCE_CTRL_SQUARE },
-    [ACT_SAVE]  = { "SAVE",  "Save",                    -10, SCE_CTRL_LTRIGGER },
+    [ACT_UP]     = { "UP",     "Move up",            -1,  SCE_CTRL_UP },
+    [ACT_DOWN]   = { "DOWN",   "Move down",          -2,  SCE_CTRL_DOWN },
+    [ACT_LEFT]   = { "LEFT",   "Move left",          -3,  SCE_CTRL_LEFT },
+    [ACT_RIGHT]  = { "RIGHT",  "Move right",         -4,  SCE_CTRL_RIGHT },
+    [ACT_OK]     = { "OK",     "Attack / OK",        -5,  SCE_CTRL_CROSS },
+    [ACT_BACK]   = { "BACK",   "Menu / Back",        -16, SCE_CTRL_START },
+    [ACT_SAVE]   = { "SAVE",   "Save",               -10, SCE_CTRL_SELECT },
+    [ACT_QUICK1] = { "QUICK1", "Skill / Quick 1",    49,  SCE_CTRL_SQUARE },
+    [ACT_QUICK2] = { "QUICK2", "Skill / Quick 2",    51,  SCE_CTRL_TRIANGLE },
+    [ACT_QUICK3] = { "QUICK3", "Skill / Quick 3",    55,  SCE_CTRL_CIRCLE },
+    [ACT_QUICK4] = { "QUICK4", "Skill / Quick 4",    57,  SCE_CTRL_RTRIGGER },
+    [ACT_SWITCH] = { "SWITCH", "Switch Quick Bar",   35,  SCE_CTRL_LTRIGGER },
+    [ACT_MAP]    = { "MAP",    "Map",                -6,  0 },
 };
 
-/* START is reserved: it cancels a capture and opens the menu with SELECT. */
+/* START+SELECT opens the Vita menu. */
 static const struct { const char *name; uint32_t btn; } buttons[] = {
     { "CROSS", SCE_CTRL_CROSS }, { "CIRCLE", SCE_CTRL_CIRCLE },
     { "SQUARE", SCE_CTRL_SQUARE }, { "TRIANGLE", SCE_CTRL_TRIANGLE },
     { "L1", SCE_CTRL_LTRIGGER }, { "R1", SCE_CTRL_RTRIGGER },
     { "UP", SCE_CTRL_UP }, { "DOWN", SCE_CTRL_DOWN },
     { "LEFT", SCE_CTRL_LEFT }, { "RIGHT", SCE_CTRL_RIGHT },
-    { "SELECT", SCE_CTRL_SELECT },
+    { "START", SCE_CTRL_START }, { "SELECT", SCE_CTRL_SELECT },
 };
 #define BUTTON_COUNT (int) (sizeof(buttons) / sizeof(buttons[0]))
 

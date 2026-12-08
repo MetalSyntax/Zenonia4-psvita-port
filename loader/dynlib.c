@@ -198,6 +198,16 @@ void zenonia_install_hide_dpad_hook(so_module *mod) {
     g_keypad_draw_orig = *g_keypad_draw_entry;
     zenonia_set_vbuttons_visible(cfg_vbuttons_opacity > 0);
     game_log("[VButtons] CZnTouchKeypad::Draw en 0x%08x (instr 0x%04x), visibles=%d\n", (unsigned int) keypad_draw_addr, g_keypad_draw_orig, cfg_vbuttons_opacity > 0);
+
+    // Forzar opacidad al 100% (15/15) cuando los botones estan visibles (0% cuando Draw tiene bx lr).
+    uintptr_t blend_addr = so_symbol(mod, "_ZN14CZnTouchKeypad24GetKeyPadTouchBlendValueEv");
+    if (blend_addr) {
+        uint16_t patch[2] = { 0x200f, 0x4770 }; // movs r0, #15; bx lr
+        uint16_t *p = (uint16_t *) (blend_addr & ~1);
+        kuKernelCpuUnrestrictedMemcpy(p, patch, sizeof(patch));
+        kuKernelFlushCaches(p, sizeof(patch));
+        game_log("[VButtons] GetKeyPadTouchBlendValue (0x%08x) fijado a 15 (100%%)\n", (unsigned int) blend_addr);
+    }
 }
 
 // --- DrawNative() call-count probe (Fase 29, diagnostico, ver CMakeLists.txt
@@ -1411,13 +1421,58 @@ static int GxFontFA_utf8_leadsize_fix(unsigned char c) {
     return 1;
 }
 
+static uintptr_t g_popuptext_draw_resume_addr = 0;
+static uintptr_t g_gxfont_getcommoninfo_diag_addr = 0;
+
+__attribute__((naked)) static void CGsUIPopupText_Draw_orig_trampoline(void *this_ptr, short dx, short dy, int p3) {
+    __asm__ volatile (
+        "push {r4, r5, r6, r7, lr}\n"
+        "adds r4, r0, #0\n"
+        "movs r0, #6\n"
+        "ldrsh r3, [r4, r0]\n"
+        "ldr r12, 1f\n"
+        "ldr pc, [r12]\n"
+        ".align 2\n"
+        "1: .word g_popuptext_draw_resume_addr\n"
+    );
+}
+
+static void CGsUIPopupText_Draw_diag_hook(void *this_ptr, short dx, short dy, int p3) {
+    static int diag_count = 0;
+    if (diag_count < 40 && !g_frameskip_is_skip_frame) {
+        int16_t x = *(int16_t *) ((char *) this_ptr + 6) + dx;
+        int16_t y = *(int16_t *) ((char *) this_ptr + 8) + dy;
+        int16_t w = *(int16_t *) ((char *) this_ptr + 10);
+        int16_t h = *(int16_t *) ((char *) this_ptr + 12);
+        uint32_t col = *(uint32_t *) ((char *) this_ptr + 16);
+        const char *str = *(const char **) ((char *) this_ptr + 28);
+        int cx = 0, cy = 0, cw = 0, ch = 0;
+        if (g_gxfont_getcommoninfo_diag_addr) {
+            char *ci = (char *) (uintptr_t) ((int (*)(void)) g_gxfont_getcommoninfo_diag_addr)();
+            if (ci) { cx = *(int *)(ci + 0x38); cy = *(int *)(ci + 0x3c); cw = *(int *)(ci + 0x40); ch = *(int *)(ci + 0x44); }
+        }
+        game_log("[PopupDiag] x=%d y=%d w=%d h=%d col=0x%x clip=(%d,%d,%d,%d) str='%s'\n",
+                 x, y, w, h, col, cx, cy, cw, ch, str ? str : "(null)");
+        diag_count++;
+    }
+    CGsUIPopupText_Draw_orig_trampoline(this_ptr, dx, dy, p3);
+}
+
 void zenonia_install_utf8_leadsize_fix(so_module *mod) {
     uintptr_t addr = so_symbol(mod, "_Z22GxFontFA_utf8_leadsizeh");
     if (addr) {
         hook_addr(addr, (uintptr_t) GxFontFA_utf8_leadsize_fix);
-        so_flush_caches(mod);
         game_log("[FontFix] hook instalado en GxFontFA_utf8_leadsize (0x%08x)\n", (unsigned int) addr);
     }
+    uintptr_t ptd_addr = so_symbol(mod, "_ZN14CGsUIPopupText4DrawEssi");
+    g_gxfont_getcommoninfo_diag_addr = so_symbol(mod, "GxFont_GetCommonInfo");
+    if (ptd_addr) {
+        g_popuptext_draw_resume_addr = (ptd_addr & ~1) + 8 + 1;
+        hook_addr(ptd_addr, (uintptr_t) CGsUIPopupText_Draw_diag_hook);
+        game_log("[PopupDiag] hook instalado en CGsUIPopupText::Draw (0x%08x -> 0x%08x)\n",
+                 (unsigned int) ptd_addr, (unsigned int) g_popuptext_draw_resume_addr);
+    }
+    so_flush_caches(mod);
 }
 
 // Stub para __errno
@@ -1911,6 +1966,30 @@ static GLsizei pending_fixed_texcoord_stride = 0;
 static GLfloat *fixed_texcoord_buf = NULL;
 static int fixed_texcoord_buf_cap = 0;
 
+static int g_last_fb_valid = 0;
+static GLuint g_last_fb_tex = 0;
+static GLenum g_last_fb_mode = GL_TRIANGLE_STRIP;
+static GLsizei g_last_fb_count = 0;
+static GLint g_last_fb_vsize = 2, g_last_fb_tsize = 2;
+static GLfloat g_last_fb_verts[6 * 4];
+static GLfloat g_last_fb_uvs[6 * 4];
+
+void dynlib_redraw_last_fb(void) {
+    if (!g_last_fb_valid || !g_last_fb_tex) return;
+    glDisable(GL_SCISSOR_TEST);
+    glViewport(0, 0, 960, 544);
+    glDisable(GL_BLEND);
+    glEnable(GL_TEXTURE_2D);
+    glBindTexture(GL_TEXTURE_2D, g_last_fb_tex);
+    glColor4f(1.0f, 1.0f, 1.0f, 1.0f);
+    glEnableClientState(GL_VERTEX_ARRAY);
+    glEnableClientState(GL_TEXTURE_COORD_ARRAY);
+    glDisableClientState(GL_COLOR_ARRAY);
+    glVertexPointer(g_last_fb_vsize, GL_FLOAT, 0, g_last_fb_verts);
+    glTexCoordPointer(g_last_fb_tsize, GL_FLOAT, 0, g_last_fb_uvs);
+    glDrawArrays(g_last_fb_mode, 0, g_last_fb_count);
+}
+
 void glDrawArrays_wrapper(GLenum mode, GLint first, GLsizei count) {
     // Salto de dibujo de framebuffer base SOLO en Menu Principal HD (g_ui_status == 2).
     // El Title (g_ui_status == 1) y Logo (-1) usan NativeRender y deben dibujarse.
@@ -2072,6 +2151,34 @@ void glDrawArrays_wrapper(GLenum mode, GLint first, GLsizei count) {
     // blanco) se arreglo de raiz en glColorPointer_wrapper (Fase 53) --
     // forzar blend aca quedo sin objeto (con el array ya blanco, blend
     // encendido o apagado da el mismo resultado) y se elimino.
+    if (first == 0 && count >= 4 && count <= 6 && g_engine_tex2d_on && g_engine_cs_vertex && g_engine_cs_texcoord) {
+        const GLfloat *vp = pending_fixed_verts ? fixed_vert_buf : ((g_engine_vp.valid && g_engine_vp.type == GL_FLOAT) ? (const GLfloat *)g_engine_vp.ptr : NULL);
+        int vsize = pending_fixed_verts ? pending_fixed_size : g_engine_vp.size;
+        int vstride = pending_fixed_verts ? vsize : (g_engine_vp.stride > 0 ? (int)(g_engine_vp.stride / sizeof(GLfloat)) : vsize);
+        const GLfloat *tp = pending_fixed_texcoords ? fixed_texcoord_buf : ((g_engine_tp.valid && g_engine_tp.type == GL_FLOAT) ? (const GLfloat *)g_engine_tp.ptr : NULL);
+        int tsize = pending_fixed_texcoords ? pending_fixed_texcoord_size : g_engine_tp.size;
+        int tstride = pending_fixed_texcoords ? tsize : (g_engine_tp.stride > 0 ? (int)(g_engine_tp.stride / sizeof(GLfloat)) : tsize);
+        if (vp && tp && vsize >= 2 && vsize <= 4 && tsize >= 2 && tsize <= 4) {
+#ifdef ZENONIA_FB_TEX_RING
+            GLuint active_tex = g_fb_tex ? g_fb_ring[g_fb_ring_cur] : g_engine_bound_tex;
+#else
+            GLuint active_tex = g_engine_bound_tex;
+#endif
+            if (active_tex) {
+                g_last_fb_tex = active_tex;
+                g_last_fb_mode = mode;
+                g_last_fb_count = count;
+                g_last_fb_vsize = vsize;
+                g_last_fb_tsize = tsize;
+                for (int i = 0; i < count; i++) {
+                    for (int c = 0; c < vsize; c++) g_last_fb_verts[i * vsize + c] = vp[i * vstride + c];
+                    for (int c = 0; c < tsize; c++) g_last_fb_uvs[i * tsize + c] = tp[i * tstride + c];
+                }
+                g_last_fb_valid = 1;
+            }
+        }
+    }
+
     glDrawArrays(mode, first, count);
 
 #ifdef ZENONIA_GPU_QUADS

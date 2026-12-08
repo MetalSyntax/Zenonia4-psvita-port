@@ -39,6 +39,8 @@ void invoke_splashscreen(void) {}
 #endif
 #include "config.h"
 #include "vitamenu.h"
+#include "touchmap.h"
+extern void dynlib_redraw_last_fb(void);
 #include <taihen.h>
 #include <vitaGL.h>
 #include <falso_jni/FalsoJNI.h>
@@ -537,6 +539,7 @@ int main() {
     config_load();
     config_save(); // escribe config.txt/controls.txt completos para editarlos a mano
     vitamenu_init();
+    touchmap_init();
 #ifdef ZENONIA_FRAMESKIP
     g_frameskip_mode = cfg_frameskip_off ? FRAMESKIP_OFF : FRAMESKIP_AUTO;
 #endif
@@ -896,16 +899,24 @@ int main() {
 			// Fase 129 (estilo Zenonia 3): START+SELECT abre/cierra el menu de opciones de Vita
 			// (vitamenu.c: remapeo, FPS, botones en pantalla) -- antes era salida de emergencia.
 			// Botones que siguen apretados al cerrar no llegan al juego hasta soltarlos.
-#define MENU_COMBO (SCE_CTRL_START | SCE_CTRL_SELECT)
+#define MENU_COMBO     (SCE_CTRL_START | SCE_CTRL_SELECT)
+#define TOUCHMAP_COMBO (SCE_CTRL_START | SCE_CTRL_RTRIGGER)
 			static uint32_t suppressed = 0;
 			int menu_was_open = vitamenu_active();
-			if ((pad.buttons & MENU_COMBO) == MENU_COMBO && (old_buttons & MENU_COMBO) != MENU_COMBO) {
+			int tm_was_open = touchmap_active();
+			if (!tm_was_open && (pad.buttons & MENU_COMBO) == MENU_COMBO && (old_buttons & MENU_COMBO) != MENU_COMBO) {
 				if (menu_was_open) vitamenu_close(); else vitamenu_open();
 			} else if (menu_was_open) {
 				vitamenu_update(pad.buttons, pressed);
+			} else if ((pad.buttons & TOUCHMAP_COMBO) == TOUCHMAP_COMBO && (old_buttons & TOUCHMAP_COMBO) != TOUCHMAP_COMBO) {
+				if (tm_was_open) touchmap_close(); else touchmap_open();
+			} else if (tm_was_open) {
+				touchmap_update(pad.buttons, pressed, &touch);
+			}
+			if ((menu_was_open && !vitamenu_active()) || (tm_was_open && !touchmap_active())) {
+				suppressed = pad.buttons;
 			}
 			if (menu_was_open && !vitamenu_active()) {
-				suppressed = pad.buttons;
 				if (applied_lang != cfg_lang) set_text_language(applied_lang, 1);
 				zenonia_set_vbuttons_visible(cfg_vbuttons_opacity > 0); // el menu pudo cambiarlo
 #ifdef ZENONIA_FRAMESKIP
@@ -919,7 +930,7 @@ int main() {
 #define COMBO_FPS      (SCE_CTRL_LTRIGGER | SCE_CTRL_SELECT)
 #define COMBO_VBUTTONS (SCE_CTRL_RTRIGGER | SCE_CTRL_LTRIGGER)
 #define COMBO_HIT(c)   ((pad.buttons & (c)) == (c) && (old_buttons & (c)) != (c))
-			if (!vitamenu_active() && !menu_was_open) {
+			if (!vitamenu_active() && !menu_was_open && !touchmap_active() && !tm_was_open) {
 #ifdef ZENONIA_FRAMESKIP
 				if (COMBO_HIT(COMBO_FS)) {
 					g_frameskip_mode = (g_frameskip_mode + 1) % FRAMESKIP_COUNT;
@@ -947,6 +958,8 @@ int main() {
 					suppressed |= pad.buttons & (SCE_CTRL_RTRIGGER | SCE_CTRL_LTRIGGER | SCE_CTRL_SELECT);
 				if ((pad.buttons & COMBO_VBUTTONS) == COMBO_VBUTTONS)
 					suppressed |= COMBO_VBUTTONS;
+				if ((pad.buttons & TOUCHMAP_COMBO) == TOUCHMAP_COMBO)
+					suppressed |= TOUCHMAP_COMBO;
 			}
 			suppressed &= pad.buttons;
 
@@ -954,8 +967,8 @@ int main() {
 			// izquierdo y abrir el menu salen como press/release normales.
 			static uint32_t old_acts = 0;
 			uint32_t acts = 0;
-			if (!vitamenu_active()) {
-				uint32_t b = pad.buttons & ~suppressed;
+			if (!vitamenu_active() && !touchmap_active()) {
+				uint32_t b = pad.buttons & ~suppressed & ~touchmap_overridden_mask();
 				for (int a = 0; a < ACT_COUNT; a++)
 					if (b & cfg_binds[a]) acts |= 1u << a;
 				if (pad.lx < 64) acts |= 1u << ACT_LEFT; else if (pad.lx > 192) acts |= 1u << ACT_RIGHT;
@@ -975,6 +988,27 @@ int main() {
 			old_acts = acts;
 			old_buttons = pad.buttons;
 
+			// Botones mapeados al lienzo tactil (touchmap.c): inyectan MH_POINTER_PRESS/RELEASE.
+			static uint32_t old_tm_held = 0;
+			uint32_t new_tm_held = 0;
+			if (!vitamenu_active() && !touchmap_active()) {
+				uint32_t b_tm = pad.buttons & ~suppressed;
+				for (int i = 0; i < TOUCHMAP_BTN_COUNT; i++) {
+					uint32_t tm_mask = 0;
+					int tm_x = 0, tm_y = 0;
+					if (!touchmap_get_point(i, &tm_mask, &tm_x, &tm_y)) continue;
+					int is_down = (b_tm & tm_mask) != 0;
+					int was_down = (old_tm_held & tm_mask) != 0;
+					if (is_down) new_tm_held |= tm_mask;
+					if (is_down != was_down) {
+						int gx = tm_x * GAME_W / SCREEN_W;
+						int gy = tm_y * GAME_H / SCREEN_H;
+						queue_input_event(is_down ? MH_POINTER_PRESSEVENT : MH_POINTER_RELEASEEVENT, gx, gy, 0);
+					}
+				}
+			}
+			old_tm_held = new_tm_held;
+
 			// Touch: panel 1920x1088 -> espacio de JUEGO (GAME_W x GAME_H =
 			// 400x240). Confirmado en UIFullTouch.java (la ruta de touch
 			// in-game real de Zenonia 3): convertScreenX/Y multiplican por
@@ -983,7 +1017,7 @@ int main() {
 			// pantalla. p3 es el pointerId (un solo dedo: 0). El evento 25
 			// (MOVE) se manda cuando el dedo se arrastra -- Android lo manda
 			// en cada ACTION_MOVE; aca, cuando cambia la celda de pixel.
-			if (touch.reportNum > 0 && !vitamenu_active()) {
+			if (touch.reportNum > 0 && !vitamenu_active() && !touchmap_active()) {
 				int x = touch.report[0].x * GAME_W / 1920;
 				int y = touch.report[0].y * GAME_H / 1088;
 
@@ -1135,7 +1169,7 @@ int main() {
 #endif
 			// Vaciar la cola entera (como Zenonia 3): de a 1 por frame agregaba latencia y, con la cola
 			// llena, perdia eventos (un RELEASE perdido = direccion trabada).
-			while (!vitamenu_active() && handleCletEvent && eq_head != eq_tail) {
+			while (!vitamenu_active() && !touchmap_active() && handleCletEvent && eq_head != eq_tail) {
 				input_event *ev = &event_queue[eq_head];
 				eq_head = (eq_head + 1) % 16;
 				handleCletEvent(jniEnv, NULL, ev->type, ev->p1, ev->p2, ev->p3);
@@ -1149,8 +1183,8 @@ int main() {
 			// (dynlib.c), justo despues del draw del FB base del motor -- aca no
 			// hay nada que hacer.
 #endif
-			// Menu de opciones abierto: el juego queda en pausa debajo (no se llama NativeRender).
-			if (NativeRender && !vitamenu_active()) NativeRender(jniEnv, NULL);
+			// Menu de opciones o lienzo tactil abierto: el juego queda en pausa debajo (no se llama NativeRender).
+			if (NativeRender && !vitamenu_active() && !touchmap_active()) NativeRender(jniEnv, NULL);
 #ifdef ZENONIA_INSTRUMENT_FRAME_PHASES
 			SceUInt64 fp_after_render = sceKernelGetProcessTimeWide();
 			frame_phase_cletevent_accum_us += (fp_after_clet - fp_before_clet);
@@ -1197,27 +1231,32 @@ int main() {
 			g_gpu_quads_decoded_this_frame = 0;
 
 			// En frames normales (no saltados), componer UI y presentar a pantalla
-			if (vitamenu_active()) {
+			if (vitamenu_active() || touchmap_active()) {
 				g_frameskip_is_skip_frame = 0;
 				glDisable(GL_SCISSOR_TEST);
 				glViewport(0, 0, SCREEN_W, SCREEN_H);
 			}
 			if (!g_frameskip_is_skip_frame) {
-				// Mientras el motor este en logo/titulo (estados de UI de Java,
-				// invisibles en el loader nativo -- pendiente confirmar los
-				// numeros de estado reales de Zenonia 3 en Fase 5), tapar con
-				// el splash.
-				if (g_ui_status >= 0 && g_ui_status <= 1) splash_draw();
+				if (touchmap_active()) {
+					dynlib_redraw_last_fb();
+					touchmap_draw();
+				} else {
+					// Mientras el motor este en logo/titulo (estados de UI de Java,
+					// invisibles en el loader nativo -- pendiente confirmar los
+					// numeros de estado reales de Zenonia 3 en Fase 5), tapar con
+					// el splash.
+					if (g_ui_status >= 0 && g_ui_status <= 1) splash_draw();
 
-				// Logo/titulo/menu (ui_status -1/1/2): el .so nativo solo dibuja
-				// un fondo generico (CMvTitleState::DrawZeroGrade/DrawTeamLogo) --
-				// el arte real (logo, fondo de titulo, fondo+botones de menu) lo
-				// dibujaba Android como ImageView/ImageButton superpuestos al
-				// GLSurfaceView (ver androidui.c). Sin capa Java, hay que
-				// replicarlo aca.
-			androidui_draw(g_ui_status, SCREEN_W, SCREEN_H);
-			osd_draw();
-			vitamenu_draw(SCREEN_W, SCREEN_H);
+					// Logo/titulo/menu (ui_status -1/1/2): el .so nativo solo dibuja
+					// un fondo generico (CMvTitleState::DrawZeroGrade/DrawTeamLogo) --
+					// el arte real (logo, fondo de titulo, fondo+botones de menu) lo
+					// dibujaba Android como ImageView/ImageButton superpuestos al
+					// GLSurfaceView (ver androidui.c). Sin capa Java, hay que
+					// replicarlo aca.
+					androidui_draw(g_ui_status, SCREEN_W, SCREEN_H);
+					osd_draw();
+					vitamenu_draw(SCREEN_W, SCREEN_H);
+				}
 #ifdef ZENONIA_INSTRUMENT_UPLOAD_PHASES
 			SceUInt64 swap_t0 = sceKernelGetProcessTimeWide();
 #endif

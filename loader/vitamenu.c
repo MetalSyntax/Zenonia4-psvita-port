@@ -12,24 +12,40 @@
 #include <string.h>
 
 static const vita_menu_action_t s_menu_actions[ACT_COUNT] = {
-    [ACT_UP]    = { "Move up",              SCE_CTRL_UP,       ACT_UP },
-    [ACT_DOWN]  = { "Move down",            SCE_CTRL_DOWN,     ACT_DOWN },
-    [ACT_LEFT]  = { "Move left",            SCE_CTRL_LEFT,     ACT_LEFT },
-    [ACT_RIGHT] = { "Move right",           SCE_CTRL_RIGHT,    ACT_RIGHT },
-    [ACT_OK]    = { "Attack / OK",          SCE_CTRL_CROSS,    ACT_OK },
-    [ACT_BACK]  = { "Back / Cancel / Menu", SCE_CTRL_CIRCLE,   ACT_BACK },
-    [ACT_SKIP]  = { "Skip / Special (#)",   SCE_CTRL_TRIANGLE, ACT_SKIP },
-    [ACT_MAP]   = { "Map / Quick item",     SCE_CTRL_SQUARE,   ACT_MAP },
-    [ACT_SAVE]  = { "Save",                 SCE_CTRL_LTRIGGER, ACT_SAVE },
+    [ACT_UP]     = { "Move up",          SCE_CTRL_UP,       ACT_UP },
+    [ACT_DOWN]   = { "Move down",        SCE_CTRL_DOWN,     ACT_DOWN },
+    [ACT_LEFT]   = { "Move left",        SCE_CTRL_LEFT,     ACT_LEFT },
+    [ACT_RIGHT]  = { "Move right",       SCE_CTRL_RIGHT,    ACT_RIGHT },
+    [ACT_OK]     = { "Attack / OK",      SCE_CTRL_CROSS,    ACT_OK },
+    [ACT_BACK]   = { "Menu / Back",      SCE_CTRL_START,    ACT_BACK },
+    [ACT_SAVE]   = { "Save",             SCE_CTRL_SELECT,   ACT_SAVE },
+    [ACT_QUICK1] = { "Skill / Quick 1",  SCE_CTRL_SQUARE,   ACT_QUICK1 },
+    [ACT_QUICK2] = { "Skill / Quick 2",  SCE_CTRL_TRIANGLE, ACT_QUICK2 },
+    [ACT_QUICK3] = { "Skill / Quick 3",  SCE_CTRL_CIRCLE,   ACT_QUICK3 },
+    [ACT_QUICK4] = { "Skill / Quick 4",  SCE_CTRL_RTRIGGER, ACT_QUICK4 },
+    [ACT_SWITCH] = { "Switch Quick Bar", SCE_CTRL_LTRIGGER, ACT_SWITCH },
+    [ACT_MAP]    = { "Map",              0,                 ACT_MAP },
 };
 
 static uint32_t s_prev_pad = 0;
+static uint32_t s_last_menu_binds[ACT_COUNT];
+static int s_menu_binds_init = 0;
 
 static void sync_from_cfg(const vita_menu_config_t *cfg, void *ctx) {
     (void)ctx;
     if (!cfg) return;
-    for (int i = 0; i < ACT_COUNT; i++)
-        cfg_binds[i] = cfg->bindings[i];
+    if (!s_menu_binds_init) {
+        for (int i = 0; i < ACT_COUNT; i++)
+            s_last_menu_binds[i] = cfg->bindings[i];
+        s_menu_binds_init = 1;
+    } else {
+        for (int i = 0; i < ACT_COUNT; i++) {
+            if (cfg->bindings[i] != s_last_menu_binds[i]) {
+                config_bind(i, cfg->bindings[i], 0);
+                s_last_menu_binds[i] = cfg->bindings[i];
+            }
+        }
+    }
     cfg_vbuttons_opacity = cfg->vbuttons_visible ? 100 : 0;
     cfg_fps = (cfg->game_speed == 3) ? 30 : 23;
     cfg_frameskip_off = cfg->frame_skip ? 0 : 1;
@@ -53,7 +69,12 @@ void vitamenu_init(void) {
         .user_ctx = NULL,
     };
     vita_menu_init(&desc);
-    sync_from_cfg(vita_menu_get_config(), NULL);
+    const vita_menu_config_t *cur = vita_menu_get_config();
+    if (cur) {
+        for (int i = 0; i < ACT_COUNT; i++)
+            s_last_menu_binds[i] = cur->bindings[i];
+        s_menu_binds_init = 1;
+    }
 }
 
 int vitamenu_active(void) {
@@ -61,6 +82,12 @@ int vitamenu_active(void) {
 }
 
 void vitamenu_open(void) {
+    const vita_menu_config_t *cur = vita_menu_get_config();
+    if (cur) {
+        for (int i = 0; i < ACT_COUNT; i++)
+            s_last_menu_binds[i] = cur->bindings[i];
+        s_menu_binds_init = 1;
+    }
     SceCtrlData pad;
     sceCtrlPeekBufferPositive(0, &pad, 1);
     s_prev_pad = vita_menu_read_pad(&pad);
