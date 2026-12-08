@@ -1320,12 +1320,104 @@ void zenonia_install_fastclear_optimize(so_module *mod) {
         game_log("[FastClearOptimize] hook instalado en FastClearNonClipping (0x%08x), GcxGetMainScreenBuffer=0x%08x\n",
                  (unsigned int) addr, (unsigned int) gcx_addr);
     } else {
-        game_log("[FastClearOptimize] simbolo FastClearNonClipping (0x%08x) o GcxGetMainScreenBuffer (0x%08x) no encontrado -- optimizacion NO esta activa\n",
+    game_log("[FastClearOptimize] simbolo FastClearNonClipping (0x%08x) o GcxGetMainScreenBuffer (0x%08x) no encontrado -- optimizacion NO esta activa\n",
                  (unsigned int) addr, (unsigned int) gcx_addr);
     }
 #else
     (void) mod;
 #endif
+}
+
+// --- Hooks zero-syscall para saltar texto y blends en frames de frameskip ---
+#if defined(ZENONIA_FRAMESKIP) && !defined(ZENONIA_GPU_QUADS)
+static uintptr_t g_rgbblend16_fs_resume_addr = 0;
+
+__attribute__((naked)) static void Screen_RGBBLEND16_Real_orig_trampoline(int x, int y, int w, int h, unsigned int color565, int alpha4) {
+    __asm__ volatile (
+        "push {r4, r5, r6, r7, lr}\n"
+        "mov r7, r11\n"
+        "mov r6, r10\n"
+        "mov r5, r9\n"
+        "ldr r12, 1f\n"
+        "ldr pc, [r12]\n"
+        ".align 2\n"
+        "1: .word g_rgbblend16_fs_resume_addr\n"
+    );
+}
+
+static void Screen_RGBBLEND16_Real_frameskip_hook(int x, int y, int w, int h, unsigned int color565, int alpha4) {
+    if (g_frameskip_is_skip_frame) return;
+    Screen_RGBBLEND16_Real_orig_trampoline(x, y, w, h, color565, alpha4);
+}
+
+#if !defined(ZENONIA_INSTRUMENT_TEXT_CALLS) && !defined(ZENONIA_TEXT_NATIVE_OPTIMIZE)
+static uintptr_t g_drawtofb_fs_resume_addr = 0;
+
+__attribute__((naked)) static int DrawToFrameBuffer_orig_trampoline(void *this_ptr, void *char_unit_info, int screen_x, int screen_y) {
+    __asm__ volatile (
+        "push {r4, r5, r6, r7, lr}\n"
+        "ldr r7, [r1, #12]\n"
+        "adds r4, r0, #0\n"
+        "ldr r0, [r0, #12]\n"
+        "ldr r12, 1f\n"
+        "ldr pc, [r12]\n"
+        ".align 2\n"
+        "1: .word g_drawtofb_fs_resume_addr\n"
+    );
+}
+
+static int DrawToFrameBuffer_frameskip_hook(void *this_ptr, void *char_unit_info, int screen_x, int screen_y) {
+    if (g_frameskip_is_skip_frame) return 1;
+    return DrawToFrameBuffer_orig_trampoline(this_ptr, char_unit_info, screen_x, screen_y);
+}
+#endif
+#endif
+
+void zenonia_install_frameskip_hooks(so_module *mod) {
+#if defined(ZENONIA_FRAMESKIP) && !defined(ZENONIA_GPU_QUADS)
+    uintptr_t rgbblend_addr = so_symbol(mod, "_Z22Screen_RGBBLEND16_Realiiiiji");
+    if (rgbblend_addr) {
+        g_rgbblend16_fs_resume_addr = (rgbblend_addr & ~1) + 8 + 1;
+        hook_addr(rgbblend_addr, (uintptr_t) Screen_RGBBLEND16_Real_frameskip_hook);
+        game_log("[FrameSkipHooks] Screen_RGBBLEND16_Real hookeado (0x%08x -> 0x%08x)\n",
+                 (unsigned int) rgbblend_addr, (unsigned int) g_rgbblend16_fs_resume_addr);
+    }
+#if !defined(ZENONIA_INSTRUMENT_TEXT_CALLS) && !defined(ZENONIA_TEXT_NATIVE_OPTIMIZE)
+    uintptr_t drawtofb_addr = so_symbol(mod, "_ZN14CGxFACharCache17DrawToFrameBufferEPN4gxfa12CharUnitInfoEii");
+    if (drawtofb_addr) {
+        g_drawtofb_fs_resume_addr = (drawtofb_addr & ~1) + 8 + 1;
+        hook_addr(drawtofb_addr, (uintptr_t) DrawToFrameBuffer_frameskip_hook);
+        game_log("[FrameSkipHooks] DrawToFrameBuffer hookeado (0x%08x -> 0x%08x)\n",
+                 (unsigned int) drawtofb_addr, (unsigned int) g_drawtofb_fs_resume_addr);
+    }
+#endif
+    so_flush_caches(mod);
+#else
+    (void) mod;
+#endif
+}
+
+// Fix de cuelgue en dialogos (ES/PT/EUC-KR): GxFontFA_utf8_leadsize (0x0008fb12)
+// devuelve 0 para bytes 0x80..0xBF (p.ej. 0xA2 de '¿'/'¡' o 0xA1 de '…') y 0xF8..0xFF,
+// a diferencia de CGsStringBBF::utf8_leadsize (0x000a3fb2) que devuelve 1.
+// Cuando CMvSayUI activa s_isUTF8=1, getCharUnitInfoFromStringPos/measureString/
+// drawString suman 0 al indice y entran en bucle infinito en el hilo principal
+// (la imagen se congela mientras el hilo de audio sigue sonando).
+static int GxFontFA_utf8_leadsize_fix(unsigned char c) {
+    if (c < 0x80) return 1;
+    if ((c >> 5) == 0x6) return 2;
+    if ((c >> 4) == 0xE) return 3;
+    if ((c >> 3) == 0x1E) return 4;
+    return 1;
+}
+
+void zenonia_install_utf8_leadsize_fix(so_module *mod) {
+    uintptr_t addr = so_symbol(mod, "_Z22GxFontFA_utf8_leadsizeh");
+    if (addr) {
+        hook_addr(addr, (uintptr_t) GxFontFA_utf8_leadsize_fix);
+        so_flush_caches(mod);
+        game_log("[FontFix] hook instalado en GxFontFA_utf8_leadsize (0x%08x)\n", (unsigned int) addr);
+    }
 }
 
 // Stub para __errno

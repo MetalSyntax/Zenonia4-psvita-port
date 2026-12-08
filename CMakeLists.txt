@@ -255,7 +255,7 @@ endif()
 ## reproducir sin reversear MC_grp*, y DrawFillRect/DrawRoundRect/DrawEllipse
 ## pasan por RGBBlend16 (alpha blending per-pixel no confirmado). TODAVIA SIN
 ## MEDIR en consola real -- default OFF, ver build.sh --fastclear-neon-test.
-option(FASTCLEAR_NEON_OPTIMIZE "Replace CGsGraphics::FastClearNonClipping with a verified-faithful reimplementation that collapses per-row memset into one contiguous call when possible (experimental, not yet measured on hardware)" OFF)
+option(FASTCLEAR_NEON_OPTIMIZE "Replace CGsGraphics::FastClearNonClipping with a verified-faithful reimplementation that collapses per-row memset into one contiguous call when possible" ON)
 if (FASTCLEAR_NEON_OPTIMIZE)
   add_definitions(-DZENONIA_FASTCLEAR_OPTIMIZE=1)
 endif()

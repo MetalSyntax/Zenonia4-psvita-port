@@ -21,8 +21,9 @@ extern void game_log(const char *fmt, ...);
 
 #ifdef ZENONIA_PARALLEL_SPRITES
 
-#define MIN_ROWS   24
-#define MIN_AREA   (32 * 32)
+#define MIN_ROWS   16
+#define MIN_AREA   512
+#define PARALLEL_USE_WFE 0
 #define SLEEP_IDLE_US 8000  // sin trabajo por 8ms (logica, frames saltados): dormir, no quemar el nucleo
 #define NW 2                // nucleo 2 + nucleo 1 (este por debajo del audio)
 
@@ -80,6 +81,9 @@ static int worker_main(SceSize args, void *argp) {
         if (s == W_JOB) {
             decode_rows(w->dest, w->src, w->pal, w->stride, w->r0, w->r1);
             __atomic_store_n(&w->state, W_DONE, __ATOMIC_RELEASE);
+#if PARALLEL_USE_WFE
+            __asm__ volatile("dsb\n\tsev" ::: "memory");
+#endif
             spins = 0;
             idle_since = 0;
             continue;
@@ -96,7 +100,11 @@ static int worker_main(SceSize args, void *argp) {
                 idle_since = 0;
             }
         }
+#if PARALLEL_USE_WFE
+        __asm__ volatile("wfe" ::: "memory");
+#else
         __asm__ volatile("yield");
+#endif
     }
     return 0;
 }
@@ -132,9 +140,16 @@ static void DrawOP_COPY_Parallel(uint16_t *dest, uint8_t *src, uint16_t *pal, in
         wk->r1 = (i + 2 == bands) ? 0x7fffffff : h * (i + 2) / bands; // la ultima hasta 0xffff
         __atomic_store_n(&wk->state, W_JOB, __ATOMIC_RELEASE);
     }
+#if PARALLEL_USE_WFE
+    __asm__ volatile("dsb\n\tsev" ::: "memory");
+#endif
     decode_rows(dest, src, pal, stride, 0, h / bands);
     for (int i = 0; i < n; i++) {
+#if PARALLEL_USE_WFE
+        while (__atomic_load_n(&got[i]->state, __ATOMIC_ACQUIRE) != W_DONE) __asm__ volatile("wfe" ::: "memory");
+#else
         while (__atomic_load_n(&got[i]->state, __ATOMIC_ACQUIRE) != W_DONE) __asm__ volatile("yield");
+#endif
         __atomic_store_n(&got[i]->state, W_IDLE, __ATOMIC_RELEASE);
     }
 }

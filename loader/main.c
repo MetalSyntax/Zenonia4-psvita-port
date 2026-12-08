@@ -322,6 +322,8 @@ extern void zenonia_install_screen_fill_quads_hook(so_module *mod);
 #endif
 extern void zenonia_install_cgsgraphics_probe(so_module *mod);
 extern void zenonia_install_fastclear_optimize(so_module *mod);
+extern void zenonia_install_frameskip_hooks(so_module *mod);
+extern void zenonia_install_utf8_leadsize_fix(so_module *mod);
 extern void zenonia_install_sprite_decode_optimize(so_module *mod);
 extern void zenonia_install_text_native_optimize(so_module *mod);
 
@@ -622,6 +624,8 @@ int main() {
 		zenonia_install_cgsgraphics_probe(&zenonia4_mod); // ver dynlib.c -- Fase 36, cuenta ~13 primitivas de CGsGraphics:: (INSTRUMENT_CGSGRAPHICS_CALLS)
 		zenonia_install_text_calls_probe(&zenonia4_mod); // ver dynlib.c -- Fase 86, cuenta CGxFACharCache::DrawToFrameBuffer (INSTRUMENT_TEXT_CALLS)
 		zenonia_install_fastclear_optimize(&zenonia4_mod); // ver dynlib.c -- Fase 41, reimplementacion real (no solo conteo) de FastClearNonClipping (FASTCLEAR_NEON_OPTIMIZE)
+		zenonia_install_frameskip_hooks(&zenonia4_mod); // salta texto y RGBBLEND16 en frames de frameskip
+		zenonia_install_utf8_leadsize_fix(&zenonia4_mod); // evita bucle infinito en dialogos con bytes 0x80..0xBF
 		{ extern void zenonia_install_parallel_sprites(so_module *mod); zenonia_install_parallel_sprites(&zenonia4_mod); } // Fase 132, no-op sin PARALLEL_SPRITES
 		zenonia_install_sprite_decode_optimize(&zenonia4_mod); // ver sprite_decode.c -- Fase 43, reemplaza RLE ASM por C nativo
 		zenonia_install_text_native_optimize(&zenonia4_mod); // ver sprite_decode.c -- Fase 87, texto nativo C
