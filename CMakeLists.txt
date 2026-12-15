@@ -35,7 +35,21 @@ set_target_properties(vitaGL_vendored_lib PROPERTIES IMPORTED_LOCATION ${VITAGL_
 add_dependencies(vitaGL_vendored_lib vitaGL_vendored)
 include_directories(${VITAGL_VENDOR_DIR}/source)
 
-add_subdirectory("/Volumes/TOSHIBA EXT/PSVITA Develop/menu-extras-vita" vita_extras_menu)
+# vita_extras_menu: central module, auto-updated from GitHub.
+# A local sibling checkout (../menu-extras-vita) wins when present;
+# otherwise FetchContent clones `main` at configure time.
+if(NOT DEFINED VITA_EXTRAS_MENU_GIT_TAG)
+    set(VITA_EXTRAS_MENU_GIT_TAG main)
+endif()
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/../menu-extras-vita/CMakeLists.txt")
+    add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../menu-extras-vita" vita_extras_menu)
+else()
+    include(FetchContent)
+    FetchContent_Declare(vita_extras_menu
+        GIT_REPOSITORY https://github.com/MetalSyntax/menu-extras-vita.git
+        GIT_TAG ${VITA_EXTRAS_MENU_GIT_TAG})
+    FetchContent_MakeAvailable(vita_extras_menu)
+endif()
 target_include_directories(vita_extras_menu BEFORE PRIVATE ${VITAGL_VENDOR_DIR}/source)
 
 include("${VITASDK}/share/vita.cmake" REQUIRED)
